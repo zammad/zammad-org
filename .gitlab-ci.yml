@@ -26,8 +26,6 @@ stages:
   - deploy
 
 variables:
-  # Workaround: https://github.com/moby/buildkit/issues/7007
-  BUILDX_NO_DEFAULT_ATTESTATIONS: 1
   # Offered by the "Run pipeline" form, see the screenshots jobs below.
   FORCE_SCREENSHOTS:
     value: "false"
