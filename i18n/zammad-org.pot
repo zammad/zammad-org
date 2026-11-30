@@ -10018,31 +10018,12 @@ msgstr ""
 
 #. type: Plain text
 #: src/en/get-started/host-upgrade-repo-migration.md:26
-#, markdown-text, no-wrap
-msgid ""
-"<!-- TODO: remove this warning box with the next Zammad release (added for "
-"the 6.5.5 emergency release). -->\n"
-msgstr ""
-
-#. type: Fenced div block (warning)
-#: src/en/get-started/host-upgrade-repo-migration.md:27
-#, no-wrap
-msgid ""
-"Zammad 6.5.5 is an emergency release that fixes a security issue. Zammad 6.5 "
-"is out of support and its packages are only\n"
-"available in the `stable-6.5` channel. See [Update an out-of-support "
-"release](#update-an-out-of-support-release) below\n"
-"for the steps.\n"
-msgstr ""
-
-#. type: Plain text
-#: src/en/get-started/host-upgrade-repo-migration.md:34
 #, markdown-text
 msgid "The following operating systems are supported:"
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/host-upgrade-repo-migration.md:41
+#: src/en/get-started/host-upgrade-repo-migration.md:33
 #: src/en/get-started/installation/package.md:20
 #, markdown-text, no-wrap
 msgid ""
@@ -10055,34 +10036,33 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/get-started/host-upgrade-repo-migration.md:42
+#: src/en/get-started/host-upgrade-repo-migration.md:34
 #: src/en/get-started/update.md:33
 #, markdown-text, no-wrap
 msgid "Stop Zammad"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/get-started/host-upgrade-repo-migration.md:44
-#: src/en/get-started/host-upgrade-repo-migration.md:500
+#: src/en/get-started/host-upgrade-repo-migration.md:36
 #: src/en/get-started/update.md:35 src/en/tutorials/migrate-host.md:54
 #, no-wrap
 msgid "sudo systemctl stop zammad\n"
 msgstr ""
 
 #. type: Title ##
-#: src/en/get-started/host-upgrade-repo-migration.md:48
+#: src/en/get-started/host-upgrade-repo-migration.md:40
 #, markdown-text, no-wrap
 msgid "Host upgrade steps"
 msgstr ""
 
 #. type: Title ###
-#: src/en/get-started/host-upgrade-repo-migration.md:50
+#: src/en/get-started/host-upgrade-repo-migration.md:42
 #, markdown-text, no-wrap
 msgid "Disable updates for Zammad"
 msgstr ""
 
 #. type: Fenced div block (tabs key:distros)
-#: src/en/get-started/host-upgrade-repo-migration.md:52
+#: src/en/get-started/host-upgrade-repo-migration.md:44
 #, no-wrap
 msgid ""
 "\n"
@@ -10113,13 +10093,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/get-started/host-upgrade-repo-migration.md:80
+#: src/en/get-started/host-upgrade-repo-migration.md:72
 #, markdown-text, no-wrap
 msgid "Perform host upgrade"
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/host-upgrade-repo-migration.md:84
+#: src/en/get-started/host-upgrade-repo-migration.md:76
 #, markdown-text
 msgid ""
 "Perform the host upgrade according to the documentation of your operating "
@@ -10128,13 +10108,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/get-started/host-upgrade-repo-migration.md:85
+#: src/en/get-started/host-upgrade-repo-migration.md:77
 #, markdown-text, no-wrap
 msgid "Reboot host"
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/host-upgrade-repo-migration.md:90
+#: src/en/get-started/host-upgrade-repo-migration.md:82
 #, markdown-text
 msgid ""
 "In case you did not reboot your system after the upgrade, make sure to "
@@ -10144,19 +10124,19 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/get-started/host-upgrade-repo-migration.md:91
+#: src/en/get-started/host-upgrade-repo-migration.md:83
 #, markdown-text, no-wrap
 msgid "Adjust package repository"
 msgstr ""
 
 #. type: Title ###
-#: src/en/get-started/host-upgrade-repo-migration.md:93
+#: src/en/get-started/host-upgrade-repo-migration.md:85
 #, markdown-text, no-wrap
 msgid "Remove old repository"
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/host-upgrade-repo-migration.md:96
+#: src/en/get-started/host-upgrade-repo-migration.md:88
 #, markdown-text
 msgid ""
 "Remove the old repository configuration file or disable/delete the old "
@@ -10164,7 +10144,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tabs key:distros)
-#: src/en/get-started/host-upgrade-repo-migration.md:97
+#: src/en/get-started/host-upgrade-repo-migration.md:89
 #, no-wrap
 msgid ""
 "\n"
@@ -10203,13 +10183,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/get-started/host-upgrade-repo-migration.md:133
+#: src/en/get-started/host-upgrade-repo-migration.md:125
 #, markdown-text, no-wrap
 msgid "Remove old repository key"
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/host-upgrade-repo-migration.md:137
+#: src/en/get-started/host-upgrade-repo-migration.md:129
 #, markdown-text
 msgid ""
 "Remove the old repository key from your system. Depending on your operating "
@@ -10217,7 +10197,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tabs key:distros)
-#: src/en/get-started/host-upgrade-repo-migration.md:138
+#: src/en/get-started/host-upgrade-repo-migration.md:130
 #, no-wrap
 msgid ""
 "\n"
@@ -10266,13 +10246,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/get-started/host-upgrade-repo-migration.md:182
+#: src/en/get-started/host-upgrade-repo-migration.md:174
 #, markdown-text, no-wrap
 msgid "Add new repository"
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/host-upgrade-repo-migration.md:186
+#: src/en/get-started/host-upgrade-repo-migration.md:178
 #, markdown-text
 msgid ""
 "If the repository key is different for the old and new version your "
@@ -10282,7 +10262,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tabs key:distros)
-#: src/en/get-started/host-upgrade-repo-migration.md:187
+#: src/en/get-started/host-upgrade-repo-migration.md:179
 #: src/en/get-started/installation/package.md:175
 #, no-wrap
 msgid ""
@@ -10398,14 +10378,14 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/get-started/host-upgrade-repo-migration.md:280
+#: src/en/get-started/host-upgrade-repo-migration.md:272
 #: src/en/get-started/installation/package.md:268
 #, markdown-text, no-wrap
 msgid "Install Zammad"
 msgstr ""
 
 #. type: Fenced div block (tabs key:distros)
-#: src/en/get-started/host-upgrade-repo-migration.md:282
+#: src/en/get-started/host-upgrade-repo-migration.md:274
 #, no-wrap
 msgid ""
 "\n"
@@ -10432,14 +10412,14 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/get-started/host-upgrade-repo-migration.md:306
+#: src/en/get-started/host-upgrade-repo-migration.md:298
 #: src/en/get-started/update.md:44
 #, markdown-text, no-wrap
 msgid "Update Zammad"
 msgstr ""
 
 #. type: Fenced div block (tip)
-#: src/en/get-started/host-upgrade-repo-migration.md:308
+#: src/en/get-started/host-upgrade-repo-migration.md:300
 #, no-wrap
 msgid ""
 "If there is a new Zammad version available and you want to update to it, "
@@ -10449,7 +10429,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/host-upgrade-repo-migration.md:314
+#: src/en/get-started/host-upgrade-repo-migration.md:306
 #, markdown-text
 msgid ""
 "Re-enable updates for Zammad and update Zammad to the latest version "
@@ -10457,8 +10437,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tabs key:distros)
-#: src/en/get-started/host-upgrade-repo-migration.md:315
-#: src/en/get-started/host-upgrade-repo-migration.md:504
+#: src/en/get-started/host-upgrade-repo-migration.md:307
 #, no-wrap
 msgid ""
 "\n"
@@ -10531,200 +10510,18 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/get-started/host-upgrade-repo-migration.md:385
+#: src/en/get-started/host-upgrade-repo-migration.md:377
 #: src/en/get-started/update.md:194
 #, markdown-text, no-wrap
 msgid "Start Zammad"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/get-started/host-upgrade-repo-migration.md:387
-#: src/en/get-started/host-upgrade-repo-migration.md:576
+#: src/en/get-started/host-upgrade-repo-migration.md:379
 #: src/en/get-started/installation/package.md:327
 #: src/en/get-started/update.md:196 src/en/tutorials/migrate-host.md:169
 #, no-wrap
 msgid "sudo systemctl start zammad\n"
-msgstr ""
-
-#. type: Plain text
-#: src/en/get-started/host-upgrade-repo-migration.md:392
-#, markdown-text, no-wrap
-msgid ""
-"<!-- TODO: remove this section with the next Zammad release (added for the "
-"6.5.5 emergency release). -->\n"
-msgstr ""
-
-#. type: Title ##
-#: src/en/get-started/host-upgrade-repo-migration.md:393
-#, markdown-text, no-wrap
-msgid "Update an out-of-support release"
-msgstr ""
-
-#. type: Plain text
-#: src/en/get-started/host-upgrade-repo-migration.md:398
-#, markdown-text
-msgid ""
-"Zammad 6.5.5 is an emergency release that fixes a security issue. Zammad 6.5 "
-"has been out of support for some time and no longer receives security "
-"updates, so updating to the current stable release is the recommended "
-"action. Follow the steps below only if you cannot update to a supported "
-"release right now."
-msgstr ""
-
-#. type: Plain text
-#: src/en/get-started/host-upgrade-repo-migration.md:401
-#, markdown-text
-msgid ""
-"Zammad builds 6.5.5 packages for Ubuntu 20.04, 22.04 and 24.04, Debian 11 "
-"and 12, CentOS/RHEL 8 and 9, and OpenSUSE Leap/SLES 15."
-msgstr ""
-
-#. type: Title ###
-#: src/en/get-started/host-upgrade-repo-migration.md:402
-#, markdown-text, no-wrap
-msgid "Add the 6.5 repository"
-msgstr ""
-
-#. type: Plain text
-#: src/en/get-started/host-upgrade-repo-migration.md:406
-#, markdown-text
-msgid ""
-"Remove the old repository and its key first, as described in Adjust package "
-"repository above. Otherwise your package manager keeps reading the old "
-"repository, which offers packages of a newer release line."
-msgstr ""
-
-#. type: Plain text
-#: src/en/get-started/host-upgrade-repo-migration.md:408
-#, markdown-text
-msgid "Add the new repository with the `stable-6.5` channel:"
-msgstr ""
-
-#. type: Fenced div block (tabs key:distros)
-#: src/en/get-started/host-upgrade-repo-migration.md:409
-#, no-wrap
-msgid ""
-"\n"
-"=== Ubuntu\n"
-"Add repository key:\n"
-"\n"
-"```sh\n"
-"sudo curl -fsSL \"https://go.packager.io/srv/deb/zammad/zammad/gpg-key.gpg\" "
-"\\\n"
-"  -o /usr/share/keyrings/zammad.gpg && sudo chmod 644 "
-"/usr/share/keyrings/zammad.gpg\n"
-"```\n"
-"\n"
-"Add repository (Ubuntu 20.04):\n"
-"\n"
-"```sh\n"
-"sudo curl -fsSL "
-"\"https://go.packager.io/srv/zammad/zammad/stable-6.5/installer/ubuntu/20.04.list\" "
-"\\\n"
-"  -o /etc/apt/sources.list.d/zammad.list\n"
-"```\n"
-"\n"
-"Add repository (Ubuntu 22.04):\n"
-"\n"
-"```sh\n"
-"sudo curl -fsSL "
-"\"https://go.packager.io/srv/zammad/zammad/stable-6.5/installer/ubuntu/22.04.list\" "
-"\\\n"
-"  -o /etc/apt/sources.list.d/zammad.list\n"
-"```\n"
-"\n"
-"Add repository (Ubuntu 24.04):\n"
-"\n"
-"```sh\n"
-"sudo curl -fsSL "
-"\"https://go.packager.io/srv/zammad/zammad/stable-6.5/installer/ubuntu/24.04.list\" "
-"\\\n"
-"  -o /etc/apt/sources.list.d/zammad.list\n"
-"```\n"
-"\n"
-"=== Debian\n"
-"\n"
-"Add repository key:\n"
-"\n"
-"```sh\n"
-"sudo curl -fsSL \"https://go.packager.io/srv/deb/zammad/zammad/gpg-key.gpg\" "
-"\\\n"
-"  -o /usr/share/keyrings/zammad.gpg && sudo chmod 644 "
-"/usr/share/keyrings/zammad.gpg\n"
-"```\n"
-"\n"
-"Add repository (Debian 11):\n"
-"\n"
-"```sh\n"
-"sudo curl -fsSL "
-"\"https://go.packager.io/srv/zammad/zammad/stable-6.5/installer/debian/11.list\" "
-"\\\n"
-"  -o /etc/apt/sources.list.d/zammad.list\n"
-"```\n"
-"\n"
-"Add repository (Debian 12):\n"
-"\n"
-"```sh\n"
-"sudo curl -fsSL "
-"\"https://go.packager.io/srv/zammad/zammad/stable-6.5/installer/debian/12.list\" "
-"\\\n"
-"  -o /etc/apt/sources.list.d/zammad.list\n"
-"```\n"
-"\n"
-"=== OpenSUSE/SLES\n"
-"\n"
-"Add repository (OpenSUSE/SLES 15):\n"
-"\n"
-"```sh\n"
-"sudo curl -o /etc/zypp/repos.d/zammad.repo \\\n"
-"  "
-"\"https://go.packager.io/srv/zammad/zammad/stable-6.5/installer/sles/15.repo\"\n"
-"```\n"
-"\n"
-"=== CentOS/RHEL\n"
-"\n"
-"Add repository key:\n"
-"\n"
-"```sh\n"
-"sudo rpm --import https://go.packager.io/srv/rpm/zammad/zammad/gpg-key.asc\n"
-"```\n"
-"\n"
-"Add repository (CentOS/RHEL 8):\n"
-"\n"
-"```sh\n"
-"sudo curl -fsSL "
-"\"https://go.packager.io/srv/zammad/zammad/stable-6.5/installer/el/8.repo\" "
-"\\\n"
-"  -o /etc/yum.repos.d/zammad.repo\n"
-"```\n"
-"\n"
-"Add repository (CentOS/RHEL 9):\n"
-"\n"
-"```sh\n"
-"sudo curl -fsSL "
-"\"https://go.packager.io/srv/zammad/zammad/stable-6.5/installer/el/9.repo\" "
-"\\\n"
-"  -o /etc/yum.repos.d/zammad.repo\n"
-"```\n"
-"\n"
-msgstr ""
-
-#. type: Title ###
-#: src/en/get-started/host-upgrade-repo-migration.md:496
-#, markdown-text, no-wrap
-msgid "Update Zammad to 6.5.5"
-msgstr ""
-
-#. type: Plain text
-#: src/en/get-started/host-upgrade-repo-migration.md:499
-#, markdown-text
-msgid "Stop Zammad:"
-msgstr ""
-
-#. type: Plain text
-#: src/en/get-started/host-upgrade-repo-migration.md:575
-#, markdown-text
-msgid "Start Zammad:"
 msgstr ""
 
 #. type: Yaml Front Matter Hash Value: title
