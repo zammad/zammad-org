@@ -40,7 +40,7 @@ data: `read` changes nothing, `write` changes a ticket.
 | `create_article` | write | Adds an article to a ticket or sends a reply to the customer. |
 | `create_ticket` | write | Creates a ticket with a first message from a phone call or an email, or as an internal note. |
 | `get_current_user` | read | Reads the user the connection works as, with their groups and their knowledge base access. |
-| `get_knowledge_base_answer` | read | Reads one knowledge base answer in full, in the locale asked for. |
+| `get_knowledge_base_answer` | read | Reads a knowledge base answer in the locale asked for, or in the agent's own or the knowledge base's primary locale where the knowledge base lacks that one. Where the answer has no text in that locale, its primary or another available translation is read. `detailed` gives the text up to 8,000 characters and marks a longer one as truncated, while `concise` gives only its start and the counts. |
 | `get_organization` | read | Reads an organization with its domain, VIP flag, note, custom fields and members. |
 | `get_overview_tickets` | read | Reads the tickets of an overview, such as "My Assigned Tickets". |
 | `get_shared_draft` | read | Reads the shared draft saved for a ticket. |
@@ -61,7 +61,7 @@ data: `read` changes nothing, `write` changes a ticket.
 | `search_users` | read | Finds users by name, email, login or phone number. |
 | `send_shared_draft` | write | Sends the shared draft of a ticket as it is saved. |
 | `set_ticket_tags` | write | Adds tags to a ticket and removes tags from it. |
-| `update_ticket` | write | Changes state, priority, group, owner, pending time or custom fields of a ticket. |
+| `update_ticket` | write | Changes title, state, priority, group, owner, pending time or custom fields of a ticket. |
 
 The three knowledge base tools, `get_knowledge_base_answer`, `link_knowledge_base_answer` and `search_knowledge_base`,
 appear only where a knowledge base is active.
