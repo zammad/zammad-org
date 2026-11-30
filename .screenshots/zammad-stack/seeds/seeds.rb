@@ -1382,6 +1382,20 @@ PGPKey.create!(
   key: File.read("#{__dir__}/assets/pgp/mola-babangida-xz.pub.asc"),
 )
 
+# Chat topics for the chat screenshots. Zammad's own seeds create only a `default` topic, while the docs show two,
+# so the default gets a real name and a second one is added. The rename keeps the id, because the mock page embeds
+# the widget with chatId 1.
+puts 'Creating chat topics...'
+
+UserInfo.current_user_id = 1
+
+Chat.find_by(name: 'default')&.update!(name: 'B2C Support', note: 'Shop customers', public: true)
+Chat.find_or_create_by!(name: 'B2B Support') do |chat|
+  chat.note = 'Business customers'
+  chat.public = true
+  chat.max_queue = 5
+end
+
 # Disable import mode at the end of the seeding process so users can create new tickets.
 Setting.set('import_mode', false)
 

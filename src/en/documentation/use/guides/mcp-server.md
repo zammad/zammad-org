@@ -1,6 +1,6 @@
 ---
 title: MCP server
-order: 5
+order: 8
 ---
 
 # MCP server

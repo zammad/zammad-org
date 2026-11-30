@@ -5272,6 +5272,390 @@ msgid ""
 msgstr ""
 
 #. type: Title #
+#: src/en/documentation/use/guides/chat.md:1
+#: src/en/documentation/use/guides/chat.md:6
+#, markdown-text, no-wrap
+msgid "Customer chat"
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:11
+#, markdown-text
+msgid ""
+"The customer chat lets visitors of your website talk to your agents in real "
+"time. They see a chat widget on the site and can start a conversation while "
+"at least one agent is available. Conversations appear in Zammad, so you "
+"handle them next to your tickets and can [turn one into a "
+"ticket](#turn-a-chat-into-a-ticket) at any time."
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:15
+#, markdown-text, no-wrap
+msgid ""
+"This feature is optional. Your admin has to set up a chat channel under "
+"_Channels > Chat_ and embed the widget in the\n"
+"website first. With the permission for it, the **Customer Chat** entry "
+"appears in the navigation. It stays hidden\n"
+"while the chat feature is switched off.\n"
+msgstr ""
+
+#. type: Title ##
+#: src/en/documentation/use/guides/chat.md:16
+#, markdown-text, no-wrap
+msgid "Chat availability"
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:19
+#, markdown-text
+msgid ""
+"The switch next to **Customer Chat** decides whether customers can reach "
+"you. It sits in the navigation block:"
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:21
+#, markdown-text
+msgid ""
+"![Screenshot shows the navigation block with the customer chat entry and its "
+"availability "
+"switch](/screenshots/generated/documentation/use/guide-chat/chat-nav.png)"
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/documentation/use/guides/chat.md:27
+#, markdown-text
+msgid ""
+"Switched on, you count as available and incoming requests appear in the "
+"waiting queue, where you pick them up.  Zammad notifies you about them."
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/documentation/use/guides/chat.md:27
+#, markdown-text
+msgid ""
+"Switched off, no new requests come in for you. Conversations you are already "
+"in stay open, so you can finish them first."
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/documentation/use/guides/chat.md:27
+#, markdown-text
+msgid ""
+"The switch stays disabled while no topic is selected, unless there is only "
+"one topic, which Zammad selects for you."
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:31
+#, markdown-text
+msgid ""
+"Availability needs the Zammad tab to stay open. Zammad checks about every "
+"minute whether the tab is still there.  If it has not heard from the tab for "
+"about two minutes, you are no longer counted as available. If you close the "
+"tab, you drop out of the queue shortly after."
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:35
+#, markdown-text
+msgid ""
+"If a customer is waiting and you do not take the chat, Zammad switches you "
+"off as well. After 120 seconds by default it sets you offline and tells you "
+"`Chat not answered, automatically set to offline.` The customer stays in the "
+"queue for the other agents, and the time starts over whenever you accept a "
+"chat."
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:39
+#, markdown-text
+msgid ""
+"The timer does not run while you have reached your **Max. concurrent "
+"chats**: you cannot accept another chat then, so Zammad leaves you "
+"available. The timeout is the setting `chat_agent_idle_timeout`. It is not "
+"part of the interface and has to be changed in the console."
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:42
+#, markdown-text
+msgid ""
+"Customers see the chat widget on the website only while at least one agent "
+"is available. If nobody is, the widget is not shown at all."
+msgstr ""
+
+#. type: Title ##
+#: src/en/documentation/use/guides/chat.md:43
+#, markdown-text, no-wrap
+msgid "Chat settings"
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:47
+#, markdown-text
+msgid ""
+"`Settings` at the top of the chat page opens the chat settings flyout. They "
+"are personal, so every agent sets them up for themselves."
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/documentation/use/guides/chat.md:57
+#, markdown-text
+msgid ""
+"**Max. concurrent chats**: the maximum number of conversations you can "
+"handle at the same time, from 1 to 20."
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/documentation/use/guides/chat.md:57
+#, markdown-text
+msgid ""
+"**Alternative name**: an alias that customers see instead of your full name, "
+"for example when you do not want your name in the chat."
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/documentation/use/guides/chat.md:57
+#, markdown-text
+msgid ""
+"**Avatar**: shows your avatar next to your name for customers. It is only "
+"available after you uploaded an avatar in your personal settings."
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/documentation/use/guides/chat.md:57
+#, markdown-text
+msgid ""
+"**Topics**: the chat entry points that your admin sets up, for example one "
+"per website or language. Visitors do not choose a topic; the page they open "
+"the widget on belongs to one. Switch on the topics you accept chats "
+"for. Each topic has its own **Welcome messages**, and Zammad sends one of "
+"them at random when you accept a chat. They are optional; without one the "
+"customer gets no automatic greeting."
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:59
+#, markdown-text
+msgid "`Submit` applies the changes, `Cancel & go back` discards them."
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:61
+#, markdown-text
+msgid ""
+"![Screenshot shows the chat settings flyout with the topics and their "
+"welcome "
+"messages](/screenshots/generated/documentation/use/guide-chat/chat-settings.png)"
+msgstr ""
+
+#. type: Title ##
+#: src/en/documentation/use/guides/chat.md:62
+#, markdown-text, no-wrap
+msgid "Waiting customers"
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:67
+#, markdown-text
+msgid ""
+"The three counters above the chat panels summarize the current state: "
+"**Waiting customers**, **Active chat sessions** and **Active agents**. The "
+"number next to **Customer Chat** in the navigation adds up waiting customers "
+"and unread messages, so you see from every page that something needs your "
+"attention."
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:71
+#, markdown-text
+msgid ""
+"Click **Waiting customers** to take the next customer in the queue. The info "
+"icon next to it lists everyone who waits, oldest first, with the time they "
+"started waiting. A transferred chat also names the agent who passed it "
+"on. Where a GeoIP service is configured, the row shows the location of the "
+"customer as well."
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:74
+#, markdown-text
+msgid ""
+"Without an open chat, the page offers `Accept chat` as well. If you handle "
+"several topics, each topic in the list has its own `Accept next`."
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:76
+#, markdown-text
+msgid ""
+"When you reached your **Max. concurrent chats**, Zammad tells you so and "
+"accepts no more chats for you."
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:78
+#, markdown-text
+msgid ""
+"![Screenshot shows the waiting customers popover with a queued "
+"customer](/screenshots/generated/documentation/use/guide-chat/chat-waiting.png)"
+msgstr ""
+
+#. type: Title ##
+#: src/en/documentation/use/guides/chat.md:79
+#, markdown-text, no-wrap
+msgid "Chatting with a customer"
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:83
+#, markdown-text
+msgid ""
+"Every accepted chat gets its own panel on the chat page. You can have as "
+"many panels as your maximum allows and move between them without losing the "
+"others."
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:87
+#, markdown-text
+msgid ""
+"The conversation works like a ticket article: write your message, paste "
+"images into it or start a text module with `::` or a knowledge base answer "
+"with `??`. Zammad shows when the customer is typing and marks messages you "
+"have not read yet in the navigation badge."
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:90
+#, markdown-text
+msgid ""
+"`Disconnect` ends the conversation and asks for confirmation. The customer "
+"sees in the widget that the chat was closed and by whom. The conversation "
+"stays on the page afterwards, so you can read it and turn it into a ticket."
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:92
+#, markdown-text
+msgid ""
+"![Screenshot shows the chat workspace with an open conversation, the three "
+"counters and the settings "
+"entry](/screenshots/generated/documentation/use/guide-chat/chat-page.png)"
+msgstr ""
+
+#. type: Title ##
+#: src/en/documentation/use/guides/chat.md:93
+#, markdown-text, no-wrap
+msgid "Chat details"
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:96
+#, markdown-text
+msgid ""
+"Click the title of a chat to rename the conversation. The ::a:: menu next to "
+"it offers:"
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/documentation/use/guides/chat.md:102
+#, markdown-text
+msgid ""
+"**Manage chat tags**: tags work like ticket tags. They help you find the "
+"conversation in the search and are taken over by a ticket you create from "
+"the chat."
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/documentation/use/guides/chat.md:102
+#, markdown-text
+msgid ""
+"**Transfer to another topic**: hands the conversation over to another topic, "
+"where an agent of that topic takes it.  The action is available for your own "
+"conversations that are still running."
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/documentation/use/guides/chat.md:102
+#, markdown-text
+msgid ""
+"**Show meta data**: when the conversation started, its IP address and, where "
+"available, location and DNS name."
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:104
+#, markdown-text
+msgid ""
+"The icon in the header shows the state of the conversation: Waiting, Online, "
+"Disconnected or Closed."
+msgstr ""
+
+#. type: Title ##
+#: src/en/documentation/use/guides/chat.md:105
+#, markdown-text, no-wrap
+msgid "Turn a chat into a ticket"
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:109
+#, markdown-text
+msgid ""
+"Once the conversation has ended, `Turn chat into a ticket` appears at the "
+"bottom of the chat. The same action is in the ::a:: menu, which also offers "
+"it while the conversation is still running."
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:115
+#, markdown-text
+msgid ""
+"It opens the ticket create screen for that chat. Zammad sets the title to "
+"**Chat from** plus the start time and the body to a link to the "
+"conversation, not its messages. The chat tags become ticket tags. The chat "
+"does not fill in a customer, so choose one in the form. You need permission "
+"to create tickets in at least one group; without it the action is "
+"disabled. A conversation you transferred to another topic is not offered for "
+"a ticket because it goes on with the other agent."
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:117
+#, markdown-text
+msgid ""
+"![Screenshot shows a closed chat window with the ticket button in the "
+"footer](/screenshots/generated/documentation/use/guide-chat/chat-ticket.png)"
+msgstr ""
+
+#. type: Title ##
+#: src/en/documentation/use/guides/chat.md:118
+#, markdown-text, no-wrap
+msgid "Find chats and their tickets later"
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:123
+#, markdown-text
+msgid ""
+"The [search](/en/documentation/use/guides/search) also covers chat "
+"sessions. Search for something from the conversation and Zammad lists the "
+"matching sessions; opening one shows the conversation. In the detailed "
+"search, switch the **Search entity** selector to **Chat session**."
+msgstr ""
+
+#. type: Plain text
+#: src/en/documentation/use/guides/chat.md:125
+#, markdown-text
+msgid ""
+"The same search finds the ticket you created from a chat: its title starts "
+"with **Chat from** and it carries the chat tags. The link in its body leads "
+"back to the conversation."
+msgstr ""
+
+#. type: Title #
 #: src/en/documentation/use/guides/cti.md:1
 #: src/en/documentation/use/guides/cti.md:6
 #, markdown-text, no-wrap

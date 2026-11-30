@@ -1,6 +1,6 @@
 ---
 title: Editor
-order: 3
+order: 2
 ---
 
 # Editor

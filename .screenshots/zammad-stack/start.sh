@@ -92,6 +92,10 @@ docker compose exec zammad-nginx mkdir -p /opt/zammad/zammad-org/.screenshots/za
 docker compose cp ../seeds zammad-nginx:/opt/zammad/zammad-org/.screenshots/zammad-stack/
 docker compose exec -u root zammad-nginx chown -R zammad:zammad /opt/zammad/zammad-org
 
+# The chat screenshots need a page that embeds the widget; no customer is seeded.
+docker compose exec -u root zammad-nginx cp /opt/zammad/zammad-org/.screenshots/zammad-stack/seeds/chat-mock.html /opt/zammad/public/assets/chat-mock.html
+docker compose exec -u root zammad-nginx chown zammad:zammad /opt/zammad/public/assets/chat-mock.html
+
 if [ -n "$CI" ]
 then
   # The suite and its packages, while Zammad initializes. The image brings

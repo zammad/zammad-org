@@ -167,9 +167,11 @@ test.describe('usage advanced features', () => {
     await page.waitForTimeout(300)
   }
 
-  // Picks the first option of a select field that matches `search`.
-  const pick = async (page, label, search) => {
-    await textIn(page.locator('label'), label).click({ force: true })
+  // Picks the first option of a select field that matches `search`. The label is
+  // sr-only in a narrow panel, so click the combobox inside the flyout: a forced
+  // click on the label can land on the backdrop and close the flyout.
+  const pick = async (page, flyout, name, search) => {
+    await flyout.getByRole('combobox', { name }).click()
     await page.waitForTimeout(300)
     await page.keyboard.type(search)
     await page.waitForTimeout(300)
@@ -183,14 +185,16 @@ test.describe('usage advanced features', () => {
     await button(page, 'Bulk actions').click()
     const flyout = page.locator('[id="flyout-tickets-bulk-edit"]')
     await expect(flyout).toBeVisible()
+    // The fields come from the form updater, so wait for them before interacting.
+    await expect(flyout.getByRole('combobox', { name: 'Group' })).toBeVisible({ timeout: 30_000 })
     await page.waitForTimeout(1000) // flyout transition
     // A narrower panel makes for a smaller screenshot.
     const resize = page.locator('[aria-label="Resize side panel"]')
     await resize.focus()
     for (let i = 0; i < 54; i += 1) await page.keyboard.press('ArrowRight')
     await page.waitForTimeout(300)
-    await pick(page, 'Group', 'Infrastructure')
-    await pick(page, 'Owner', 'Jackson')
+    await pick(page, flyout, 'Group', 'Infrastructure')
+    await pick(page, flyout, 'Owner', 'Jackson')
     // The narrowed flyout makes FormKit render the label as sr-only, so click
     // the switch itself: it takes its accessible name from that label.
     await flyout.getByRole('switch', { name: 'Note' }).click()

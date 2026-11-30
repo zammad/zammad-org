@@ -20,7 +20,11 @@ test.describe('editor', () => {
     }).toPass({ timeout: 30_000 })
     await editor.click()
     await page.keyboard.type("Thank you for contacting us regarding the issue you're experiencing with your CPU ")
-    await page.locator('button[aria-label="Format as bold"]').click()
+    // The toolbar enables its buttons once the editor has the input, which lags behind on a loaded CI runner.
+    await expect(editor).toContainText('CPU')
+    const bold = page.locator('button[aria-label="Format as bold"]')
+    await expect(bold).toBeEnabled()
+    await bold.click()
     // The click can take the focus; the editor keeps the bold mark for the
     // text typed next.
     await editor.focus()

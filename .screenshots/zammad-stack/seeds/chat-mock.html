@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Mock shop</title>
+  </head>
+  <body>
+    <!-- The customer side of the chat screenshots: a page that only embeds the widget, nothing to document. -->
+    <script src="/assets/chat/chat-no-jquery.min.js"></script>
+    <script>
+      new ZammadChat({
+        chatId: 1,
+        host: (location.protocol === 'https:' ? 'wss://' : 'ws://') + location.host + '/ws',
+        show: true,
+        title: 'Chat with us!',
+      })
+    </script>
+  </body>
+</html>
