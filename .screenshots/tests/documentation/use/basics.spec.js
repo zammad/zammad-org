@@ -106,11 +106,16 @@ test.describe('ticket sidebar', () => {
   })
 
   test('article reply pinned', async ({ page }) => {
-    await page.goto('/desktop/tickets/6')
+    // The reply area is attached before the article list has rendered, and the
+    // panel moves while it settles. Click through the settled view, and let
+    // the clicks wait for a stable, uncovered target instead of firing them at
+    // a position that may be stale by the time they land.
+    await openTicket(page, 6)
     await openNoteForm(page)
-    await page.locator('button[aria-label="Pin this panel"]').click({ force: true })
+    await page.locator('button[aria-label="Pin this panel"]').click()
+    await expect(page.locator('button[aria-label="Unpin this panel"]')).toBeVisible()
     const resize = page.locator('button[aria-label="Resize article panel"]')
-    await resize.click({ force: true })
+    await resize.click()
     // About 460px: 34 steps of 5px on top of the default 290px.
     for (let i = 0; i < 34; i += 1) await resize.press('ArrowUp')
     await expect(page.locator('div[style*="height"]', { has: replyForm(page) }).last()).toHaveAttribute(

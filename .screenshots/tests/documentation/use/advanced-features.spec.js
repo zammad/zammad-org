@@ -191,7 +191,9 @@ test.describe('usage advanced features', () => {
     await page.waitForTimeout(300)
     await pick(page, 'Group', 'Infrastructure')
     await pick(page, 'Owner', 'Jackson')
-    await textIn(page.locator('label'), 'Note').click()
+    // The narrowed flyout makes FormKit render the label as sr-only, so click
+    // the switch itself: it takes its accessible name from that label.
+    await flyout.getByRole('switch', { name: 'Note' }).click()
     await page.locator('[name="body"]').click()
     await page.keyboard.type('Hi Jackson, can you please take care of these tickets? Thanks!')
     await screenshot(
