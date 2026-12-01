@@ -24,7 +24,8 @@
               "user": "",
               "password": "",
               "domain": "zammad.example.com"
-            }
+            },
+            "internal_only": false
           }
         },
         "active": true

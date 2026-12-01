@@ -1,0 +1,11 @@
+{
+  "adapter": "smtp",
+  "test_address": "admin@example.com",
+  "options": {
+    "host": "smtp.example.com",
+    "port": 25,
+    "ssl": true,
+    "user": "zammad@example.com",
+    "password": ""
+  }
+}

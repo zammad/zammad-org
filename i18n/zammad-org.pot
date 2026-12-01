@@ -11890,7 +11890,7 @@ msgstr ""
 #: src/en/reference/rest-api/checklist.md:130
 #: src/en/reference/rest-api/checklist.md:211
 #: src/en/reference/rest-api/core-workflow.md:87
-#: src/en/reference/rest-api/email-notification.md:165
+#: src/en/reference/rest-api/email-notification.md:235
 #: src/en/reference/rest-api/group.md:62
 #: src/en/reference/rest-api/notification.md:44
 #: src/en/reference/rest-api/object.md:211
@@ -14496,9 +14496,10 @@ msgstr ""
 #: src/en/reference/rest-api/cti.md:129 src/en/reference/rest-api/cti.md:172
 #: src/en/reference/rest-api/cti.md:289 src/en/reference/rest-api/cti.md:332
 #: src/en/reference/rest-api/cti.md:411 src/en/reference/rest-api/cti.md:454
-#: src/en/reference/rest-api/email-notification.md:56
-#: src/en/reference/rest-api/email-notification.md:149
-#: src/en/reference/rest-api/email-notification.md:176
+#: src/en/reference/rest-api/email-notification.md:63
+#: src/en/reference/rest-api/email-notification.md:128
+#: src/en/reference/rest-api/email-notification.md:219
+#: src/en/reference/rest-api/email-notification.md:246
 #: src/en/reference/rest-api/group.md:47 src/en/reference/rest-api/group.md:68
 #: src/en/reference/rest-api/knowledgebase.md:49
 #: src/en/reference/rest-api/knowledgebase.md:82
@@ -22596,7 +22597,7 @@ msgstr ""
 #: src/en/reference/rest-api/checklist.md:109
 #: src/en/reference/rest-api/checklist.md:190
 #: src/en/reference/rest-api/core-workflow.md:58
-#: src/en/reference/rest-api/email-notification.md:136
+#: src/en/reference/rest-api/email-notification.md:206
 #: src/en/reference/rest-api/group.md:41
 #: src/en/reference/rest-api/knowledgebase.md:158
 #: src/en/reference/rest-api/knowledgebase.md:285
@@ -22754,7 +22755,7 @@ msgstr ""
 #: src/en/reference/rest-api/checklist.md:165
 #: src/en/reference/rest-api/core-workflow.md:21
 #: src/en/reference/rest-api/email-notification.md:17
-#: src/en/reference/rest-api/email-notification.md:109
+#: src/en/reference/rest-api/email-notification.md:179
 #: src/en/reference/rest-api/group.md:17
 #: src/en/reference/rest-api/mentions.md:14
 #: src/en/reference/rest-api/notification.md:15
@@ -22812,7 +22813,7 @@ msgstr ""
 #: src/en/reference/rest-api/checklist.md:97
 #: src/en/reference/rest-api/checklist.md:177
 #: src/en/reference/rest-api/core-workflow.md:40
-#: src/en/reference/rest-api/email-notification.md:124
+#: src/en/reference/rest-api/email-notification.md:194
 #: src/en/reference/rest-api/group.md:29
 #: src/en/reference/rest-api/knowledgebase.md:31
 #: src/en/reference/rest-api/knowledgebase.md:146
@@ -23150,7 +23151,7 @@ msgstr ""
 #: src/en/reference/rest-api/checklist.md:151
 #: src/en/reference/rest-api/checklist.md:233
 #: src/en/reference/rest-api/core-workflow.md:117
-#: src/en/reference/rest-api/email-notification.md:192
+#: src/en/reference/rest-api/email-notification.md:262
 #: src/en/reference/rest-api/group.md:83
 #: src/en/reference/rest-api/knowledgebase.md:200
 #: src/en/reference/rest-api/knowledgebase.md:327
@@ -24510,10 +24511,10 @@ msgstr ""
 
 #. type: Plain text
 #: src/en/reference/rest-api/email-notification.md:20
-#: src/en/reference/rest-api/email-notification.md:45
-#: src/en/reference/rest-api/email-notification.md:139
-#: src/en/reference/rest-api/email-notification.md:168
-#: src/en/reference/rest-api/email-notification.md:195
+#: src/en/reference/rest-api/email-notification.md:50
+#: src/en/reference/rest-api/email-notification.md:209
+#: src/en/reference/rest-api/email-notification.md:238
+#: src/en/reference/rest-api/email-notification.md:265
 #, markdown-text
 msgid "Required permission: `admin.channel_email`"
 msgstr ""
@@ -24554,32 +24555,45 @@ msgid ""
 "afterward.\n"
 msgstr ""
 
+#. type: Plain text
+#: src/en/reference/rest-api/email-notification.md:46
+#, markdown-text
+msgid ""
+"`internal_only` is `true` for a channel which was verified with a "
+"`test_address` of the admin's choice instead of the external test address, "
+"see _Internal-only server_ below. Channels which were saved before Zammad "
+"7.4 have no such key."
+msgstr ""
+
 #. type: Title ##
-#: src/en/reference/rest-api/email-notification.md:42
+#: src/en/reference/rest-api/email-notification.md:47
 #, markdown-text, no-wrap
 msgid "Configure"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/rest-api/email-notification.md:47
+#: src/en/reference/rest-api/email-notification.md:52
 #, markdown-text
 msgid "`POST`-Request sent: `/api/v1/channels_email_notification`"
 msgstr ""
 
 #. type: Fenced div block (info)
-#: src/en/reference/rest-api/email-notification.md:48
+#: src/en/reference/rest-api/email-notification.md:53
 #, no-wrap
 msgid ""
 "Pass the adapter settings in a top-level `options` key as shown below.\n"
 "Other key names, such as `new_configuration` (the parameter name of the\n"
 "internal service class "
 "`Service::System::SetEmailNotificationConfiguration`),\n"
-"are not rejected with a validation error. The request fails with an\n"
-"unhandled `undefined method 'downcase' for nil` error instead.\n"
+"are not rejected with a validation error. The check runs with an empty\n"
+"configuration, fails to connect and answers `result: invalid` with\n"
+"`\"invalid_field\": {\"host\": true}`. A request without `adapter` answers "
+"with\n"
+"HTTP 422.\n"
 msgstr ""
 
 #. type: Fenced div block (details|tabs key:reqres)
-#: src/en/reference/rest-api/email-notification.md:56
+#: src/en/reference/rest-api/email-notification.md:63
 #, no-wrap
 msgid ""
 "\n"
@@ -24594,7 +24608,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (info)
-#: src/en/reference/rest-api/email-notification.md:72
+#: src/en/reference/rest-api/email-notification.md:79
 #, no-wrap
 msgid ""
 "This call does double duty: it tests the connection live, sending a real\n"
@@ -24608,7 +24622,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (details)
-#: src/en/reference/rest-api/email-notification.md:83
+#: src/en/reference/rest-api/email-notification.md:90
 #, no-wrap
 msgid ""
 "\n"
@@ -24618,7 +24632,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (info)
-#: src/en/reference/rest-api/email-notification.md:89
+#: src/en/reference/rest-api/email-notification.md:96
 #, no-wrap
 msgid ""
 "`POST /api/v1/channels_email_probe` is not an alternative to this\n"
@@ -24630,7 +24644,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (details)
-#: src/en/reference/rest-api/email-notification.md:98
+#: src/en/reference/rest-api/email-notification.md:105
 #, no-wrap
 msgid ""
 "\n"
@@ -24639,13 +24653,110 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/reference/rest-api/email-notification.md:104
+#: src/en/reference/rest-api/email-notification.md:111
+#, markdown-text, no-wrap
+msgid "Internal-only server"
+msgstr ""
+
+#. type: Plain text
+#: src/en/reference/rest-api/email-notification.md:117
+#, markdown-text
+msgid ""
+"Some email servers only deliver to recipients inside the organization and "
+"refuse the test email to `verify-external-smtp-sending@discard.zammad.org`, "
+"although host, port and login are correct. Such a refusal answers `result: "
+"invalid`, `refused: true` and the reply of the server in `message`:"
+msgstr ""
+
+#. type: Fenced div block (details)
+#: src/en/reference/rest-api/email-notification.md:118
+#, no-wrap
+msgid ""
+"\n"
+"<<< @/fixtures/rest-api/email_notification/post-refused-res.json\n"
+"\n"
+msgstr ""
+
+#. type: Plain text
+#: src/en/reference/rest-api/email-notification.md:127
+#, markdown-text
+msgid ""
+"Only the `smtp` adapter has a way out of this: send the same request again "
+"with a top-level `test_address`, and the test email goes to that address "
+"instead of the external one."
+msgstr ""
+
+#. type: Fenced div block (details|tabs key:reqres)
+#: src/en/reference/rest-api/email-notification.md:128
+#, no-wrap
+msgid ""
+"\n"
+"=== Request\n"
+"\n"
+"<<< @/fixtures/rest-api/email_notification/post-internal-only-req.json\n"
+"\n"
+"=== Response\n"
+"\n"
+"<<< @/fixtures/rest-api/email_notification/post-res.json\n"
+"\n"
+msgstr ""
+
+#. type: Plain text
+#: src/en/reference/rest-api/email-notification.md:146
+#, markdown-text
+msgid ""
+"A server which accepts this email saves the channel as internal-only, and "
+"_List_ then shows `\"internal_only\": true` for the channel."
+msgstr ""
+
+#. type: Fenced div block (info)
+#: src/en/reference/rest-api/email-notification.md:147
+#, no-wrap
+msgid ""
+"With `smtp`, `test_address` has to be a valid email address. Otherwise the\n"
+"request answers `result: invalid` with\n"
+"`\"invalid_field\": {\"test_address\": true}` and sends no test email. The\n"
+"address is used for the check only and is not stored.\n"
+"\n"
+"`internal_only` is no request parameter: a value in the payload is "
+"ignored,\n"
+"only an accepted `test_address` marks the channel as internal-only. The\n"
+"`sendmail` adapter ignores `test_address` and runs the usual check.\n"
+"\n"
+"A server which refuses this address as well answers `result: invalid`\n"
+"without `refused`.\n"
+msgstr ""
+
+#. type: Plain text
+#: src/en/reference/rest-api/email-notification.md:166
+#, markdown-text
+msgid ""
+"A notification channel which was verified this way sends every notification "
+"and system email through this server. Zammad neither falls back to another "
+"server nor holds an email back when the server refuses a recipient outside "
+"the organization, so for example a password reset to a customer is not "
+"delivered."
+msgstr ""
+
+#. type: Fenced div block (info)
+#: src/en/reference/rest-api/email-notification.md:167
+#, no-wrap
+msgid ""
+"Before Zammad 7.4, the replies \"Recipient address rejected\" and \"Sender\n"
+"address rejected: Domain not found\" passed the check with `result: ok` "
+"and\n"
+"the reply of the server in `notice`. Both count as a refusal now, and\n"
+"`notice` is no longer part of the response.\n"
+msgstr ""
+
+#. type: Title ##
+#: src/en/reference/rest-api/email-notification.md:174
 #, markdown-text, no-wrap
 msgid "Sender address"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/rest-api/email-notification.md:108
+#: src/en/reference/rest-api/email-notification.md:178
 #, markdown-text
 msgid ""
 "The local sender identity used for outbound notification email is managed as "
@@ -24653,20 +24764,20 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/rest-api/email-notification.md:112
-#: src/en/reference/rest-api/email-notification.md:127
+#: src/en/reference/rest-api/email-notification.md:182
+#: src/en/reference/rest-api/email-notification.md:197
 #, markdown-text
 msgid "Required permission: `admin.channel_email` **or** `ticket.agent`"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/rest-api/email-notification.md:114
+#: src/en/reference/rest-api/email-notification.md:184
 #, markdown-text
 msgid "`GET`-Request sent: `/api/v1/email_addresses`"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/rest-api/email-notification.md:117
+#: src/en/reference/rest-api/email-notification.md:187
 #, markdown-text
 msgid ""
 "Returns an array of objects, each shaped like the single object shown in the "
@@ -24674,7 +24785,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (details)
-#: src/en/reference/rest-api/email-notification.md:118
+#: src/en/reference/rest-api/email-notification.md:188
 #, no-wrap
 msgid ""
 "\n"
@@ -24683,13 +24794,13 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/rest-api/email-notification.md:129
+#: src/en/reference/rest-api/email-notification.md:199
 #, markdown-text
 msgid "`GET`-Request sent: `/api/v1/email_addresses/{id}`"
 msgstr ""
 
 #. type: Fenced div block (details)
-#: src/en/reference/rest-api/email-notification.md:130
+#: src/en/reference/rest-api/email-notification.md:200
 #, no-wrap
 msgid ""
 "\n"
@@ -24698,13 +24809,13 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/rest-api/email-notification.md:141
+#: src/en/reference/rest-api/email-notification.md:211
 #, markdown-text
 msgid "`POST`-Request sent: `/api/v1/email_addresses`"
 msgstr ""
 
 #. type: Fenced div block (info)
-#: src/en/reference/rest-api/email-notification.md:142
+#: src/en/reference/rest-api/email-notification.md:212
 #, no-wrap
 msgid ""
 "`channel_id` is a reference, not a validation target: an ID that doesn't\n"
@@ -24714,7 +24825,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (details|tabs key:reqres)
-#: src/en/reference/rest-api/email-notification.md:149
+#: src/en/reference/rest-api/email-notification.md:219
 #, no-wrap
 msgid ""
 "\n"
@@ -24729,13 +24840,13 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/rest-api/email-notification.md:170
+#: src/en/reference/rest-api/email-notification.md:240
 #, markdown-text
 msgid "`PUT`-Request sent: `/api/v1/email_addresses/{id}`"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/rest-api/email-notification.md:175
+#: src/en/reference/rest-api/email-notification.md:245
 #, markdown-text
 msgid ""
 "Payload shape is identical to Create. Sending the full Create payload to an "
@@ -24745,7 +24856,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (details|tabs key:reqres)
-#: src/en/reference/rest-api/email-notification.md:176
+#: src/en/reference/rest-api/email-notification.md:246
 #, no-wrap
 msgid ""
 "\n"
@@ -24760,7 +24871,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (danger)
-#: src/en/reference/rest-api/email-notification.md:196
+#: src/en/reference/rest-api/email-notification.md:266
 #, no-wrap
 msgid ""
 "**This is a permanent removal**\n"
@@ -24772,13 +24883,13 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/rest-api/email-notification.md:206
+#: src/en/reference/rest-api/email-notification.md:276
 #, markdown-text
 msgid "`DELETE`-Request sent: `/api/v1/email_addresses/{id}`"
 msgstr ""
 
 #. type: Fenced div block (details)
-#: src/en/reference/rest-api/email-notification.md:207
+#: src/en/reference/rest-api/email-notification.md:277
 #, no-wrap
 msgid ""
 "\n"

@@ -10,11 +10,12 @@
       "ssl": true,
       "user": "",
       "password": "",
-      "domain": "zammad.example.com",
-      "enable_starttls_auto": true
-    },
-    "controller": "channels_email",
-    "action": "notification"
+      "domain": "zammad.example.com"
+    }
   },
-  "message": "Connection refused - Network connection to smtp.example.com could not be established: Connection refused - connect(2) for smtp.example.com:25"
+  "message": "Connection refused - Network connection to smtp.example.com could not be established: Connection refused - connect(2) for smtp.example.com:25",
+  "message_human": "The connection was refused.",
+  "invalid_field": {
+    "host": true
+  }
 }

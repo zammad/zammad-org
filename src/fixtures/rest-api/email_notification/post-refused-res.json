@@ -1,0 +1,19 @@
+// HTTP-Code 200 OK
+
+{
+  "result": "invalid",
+  "settings": {
+    "adapter": "smtp",
+    "options": {
+      "host": "smtp.example.com",
+      "port": 25,
+      "ssl": true,
+      "user": "zammad@example.com",
+      "password": "**********"
+    }
+  },
+  "message": "smtp.example.com: 554 5.7.1 Relay access denied",
+  "message_human": null,
+  "invalid_field": {},
+  "refused": true
+}

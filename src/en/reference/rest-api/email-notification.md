@@ -39,6 +39,11 @@ whichever one was previously active. In the response above, `sendmail`
 afterward.
 :::
 
+`internal_only` is `true` for a channel which was verified with a
+`test_address` of the admin's choice instead of the external test address,
+see _Internal-only server_ below. Channels which were saved before Zammad
+7.4 have no such key.
+
 ## Configure
 
 Required permission: `admin.channel_email`
@@ -49,8 +54,10 @@ Required permission: `admin.channel_email`
 Pass the adapter settings in a top-level `options` key as shown below.
 Other key names, such as `new_configuration` (the parameter name of the
 internal service class `Service::System::SetEmailNotificationConfiguration`),
-are not rejected with a validation error. The request fails with an
-unhandled `undefined method 'downcase' for nil` error instead.
+are not rejected with a validation error. The check runs with an empty
+configuration, fails to connect and answers `result: invalid` with
+`"invalid_field": {"host": true}`. A request without `adapter` answers with
+HTTP 422.
 :::
 
 :::: details
@@ -99,6 +106,69 @@ outbound settings are correct.
 
 <<< @/fixtures/rest-api/email_notification/probe-outbound-only-res.json
 
+:::
+
+## Internal-only server
+
+Some email servers only deliver to recipients inside the organization and
+refuse the test email to `verify-external-smtp-sending@discard.zammad.org`,
+although host, port and login are correct. Such a refusal answers
+`result: invalid`, `refused: true` and the reply of the server in `message`:
+
+::: details
+
+<<< @/fixtures/rest-api/email_notification/post-refused-res.json
+
+:::
+
+Only the `smtp` adapter has a way out of this: send the same request again
+with a top-level `test_address`, and the test email goes to that address
+instead of the external one.
+
+:::: details
+
+::: tabs key:reqres
+
+=== Request
+
+<<< @/fixtures/rest-api/email_notification/post-internal-only-req.json
+
+=== Response
+
+<<< @/fixtures/rest-api/email_notification/post-res.json
+
+:::
+
+::::
+
+A server which accepts this email saves the channel as internal-only, and
+_List_ then shows `"internal_only": true` for the channel.
+
+::: info
+With `smtp`, `test_address` has to be a valid email address. Otherwise the
+request answers `result: invalid` with
+`"invalid_field": {"test_address": true}` and sends no test email. The
+address is used for the check only and is not stored.
+
+`internal_only` is no request parameter: a value in the payload is ignored,
+only an accepted `test_address` marks the channel as internal-only. The
+`sendmail` adapter ignores `test_address` and runs the usual check.
+
+A server which refuses this address as well answers `result: invalid`
+without `refused`.
+:::
+
+A notification channel which was verified this way sends every notification
+and system email through this server. Zammad neither falls back to another
+server nor holds an email back when the server refuses a recipient outside
+the organization, so for example a password reset to a customer is not
+delivered.
+
+::: info
+Before Zammad 7.4, the replies "Recipient address rejected" and "Sender
+address rejected: Domain not found" passed the check with `result: ok` and
+the reply of the server in `notice`. Both count as a refusal now, and
+`notice` is no longer part of the response.
 :::
 
 ## Sender address
