@@ -93,6 +93,9 @@ with some [examples](#examples) about how to format and structure the content.
   This supports the maintainability of the documentation because the screenshots are re-generated every night. Please
   note that the usage of the screenshot suite is not part of this documentation.
 - Provide step-by-step instructions with clear explanations.
+- When instructions involve a tool beyond Zammad, it is often better to describe what Zammad needs and to point to
+  the vendor's own documentation for tool-specific steps, because screenshots and click paths of external UIs age
+  quickly.
 - Use examples or scenarios to illustrate concepts.
 - Include relevant images or diagrams when necessary.
 - Spell abbreviations full the first time they are used or include them in the glossary and link to them. Broadly used

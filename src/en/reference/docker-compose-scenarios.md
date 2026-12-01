@@ -9,8 +9,8 @@ order: 5
 
 If the "vanilla" Zammad stack doesn't cover your use-case, you can use one of the pre-defined scenarios. We don't
 recommend to change the Compose files locally, because it will be hard to keep track of upstream changes for the stack
-then. This is why you should either use Portainer's repository build method or clone the repository and update it
-regularly, when using Docker Compose.
+then. This is why you should either let your Docker front end build the stack from the repository or clone the
+repository and update it regularly, when using Docker Compose.
 
 The following scenarios are supported and explained further below:
 
@@ -33,22 +33,18 @@ You can find the files in the [Zammad Docker Compose repository](https://github.
 
 ## General usage
 
-:::: tabs
+### Command line
 
-=== Docker Compose
-
-To use a scenario, list its compose file in the `COMPOSE_FILE` environment variable. Either create a `.env` file or
-copy and rename the `.env.dist` in the cloned repository folder. The main compose file must be specified first,
-followed by one or more scenarios, separated by a colon (`:`). The files are applied in the order given. Replace the
-placeholder in curly brackets with the filename of the scenario you want to use.
+To use a scenario, list its compose files in the `COMPOSE_FILE` environment variable. Either create a `.env` file
+or copy and rename the `.env.dist` in the cloned repository folder. The main compose file comes first, followed by
+one or more scenarios, separated by a colon (`:`), and the files are applied in that order. Replace the placeholder
+in curly brackets with the filename of the scenario you want to use.
 
 **Example with two scenario placeholders:**
 
 ``` sh
 COMPOSE_FILE=docker-compose.yml:scenarios/{scenario you want to use}.yml:scenarios/{another scenario you want to use}.yml
 ```
-
-After specifying the scenarios, start the stack with `docker compose up -d`.
 
 ::: info
 
@@ -57,17 +53,22 @@ to use it, make sure to append it to the environment variable's list.
 
 :::
 
-=== Portainer
+After specifying the scenarios, start the stack with `docker compose up -d`.
 
-Follow the [general deployment guide](/en/get-started/installation/docker) and apply the following changes.
+### Graphical front end
 
-Below the "Compose path" field, click on the `Add file` button. This opens the "Additional paths" section where you
-can specify the scenario you want to use. Add `scenarios/{scenario you want to use}.yml` and replace the last part in
-`{}` brackets with the name of one of the scenario files. You can even combine the scenarios by adding additional paths.
+Add the same files to the stack definition: the main compose file first, then
+`scenarios/{scenario you want to use}.yml`, with `{}` replaced by the name of one of the scenario files. Scenarios
+can be combined by adding further files. Your front end has to apply multiple compose files in that order; if it
+can't, deploy from the cloned repository [with the command line](#command-line) instead. When switching a stack
+that already runs, keep two things in mind:
 
-![Portainer additional paths configuration](/screenshots/get-started/installation/portainer-additional-paths.png)
-
-::::
+- **Project name**: Compose must address the existing stack, not a new one. Set `COMPOSE_PROJECT_NAME` in the
+  `.env` file to the stack's name or pass the `-p` option with that name. Otherwise, the new project runs beside
+  the existing one and conflicts with it on published host ports.
+- **Stack settings**: copy the environment values you configured in the front end, e.g. `NGINX_EXPOSE_PORT`, into
+  the `.env` file and list the stack's scenario files in `COMPOSE_FILE`. Otherwise, Compose applies the recipe
+  defaults and may recreate `zammad-nginx` on a different host port.
 
 ## Making the stack available via HTTPS
 

@@ -211,13 +211,6 @@ If you want to update Zammad to a specific version, use the `VERSION` environmen
 with further explanation) and specify the version number.
 :::
 
-### Updating Portainer based installations
-
-In your Zammad stack, click on `Pull and redeploy`, activate
-**Re-pull image and redeploy** and click on `Update`.
-
-![Highlighted stack update in Portainer](/screenshots/get-started/installation/portainer-stack-update.png)
-
 ### Updating Docker Compose based installations
 
 ```sh
@@ -236,13 +229,25 @@ docker compose pull
 docker compose up -d
 ```
 
+### Updating graphical UI based installations
+
+If you deployed the stack with a graphical Docker front end, pull the updated images before or during the
+redeployment. Redeploying alone keeps the images cached on the Docker host, so Zammad would run the old version.
+Which files the redeployment uses depends on how the stack was created:
+
+- **Deployed from a repository**: redeploy the stack from the same repository, so the front end fetches the updated
+  files.
+- **Created from a pasted Compose recipe**: when a release changes the recipe, replace the Compose content with the
+  current [docker-compose.yml](https://raw.githubusercontent.com/zammad/zammad-docker-compose/master/docker-compose.yml){target=_blank}
+  before redeploying. Keep dependency versions compatible with the Zammad version you run: the recipe defaults
+  track the latest release, so pin variables like `ELASTICSEARCH_VERSION` in your environment if you stay on an
+  older `VERSION`. Merge your own adjustments and scenario settings into the fresh recipe first, in the order
+  described under [Customizing the Zammad Stack](/en/get-started/installation/docker#customizing-the-zammad-stack),
+  or they are lost with the replaced content.
+
 ### Rebuild Elasticsearch index <Badge type="tip" text="optional" />
 
 Only needed if the release note tells you to rebuild the Elasticsearch index.
-
-::: tabs key:docker-portainer
-
-=== Docker Compose
 
 Without specifying CPU cores:
 
@@ -256,21 +261,5 @@ With specifying CPU cores to use (example 8):
 docker compose run --rm zammad-railsserver bundle exec rake zammad:searchindex:rebuild[8]
 ```
 
-=== Portainer
-
-Open the [console via Portainer's GUI](/en/get-started/installation/docker#how-to-run-commands-in-the-stack) with the
-standard entrypoint `/bin/bash` and run:
-
-Without specifying CPU cores to use:
-
-```sh
-bundle exec rake zammad:searchindex:rebuild
-```
-
-With specifying CPU cores to use (example 8):
-
-```sh
-bundle exec rake zammad:searchindex:rebuild[8]
-```
-
-:::
+If you don't use the Docker Compose CLI, open a console on the running `zammad-railsserver` container in your Docker
+front end and run the same `bundle exec` commands there.

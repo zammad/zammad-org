@@ -25,26 +25,18 @@ By default, a backup is created at 3 o'clock each night. The backup is stored in
 container under `/var/tmp/zammad`. To trigger a one-time backup manually, use one of the commands below, depending
 on your deployment method.
 
-::: tabs key:docker-portainer
-
-=== Docker Compose
-
 In your Docker Compose directory, run:
 
 ```sh
 docker compose run --rm --env BACKUP_ONCE=true zammad-backup
 ```
 
-=== Portainer
-
-Open the [console via Portainer's GUI](/en/get-started/installation/docker#how-to-run-commands-in-the-stack) for the
-**zammad-backup** container with the standard entrypoint `/bin/bash` and run:
+If you don't use the Docker Compose CLI, open a console on the running **zammad-backup** container in your Docker
+front end and run:
 
 ```sh
 BACKUP_ONCE=true bin/docker-entrypoint zammad-backup
 ```
-
-:::
 
 ## Restore
 
@@ -65,10 +57,6 @@ BACKUP_ONCE=true bin/docker-entrypoint zammad-backup
    degraded and some data may be temporarily unavailable in search results. Use one of the commands below, depending
    on your deployment method.
 
-::: tabs key:docker-portainer
-
-=== Docker Compose
-
 Without specifying CPU cores:
 
 ```sh
@@ -81,21 +69,5 @@ With specifying CPU cores to use (example 8):
 docker compose run --rm zammad-railsserver bundle exec rake zammad:searchindex:rebuild[8]
 ```
 
-=== Portainer
-
-Open the [console via Portainer's GUI](/en/get-started/installation/docker#how-to-run-commands-in-the-stack) with the
-standard entrypoint `/bin/bash` and run:
-
-Without specifying CPU cores to use:
-
-```sh
-bundle exec rake zammad:searchindex:rebuild
-```
-
-With specifying CPU cores to use (example 8):
-
-```sh
-bundle exec rake zammad:searchindex:rebuild[8]
-```
-
-:::
+If you don't use the Docker Compose CLI, open a console on the running `zammad-railsserver` container in your Docker
+front end and run the same `bundle exec` commands there.

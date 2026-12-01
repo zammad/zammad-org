@@ -25,7 +25,7 @@ In NPM, add a new proxy host with the following parameters:
 
 - **Domain Names**: the domain under which you want to publish your knowledge base
 - **Forwarded Hostname / IP**: the host/IP of your Zammad instance
-- **Forward Port**: the port of your Zammad (by default `8080` in Portainer deployment)
+- **Forward Port**: the port of your Zammad (by default `8080` in the Docker Compose stack)
 
 ![Screenshot shows NPM configuration dialog with details tab](/screenshots/tutorials/custom-kb-url/npm-details-tab.png)
 

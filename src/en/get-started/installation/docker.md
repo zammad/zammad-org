@@ -5,14 +5,13 @@ order: 3
 
 # Docker installation
 
-Zammad can be deployed using Docker Compose. You can even use graphical Docker
-front ends like [Portainer](https://www.portainer.io/){target=_blank}.
+Zammad can be deployed using Docker Compose, either from the command line or from any graphical Docker front end
+that can create Compose stacks on a standalone Docker host. Docker Swarm is not supported.
 
 ::: info
 
-We do not provide support in terms of Docker (-Compose) or Portainer specific
-problems. If you choose to run Zammad via Docker, support is only provided for
-the Zammad application.
+We document the Zammad application and its Compose stack, not the surrounding Docker tooling. If you choose to run
+Zammad via Docker, support is only provided for the Zammad application.
 :::
 
 ## Prerequisites
@@ -60,42 +59,23 @@ Optional: Use an additional `.yml` file to use a pre-defined scenario. Read on i
 After the stack is ready, you can access Zammad via the configured Docker host
 and port, e.g. `http://localhost:8080/`.
 
-## Deployment with Portainer
+## Deployment with a graphical UI
 
-The easiest way to get Zammad running is via a graphical Docker UI. We
-recommend [Portainer](https://www.portainer.io/){target=_blank}. For
-installation instructions, check out
-[Portainer's documentation](https://docs.portainer.io/){target=_blank}.
+Stack-capable Docker front ends (web UIs that create Compose stacks) deploy Zammad with the same values a
+repository build uses:
 
-### Step 1: Add stack
+- **Repository**: `https://github.com/zammad/zammad-docker-compose`
+- **Reference / branch**: `master`
+- **Compose path**: `docker-compose.yml`
 
-In the Portainer GUI (e.g. `https://yourdomain.tld:9443`), choose your
-target environment, select **Stacks** and click on `Add stack` as you can see in
-the screenshot below.
+If your front end supports it and you'd rather add a Compose recipe than build from a repository, copy the default
+from [docker-compose.yml](https://raw.githubusercontent.com/zammad/zammad-docker-compose/master/docker-compose.yml){target=_blank}.
 
-![Screenshot in the Stacks section and highlighted "Add stack".](/screenshots/get-started/installation/portainer-stacks.png)
+Give the stack a name of your choice and deploy it. The first deployment may take a while until the Docker images are
+fetched. After the stack is ready, you can access Zammad via the configured Docker host and port,
+e.g. `http://localhost:8080/`.
 
-### Step 2: Build from repository
-
-Switch to **Repository** build method and provide the information below:
-
-- **Name**: enter a desired name of the stack
-- **Repository URL**: `https://github.com/zammad/zammad-docker-compose`
-- **Repository reference**: `refs/heads/master`
-- **Compose path**: `docker-compose.yml` (default)
-
-In case our default environment is not what you are looking for, you can customize the stack using predefined scenarios
-and adjust environment variables. Jump to the [customization section](#customizing-the-zammad-stack) below to find more
-information.
-
-![Stack creation with provided information in Repository screen](/screenshots/get-started/installation/portainer-stack-creation.png)
-
-### Step 3: Deploy the stack
-
-Finally, click the `Deploy the stack` button. The first time, it may take some time until the Docker images are fetched.
-
-After the stack is ready, you can access Zammad via the configured Docker host
-and port, e.g. `http://localhost:8080/`.
+For the clicks that are specific to your front end, see its own documentation.
 
 ## Exposing the stack via HTTPS
 
@@ -129,10 +109,6 @@ belong only to your instance. See the
 Execute commands in your Docker stack by calling `rails` or `rake` via one of the following methods by using
 `bundle exec`.
 
-:::: tabs key:docker-portainer
-
-=== Docker Compose
-
 Directly execute a specific command:
 
 ```sh
@@ -157,27 +133,10 @@ place `pp` (pretty print) in front of your Rails command. This leads to an
 output in your terminal.
 :::
 
-=== Portainer
+If you don't use the Docker Compose CLI, open a console on the running `zammad-railsserver` container in your Docker
+front end and run the same `bundle exec` commands there.
 
-In your Portainer GUI, go to the container view and select the running Rails container from your Zammad stack. Click
-on the **Exec Console** icon in the "Quick Actions" column, select the standard `/bin/bash` entrypoint and click
-**Connect**.
-
-![Portainer console execution](/screenshots/get-started/installation/portainer-exec-console.png){width=80%}
-
-Run the interactive Rails console by executing:
-
-```sh
-bundle exec rails c
-```
-
-Directly execute a specific command:
-
-```sh
-bundle exec rails r '...your rails command here...'
-```
-
-::::
+## Software bill of materials
 
 The Zammad image from 7.4 on carries a [software bill of materials](/en/reference/software-bill-of-materials), which
 you can read out of the image without running it.

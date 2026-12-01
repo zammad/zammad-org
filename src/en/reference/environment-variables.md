@@ -319,7 +319,7 @@ when connecting to external services (e.g. OAuth providers, webhooks, or integra
 
 It depends on how you installed Zammad (package, Docker). Either set it via `zammad config` command as you can see
 below, use your system's way of setting variables via command line (e.g. `export VARIABLE=value)`, place an `.env` file
-in the directory or even use a GUI like Portainer to define them for a Docker installation.
+in the directory or even use a graphical Docker front end to define them for a Docker installation.
 
 Examples for package installations:
 

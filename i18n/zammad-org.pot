@@ -944,13 +944,13 @@ msgid "Style"
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:101
+#: src/en/contribute/style-guide.md:104
 #, markdown-text
 msgid "Use short and clear sentences and prioritize information over complexity."
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:101
+#: src/en/contribute/style-guide.md:104
 #, markdown-text
 msgid ""
 "Use sentence case for page titles and headings. Capitalize the first word "
@@ -959,7 +959,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:101
+#: src/en/contribute/style-guide.md:104
 #, markdown-text
 msgid ""
 "Use breadcrumb separation for paths and locations with `>` as separator and "
@@ -967,19 +967,19 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:101
+#: src/en/contribute/style-guide.md:104
 #, markdown-text
 msgid "Use code highlighting to emphasize programming snippets."
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:101
+#: src/en/contribute/style-guide.md:104
 #, markdown-text
 msgid "Use [info, tip, warning and danger boxes](#custom-boxes) when needed."
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:101
+#: src/en/contribute/style-guide.md:104
 #, markdown-text
 msgid ""
 "Use a [detail box](#custom-boxes) when content may not be relevant for all "
@@ -987,7 +987,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:101
+#: src/en/contribute/style-guide.md:104
 #, markdown-text
 msgid ""
 "If available, use icons for important UI buttons like ::+:: and ::x:: (see "
@@ -995,7 +995,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:101
+#: src/en/contribute/style-guide.md:104
 #, markdown-text
 msgid ""
 "Use key markup like [[ctrl]] and [[x]] to highlight a key press (see "
@@ -1003,7 +1003,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:101
+#: src/en/contribute/style-guide.md:104
 #, markdown-text
 msgid ""
 "Include screenshots when necessary. The preferred way of adding screenshots "
@@ -1015,25 +1015,35 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:101
+#: src/en/contribute/style-guide.md:104
 #, markdown-text
 msgid "Provide step-by-step instructions with clear explanations."
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:101
+#: src/en/contribute/style-guide.md:104
+#, markdown-text
+msgid ""
+"When instructions involve a tool beyond Zammad, it is often better to "
+"describe what Zammad needs and to point to the vendor's own documentation "
+"for tool-specific steps, because screenshots and click paths of external UIs "
+"age quickly."
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/contribute/style-guide.md:104
 #, markdown-text
 msgid "Use examples or scenarios to illustrate concepts."
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:101
+#: src/en/contribute/style-guide.md:104
 #, markdown-text
 msgid "Include relevant images or diagrams when necessary."
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:101
+#: src/en/contribute/style-guide.md:104
 #, markdown-text
 msgid ""
 "Spell abbreviations full the first time they are used or include them in the "
@@ -1042,19 +1052,19 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:101
+#: src/en/contribute/style-guide.md:104
 #, markdown-text
 msgid "If in doubt, align it to the existing documentation."
 msgstr ""
 
 #. type: Title ###
-#: src/en/contribute/style-guide.md:102
+#: src/en/contribute/style-guide.md:105
 #, markdown-text, no-wrap
 msgid "Conventions"
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/style-guide.md:108
+#: src/en/contribute/style-guide.md:111
 #, markdown-text
 msgid ""
 "The documentation stack includes automated checks (linting) to ensure "
@@ -1066,7 +1076,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/style-guide.md:112
+#: src/en/contribute/style-guide.md:115
 #, markdown-text
 msgid ""
 "The used linting has some built in rules which you can find in [the official "
@@ -1075,7 +1085,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:127
+#: src/en/contribute/style-guide.md:130
 #, markdown-text
 msgid ""
 "Line length of 120 characters in the source file may not be exceeded for "
@@ -1085,19 +1095,19 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:127
+#: src/en/contribute/style-guide.md:130
 #, markdown-text
 msgid "Multiple consecutive empty lines are not allowed."
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:127
+#: src/en/contribute/style-guide.md:130
 #, markdown-text
 msgid "Empty lines before and after headings and fenced code blocks are required."
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:127
+#: src/en/contribute/style-guide.md:130
 #, markdown-text
 msgid ""
 "Use `` ``` `` (backticks) for fenced code blocks, followed by a mandatory "
@@ -1106,13 +1116,13 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:127
+#: src/en/contribute/style-guide.md:130
 #, markdown-text
 msgid "Use `-` for bullet point lists (unordered lists) like this one."
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:127
+#: src/en/contribute/style-guide.md:130
 #, markdown-text
 msgid ""
 "To easily distinguish between **bold** and _italics_, use `_` around the "
@@ -1120,19 +1130,19 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:127
+#: src/en/contribute/style-guide.md:130
 #, markdown-text
 msgid "Multiple headings with the same content are not allowed."
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:127
+#: src/en/contribute/style-guide.md:130
 #, markdown-text
 msgid "Each document must have exactly one `h1` heading as title."
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:127
+#: src/en/contribute/style-guide.md:130
 #, markdown-text
 msgid ""
 "Resolution of manual full page screenshots for _mobile view_ is 400x867 "
@@ -1140,7 +1150,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/style-guide.md:127
+#: src/en/contribute/style-guide.md:130
 #, markdown-text
 msgid ""
 "Resolution of manual full page screenshots for _desktop view_ is 1920x1080 "
@@ -1148,7 +1158,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/style-guide.md:132
+#: src/en/contribute/style-guide.md:135
 #, markdown-text
 msgid ""
 "In addition to `pnpm lint`, the repository uses "
@@ -1160,19 +1170,19 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/contribute/style-guide.md:133 src/en/reference/graphql.md:99
+#: src/en/contribute/style-guide.md:136 src/en/reference/graphql.md:99
 #, markdown-text, no-wrap
 msgid "Examples"
 msgstr ""
 
 #. type: Title ####
-#: src/en/contribute/style-guide.md:135
+#: src/en/contribute/style-guide.md:138
 #, markdown-text, no-wrap
 msgid "Text and UI"
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/style-guide.md:151
+#: src/en/contribute/style-guide.md:154
 #, markdown-text, no-wrap
 msgid ""
 "| Type                                      | Highlighting in documentation "
@@ -1205,13 +1215,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/contribute/style-guide.md:152
+#: src/en/contribute/style-guide.md:155
 #, markdown-text, no-wrap
 msgid "Heading structure"
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/style-guide.md:156
+#: src/en/contribute/style-guide.md:159
 #, markdown-text
 msgid ""
 "Every documentation file must include exactly one title on top level (like "
@@ -1220,49 +1230,49 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/style-guide.md:158
+#: src/en/contribute/style-guide.md:161
 #, markdown-text
 msgid "Example:"
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/style-guide.md:160
+#: src/en/contribute/style-guide.md:163
 #, markdown-text
 msgid "`# Title of page`"
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/style-guide.md:162
+#: src/en/contribute/style-guide.md:165
 #, markdown-text
 msgid "`## Section 1`"
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/style-guide.md:164
+#: src/en/contribute/style-guide.md:167
 #, markdown-text
 msgid "`### Section 1.1`"
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/style-guide.md:166
+#: src/en/contribute/style-guide.md:169
 #, markdown-text
 msgid "`### Section 1.2`"
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/style-guide.md:168
+#: src/en/contribute/style-guide.md:171
 #, markdown-text
 msgid "`## Section 2`"
 msgstr ""
 
 #. type: Title ####
-#: src/en/contribute/style-guide.md:169
+#: src/en/contribute/style-guide.md:172
 #, markdown-text, no-wrap
 msgid "Section with Badge <Badge type=\"warning\" text=\"custom text\" />"
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/style-guide.md:173
+#: src/en/contribute/style-guide.md:176
 #, markdown-text
 msgid ""
 "This section title uses a badge of the type \"warning\". There are other "
@@ -1271,13 +1281,13 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/style-guide.md:175 src/en/contribute/style-guide.md:275
+#: src/en/contribute/style-guide.md:178 src/en/contribute/style-guide.md:278
 #, markdown-text, no-wrap
 msgid "**Usage:**\n"
 msgstr ""
 
 #. type: Fenced div block (details)
-#: src/en/contribute/style-guide.md:176
+#: src/en/contribute/style-guide.md:179
 #, no-wrap
 msgid ""
 "\n"
@@ -1288,13 +1298,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/contribute/style-guide.md:184
+#: src/en/contribute/style-guide.md:187
 #, markdown-text, no-wrap
 msgid "Custom boxes"
 msgstr ""
 
 #. type: Fenced div block (info)
-#: src/en/contribute/style-guide.md:186
+#: src/en/contribute/style-guide.md:189
 #, no-wrap
 msgid ""
 "This is an info box.\n"
@@ -1304,8 +1314,8 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (danger)
-#: src/en/contribute/style-guide.md:186 src/en/contribute/style-guide.md:202
-#: src/en/contribute/style-guide.md:218 src/en/contribute/style-guide.md:234
+#: src/en/contribute/style-guide.md:189 src/en/contribute/style-guide.md:205
+#: src/en/contribute/style-guide.md:221 src/en/contribute/style-guide.md:237
 #, no-wrap
 msgid ""
 "\n"
@@ -1313,14 +1323,14 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (info|details|info)
-#: src/en/contribute/style-guide.md:186
+#: src/en/contribute/style-guide.md:189
 #, no-wrap
 msgid "This is an info box.\n"
 msgstr ""
 
 #. type: Fenced div block (danger|details)
-#: src/en/contribute/style-guide.md:186 src/en/contribute/style-guide.md:202
-#: src/en/contribute/style-guide.md:218 src/en/contribute/style-guide.md:234
+#: src/en/contribute/style-guide.md:189 src/en/contribute/style-guide.md:205
+#: src/en/contribute/style-guide.md:221 src/en/contribute/style-guide.md:237
 #, no-wrap
 msgid ""
 "```\n"
@@ -1328,7 +1338,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tip)
-#: src/en/contribute/style-guide.md:202
+#: src/en/contribute/style-guide.md:205
 #, no-wrap
 msgid ""
 "This is a tip.\n"
@@ -1338,13 +1348,13 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tip|details|tip)
-#: src/en/contribute/style-guide.md:202
+#: src/en/contribute/style-guide.md:205
 #, no-wrap
 msgid "This is a tip box.\n"
 msgstr ""
 
 #. type: Fenced div block (warning)
-#: src/en/contribute/style-guide.md:218
+#: src/en/contribute/style-guide.md:221
 #, no-wrap
 msgid ""
 "This is a warning.\n"
@@ -1354,13 +1364,13 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (warning|details|warning)
-#: src/en/contribute/style-guide.md:218
+#: src/en/contribute/style-guide.md:221
 #, no-wrap
 msgid "This is a warning box.\n"
 msgstr ""
 
 #. type: Fenced div block (danger)
-#: src/en/contribute/style-guide.md:234
+#: src/en/contribute/style-guide.md:237
 #, no-wrap
 msgid ""
 "This is a dangerous warning.\n"
@@ -1370,13 +1380,13 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (danger|details|warning)
-#: src/en/contribute/style-guide.md:234
+#: src/en/contribute/style-guide.md:237
 #, no-wrap
 msgid "This is a dangerous warning.\n"
 msgstr ""
 
 #. type: Fenced div block (details)
-#: src/en/contribute/style-guide.md:250
+#: src/en/contribute/style-guide.md:253
 #, no-wrap
 msgid ""
 "This is a details block.\n"
@@ -1387,13 +1397,13 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (details|details)
-#: src/en/contribute/style-guide.md:250
+#: src/en/contribute/style-guide.md:253
 #, no-wrap
 msgid "This is the content shown in the expanded state.\n"
 msgstr ""
 
 #. type: Fenced div block (details)
-#: src/en/contribute/style-guide.md:250
+#: src/en/contribute/style-guide.md:253
 #, no-wrap
 msgid ""
 "\n"
@@ -1402,13 +1412,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/contribute/style-guide.md:264
+#: src/en/contribute/style-guide.md:267
 #, markdown-text, no-wrap
 msgid "Definition lists"
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/style-guide.md:269
+#: src/en/contribute/style-guide.md:272
 #, markdown-text, no-wrap
 msgid ""
 "First term <Badge type=\"info\" text=\"tag1\" />\n"
@@ -1417,7 +1427,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/style-guide.md:273
+#: src/en/contribute/style-guide.md:276
 #, markdown-text, no-wrap
 msgid ""
 "Second term <Badge type=\"info\" text=\"tag1\" /> <Badge type=\"tip\" "
@@ -1427,7 +1437,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (details)
-#: src/en/contribute/style-guide.md:276
+#: src/en/contribute/style-guide.md:279
 #, no-wrap
 msgid ""
 "\n"
@@ -1440,26 +1450,26 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/contribute/style-guide.md:286
+#: src/en/contribute/style-guide.md:289
 #, markdown-text, no-wrap
 msgid "Highlighting with boxes"
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/style-guide.md:289
+#: src/en/contribute/style-guide.md:292
 #, markdown-text
 msgid "To highlight different options or variants, clickable boxes can be used."
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/style-guide.md:291 src/en/documentation/introduction.md:29
+#: src/en/contribute/style-guide.md:294 src/en/documentation/introduction.md:29
 #: src/en/documentation/use/start.md:40 src/en/get-started/get-zammad.md:32
 #, markdown-text, no-wrap
 msgid "<VPDocFeatures />\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/style-guide.md:293
+#: src/en/contribute/style-guide.md:296
 #, markdown-text
 msgid ""
 "The definition of the content is done via frontmatter, see following example "
@@ -1467,7 +1477,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced code block (yml)
-#: src/en/contribute/style-guide.md:294
+#: src/en/contribute/style-guide.md:297
 #, no-wrap
 msgid ""
 "\n"
@@ -1493,7 +1503,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/style-guide.md:319
+#: src/en/contribute/style-guide.md:322
 #, markdown-text, no-wrap
 msgid ""
 "To place it within the content area, simply insert the reference "
@@ -1502,13 +1512,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/contribute/style-guide.md:320
+#: src/en/contribute/style-guide.md:323
 #, markdown-text, no-wrap
 msgid "Theme specific images"
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/style-guide.md:324
+#: src/en/contribute/style-guide.md:327
 #, markdown-text
 msgid ""
 "To target specific image assets to a single theme, you can assign "
@@ -1516,7 +1526,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced code block (md)
-#: src/en/contribute/style-guide.md:325
+#: src/en/contribute/style-guide.md:328
 #, no-wrap
 msgid ""
 "![Dark only image](/assets/logo-flat-dark.svg){.dark-only}\n"
@@ -1524,7 +1534,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/style-guide.md:331
+#: src/en/contribute/style-guide.md:334
 #, markdown-text
 msgid ""
 "![Dark only image](/assets/logo-flat-dark.svg){.dark-only width=240} ![Light "
@@ -8351,7 +8361,7 @@ msgstr ""
 
 #. type: Title ##
 #: src/en/documentation/use/guides/secure-email.md:15
-#: src/en/get-started/installation/docker.md:18
+#: src/en/get-started/installation/docker.md:17
 #: src/en/get-started/installation/prerequisites.md:1
 #: src/en/get-started/installation/prerequisites.md:6
 #: src/en/tutorials/migrate.md:80 src/en/tutorials/migrate.md:228
@@ -8545,7 +8555,7 @@ msgstr ""
 #. type: Title ##
 #: src/en/documentation/use/guides/secure-email.md:76
 #: src/en/tutorials/connect-config-elasticsearch.md:131
-#: src/en/tutorials/sso-kerberos.md:902
+#: src/en/tutorials/sso-kerberos.md:907
 #: src/en/tutorials/webserver-config.md:303
 #, markdown-text, no-wrap
 msgid "Troubleshooting"
@@ -10661,9 +10671,9 @@ msgstr ""
 #: src/en/get-started/installation/docker.md:10
 #, markdown-text
 msgid ""
-"Zammad can be deployed using Docker Compose. You can even use graphical "
-"Docker front ends like "
-"[Portainer](https://www.portainer.io/){target=_blank}."
+"Zammad can be deployed using Docker Compose, either from the command line or "
+"from any graphical Docker front end that can create Compose stacks on a "
+"standalone Docker host. Docker Swarm is not supported."
 msgstr ""
 
 #. type: Fenced div block (info)
@@ -10671,15 +10681,13 @@ msgstr ""
 #, no-wrap
 msgid ""
 "\n"
-"We do not provide support in terms of Docker (-Compose) or Portainer "
-"specific\n"
-"problems. If you choose to run Zammad via Docker, support is only provided "
-"for\n"
-"the Zammad application.\n"
+"We document the Zammad application and its Compose stack, not the "
+"surrounding Docker tooling. If you choose to run\n"
+"Zammad via Docker, support is only provided for the Zammad application.\n"
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/get-started/installation/docker.md:25
+#: src/en/get-started/installation/docker.md:24
 #, markdown-text
 msgid ""
 "Make sure your Docker Compose setup matches the "
@@ -10688,43 +10696,43 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/get-started/installation/docker.md:25
+#: src/en/get-started/installation/docker.md:24
 #, markdown-text
 msgid "Make sure to have at least 4 GB of RAM to run the containers."
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/get-started/installation/docker.md:25
+#: src/en/get-started/installation/docker.md:24
 #, markdown-text
 msgid "Adjust your host's settings to run Elasticsearch properly:"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/get-started/installation/docker.md:26
+#: src/en/get-started/installation/docker.md:25
 #, no-wrap
 msgid "  sudo sysctl -w vm.max_map_count=262144\n"
 msgstr ""
 
 #. type: Title ##
-#: src/en/get-started/installation/docker.md:30
+#: src/en/get-started/installation/docker.md:29
 #, markdown-text, no-wrap
 msgid "Deployment with Docker Compose"
 msgstr ""
 
 #. type: Title ###
-#: src/en/get-started/installation/docker.md:32
+#: src/en/get-started/installation/docker.md:31
 #, markdown-text, no-wrap
 msgid "Step 1: Clone the GitHub repo"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/get-started/installation/docker.md:34
+#: src/en/get-started/installation/docker.md:33
 #, no-wrap
 msgid "git clone https://github.com/zammad/zammad-docker-compose.git\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:40
+#: src/en/get-started/installation/docker.md:39
 #, markdown-text
 msgid ""
 "Make sure to run `git pull` frequently to fetch updates. Alternatively, you "
@@ -10733,14 +10741,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/get-started/installation/docker.md:41
+#: src/en/get-started/installation/docker.md:40
 #, markdown-text, no-wrap
 msgid "Step 2: Adjust environment as needed"
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:46
-#: src/en/get-started/installation/docker.md:90
+#: src/en/get-started/installation/docker.md:45
 #, markdown-text
 msgid ""
 "In case our default environment is not what you are looking for, you can "
@@ -10750,27 +10757,27 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/get-started/installation/docker.md:47
+#: src/en/get-started/installation/docker.md:46
 #, markdown-text, no-wrap
 msgid "Step 3: Start the stack"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/get-started/installation/docker.md:49
-#: src/en/get-started/update.md:223
+#: src/en/get-started/installation/docker.md:48
+#: src/en/get-started/update.md:216
 #, no-wrap
 msgid "cd zammad-docker-compose\n"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/get-started/installation/docker.md:53
-#: src/en/get-started/update.md:235
+#: src/en/get-started/installation/docker.md:52
+#: src/en/get-started/update.md:228
 #, no-wrap
 msgid "docker compose up -d\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:59
+#: src/en/get-started/installation/docker.md:58
 #, markdown-text
 msgid ""
 "Optional: Use an additional `.yml` file to use a pre-defined scenario. Read "
@@ -10779,8 +10786,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:62
-#: src/en/get-started/installation/docker.md:99
+#: src/en/get-started/installation/docker.md:61
 #, markdown-text
 msgid ""
 "After the stack is ready, you can access Zammad via the configured Docker "
@@ -10788,110 +10794,72 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/get-started/installation/docker.md:63
+#: src/en/get-started/installation/docker.md:62
 #, markdown-text, no-wrap
-msgid "Deployment with Portainer"
+msgid "Deployment with a graphical UI"
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:69
+#: src/en/get-started/installation/docker.md:66
 #, markdown-text
 msgid ""
-"The easiest way to get Zammad running is via a graphical Docker UI. We "
-"recommend [Portainer](https://www.portainer.io/){target=_blank}. For "
-"installation instructions, check out [Portainer's "
-"documentation](https://docs.portainer.io/){target=_blank}."
+"Stack-capable Docker front ends (web UIs that create Compose stacks) deploy "
+"Zammad with the same values a repository build uses:"
 msgstr ""
 
-#. type: Title ###
+#. type: Bullet: '- '
 #: src/en/get-started/installation/docker.md:70
-#, markdown-text, no-wrap
-msgid "Step 1: Add stack"
+#, markdown-text
+msgid "**Repository**: `https://github.com/zammad/zammad-docker-compose`"
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/get-started/installation/docker.md:70
+#, markdown-text
+msgid "**Reference / branch**: `master`"
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/get-started/installation/docker.md:70
+#, markdown-text
+msgid "**Compose path**: `docker-compose.yml`"
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:75
+#: src/en/get-started/installation/docker.md:73
 #, markdown-text
 msgid ""
-"In the Portainer GUI (e.g. `https://yourdomain.tld:9443`), choose your "
-"target environment, select **Stacks** and click on `Add stack` as you can "
-"see in the screenshot below."
+"If your front end supports it and you'd rather add a Compose recipe than "
+"build from a repository, copy the default from "
+"[docker-compose.yml](https://raw.githubusercontent.com/zammad/zammad-docker-compose/master/docker-compose.yml){target=_blank}."
 msgstr ""
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:77
 #, markdown-text
 msgid ""
-"![Screenshot in the Stacks section and highlighted \"Add "
-"stack\".](/screenshots/get-started/installation/portainer-stacks.png)"
-msgstr ""
-
-#. type: Title ###
-#: src/en/get-started/installation/docker.md:78
-#, markdown-text, no-wrap
-msgid "Step 2: Build from repository"
+"Give the stack a name of your choice and deploy it. The first deployment may "
+"take a while until the Docker images are fetched. After the stack is ready, "
+"you can access Zammad via the configured Docker host and port, "
+"e.g. `http://localhost:8080/`."
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:81
-#, markdown-text
-msgid "Switch to **Repository** build method and provide the information below:"
-msgstr ""
-
-#. type: Bullet: '- '
-#: src/en/get-started/installation/docker.md:86
-#, markdown-text
-msgid "**Name**: enter a desired name of the stack"
-msgstr ""
-
-#. type: Bullet: '- '
-#: src/en/get-started/installation/docker.md:86
-#, markdown-text
-msgid "**Repository URL**: `https://github.com/zammad/zammad-docker-compose`"
-msgstr ""
-
-#. type: Bullet: '- '
-#: src/en/get-started/installation/docker.md:86
-#, markdown-text
-msgid "**Repository reference**: `refs/heads/master`"
-msgstr ""
-
-#. type: Bullet: '- '
-#: src/en/get-started/installation/docker.md:86
-#, markdown-text
-msgid "**Compose path**: `docker-compose.yml` (default)"
-msgstr ""
-
-#. type: Plain text
-#: src/en/get-started/installation/docker.md:92
+#: src/en/get-started/installation/docker.md:79
 #, markdown-text
 msgid ""
-"![Stack creation with provided information in Repository "
-"screen](/screenshots/get-started/installation/portainer-stack-creation.png)"
-msgstr ""
-
-#. type: Title ###
-#: src/en/get-started/installation/docker.md:93
-#, markdown-text, no-wrap
-msgid "Step 3: Deploy the stack"
-msgstr ""
-
-#. type: Plain text
-#: src/en/get-started/installation/docker.md:96
-#, markdown-text
-msgid ""
-"Finally, click the `Deploy the stack` button. The first time, it may take "
-"some time until the Docker images are fetched."
+"For the clicks that are specific to your front end, see its own "
+"documentation."
 msgstr ""
 
 #. type: Title ##
-#: src/en/get-started/installation/docker.md:100
+#: src/en/get-started/installation/docker.md:80
 #, markdown-text, no-wrap
 msgid "Exposing the stack via HTTPS"
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:104
+#: src/en/get-started/installation/docker.md:84
 #, markdown-text
 msgid ""
 "To publish a Zammad stack on the internet, it needs to be secured via the "
@@ -10899,7 +10867,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/get-started/installation/docker.md:108
+#: src/en/get-started/installation/docker.md:88
 #, markdown-text
 msgid ""
 "Use a reverse proxy like Nginx Proxy Manager (NPM). It has a GUI that "
@@ -10908,13 +10876,13 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/get-started/installation/docker.md:108
+#: src/en/get-started/installation/docker.md:88
 #, markdown-text
 msgid "Use a Cloudflare tunnel, which provides SSL termination."
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:110
+#: src/en/get-started/installation/docker.md:90
 #, markdown-text
 msgid ""
 "Both scenarios are covered in the separate [Docker Compose "
@@ -10922,7 +10890,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:113
+#: src/en/get-started/installation/docker.md:93
 #, markdown-text
 msgid ""
 "Single sign-on with Kerberos uses the same reverse proxy, see [Single "
@@ -10930,13 +10898,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/get-started/installation/docker.md:114
+#: src/en/get-started/installation/docker.md:94
 #, markdown-text, no-wrap
 msgid "Customizing the Zammad stack"
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:118
+#: src/en/get-started/installation/docker.md:98
 #, markdown-text
 msgid ""
 "The Zammad Docker Compose stack is ready to run with its default "
@@ -10946,7 +10914,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:122
+#: src/en/get-started/installation/docker.md:102
 #, markdown-text
 msgid ""
 "See the [Docker Compose scenarios "
@@ -10957,7 +10925,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:126
+#: src/en/get-started/installation/docker.md:106
 #, markdown-text
 msgid ""
 "If you deployed the stack with Docker Compose by cloning the repository, use "
@@ -10968,50 +10936,61 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/get-started/installation/docker.md:127
+#: src/en/get-started/installation/docker.md:107
 #, markdown-text, no-wrap
 msgid "How to run commands in the stack"
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:131
+#: src/en/get-started/installation/docker.md:111
 #, markdown-text
 msgid ""
 "Execute commands in your Docker stack by calling `rails` or `rake` via one "
 "of the following methods by using `bundle exec`."
 msgstr ""
 
-#. type: Fenced div block (tabs key:docker-portainer)
-#: src/en/get-started/installation/docker.md:132
-#, no-wrap
-msgid ""
-"\n"
-"=== Docker Compose\n"
-"\n"
-"Directly execute a specific command:\n"
-"\n"
-"```sh\n"
-"docker compose run --rm zammad-railsserver bundle exec rails r '...your "
-"rails command here...'\n"
-"```\n"
-"\n"
-"Run the interactive Rails console to manually enter Rails commands:\n"
-"\n"
-"```sh\n"
-"docker compose run --rm zammad-railsserver bundle exec rails c\n"
-"```\n"
-"\n"
-"Via `docker compose exec`:\n"
-"\n"
-"```sh\n"
-"docker compose exec zammad-railsserver bundle exec rails r '...your rails "
-"command here...'\n"
-"```\n"
-"\n"
+#. type: Plain text
+#: src/en/get-started/installation/docker.md:113
+#, markdown-text
+msgid "Directly execute a specific command:"
 msgstr ""
 
-#. type: Fenced div block (tabs key:docker-portainer|tip)
-#: src/en/get-started/installation/docker.md:132
+#. type: Fenced code block (sh)
+#: src/en/get-started/installation/docker.md:114
+#, no-wrap
+msgid ""
+"docker compose run --rm zammad-railsserver bundle exec rails r '...your "
+"rails command here...'\n"
+msgstr ""
+
+#. type: Plain text
+#: src/en/get-started/installation/docker.md:119
+#, markdown-text
+msgid "Run the interactive Rails console to manually enter Rails commands:"
+msgstr ""
+
+#. type: Fenced code block (sh)
+#: src/en/get-started/installation/docker.md:120
+#, no-wrap
+msgid "docker compose run --rm zammad-railsserver bundle exec rails c\n"
+msgstr ""
+
+#. type: Plain text
+#: src/en/get-started/installation/docker.md:125
+#, markdown-text
+msgid "Via `docker compose exec`:"
+msgstr ""
+
+#. type: Fenced code block (sh)
+#: src/en/get-started/installation/docker.md:126
+#, no-wrap
+msgid ""
+"docker compose exec zammad-railsserver bundle exec rails r '...your rails "
+"command here...'\n"
+msgstr ""
+
+#. type: Fenced div block (tip)
+#: src/en/get-started/installation/docker.md:130
 #, no-wrap
 msgid ""
 "If you need to retrieve information from the Rails server, you can, for "
@@ -11020,38 +10999,27 @@ msgid ""
 "output in your terminal.\n"
 msgstr ""
 
-#. type: Fenced div block (tabs key:docker-portainer)
-#: src/en/get-started/installation/docker.md:132
-#, no-wrap
+#. type: Plain text
+#: src/en/get-started/installation/docker.md:138
+#: src/en/get-started/update.md:265
+#: src/en/tutorials/backup-restore-docker.md:73
+#, markdown-text
 msgid ""
-"\n"
-"=== Portainer\n"
-"\n"
-"In your Portainer GUI, go to the container view and select the running Rails "
-"container from your Zammad stack. Click\n"
-"on the **Exec Console** icon in the \"Quick Actions\" column, select the "
-"standard `/bin/bash` entrypoint and click\n"
-"**Connect**.\n"
-"\n"
-"![Portainer console "
-"execution](/screenshots/get-started/installation/portainer-exec-console.png){width=80%}\n"
-"\n"
-"Run the interactive Rails console by executing:\n"
-"\n"
-"```sh\n"
-"bundle exec rails c\n"
-"```\n"
-"\n"
-"Directly execute a specific command:\n"
-"\n"
-"```sh\n"
-"bundle exec rails r '...your rails command here...'\n"
-"```\n"
-"\n"
+"If you don't use the Docker Compose CLI, open a console on the running "
+"`zammad-railsserver` container in your Docker front end and run the same "
+"`bundle exec` commands there."
+msgstr ""
+
+#. type: Title #
+#: src/en/get-started/installation/docker.md:139
+#: src/en/reference/software-bill-of-materials.md:1
+#: src/en/reference/software-bill-of-materials.md:6
+#, markdown-text, no-wrap
+msgid "Software bill of materials"
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:183
+#: src/en/get-started/installation/docker.md:142
 #, markdown-text
 msgid ""
 "The Zammad image from 7.4 on carries a [software bill of "
@@ -12168,13 +12136,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/get-started/update.md:178 src/en/get-started/update.md:239
+#: src/en/get-started/update.md:178 src/en/get-started/update.md:248
 #, markdown-text, no-wrap
 msgid "Rebuild Elasticsearch index <Badge type=\"tip\" text=\"optional\" />"
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/update.md:181 src/en/get-started/update.md:242
+#: src/en/get-started/update.md:181 src/en/get-started/update.md:251
 #, markdown-text
 msgid ""
 "Only needed if the release note tells you to rebuild the Elasticsearch "
@@ -12196,7 +12164,8 @@ msgid "zammad run rake zammad:searchindex:rebuild\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/update.md:189
+#: src/en/get-started/update.md:189 src/en/get-started/update.md:259
+#: src/en/tutorials/backup-restore-docker.md:67
 #: src/en/tutorials/connect-config-elasticsearch.md:68
 #, markdown-text
 msgid "With specifying CPU cores to use (example 8):"
@@ -12239,84 +12208,84 @@ msgstr ""
 #. type: Title ###
 #: src/en/get-started/update.md:214
 #, markdown-text, no-wrap
-msgid "Updating Portainer based installations"
-msgstr ""
-
-#. type: Plain text
-#: src/en/get-started/update.md:218
-#, markdown-text
-msgid ""
-"In your Zammad stack, click on `Pull and redeploy`, activate **Re-pull image "
-"and redeploy** and click on `Update`."
-msgstr ""
-
-#. type: Plain text
-#: src/en/get-started/update.md:220
-#, markdown-text
-msgid ""
-"![Highlighted stack update in "
-"Portainer](/screenshots/get-started/installation/portainer-stack-update.png)"
-msgstr ""
-
-#. type: Title ###
-#: src/en/get-started/update.md:221
-#, markdown-text, no-wrap
 msgid "Updating Docker Compose based installations"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/get-started/update.md:227
+#: src/en/get-started/update.md:220
 #, no-wrap
 msgid "git pull\n"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/get-started/update.md:231
+#: src/en/get-started/update.md:224
 #, no-wrap
 msgid "docker compose pull\n"
 msgstr ""
 
-#. type: Fenced div block (tabs key:docker-portainer)
-#: src/en/get-started/update.md:243
+#. type: Title ###
+#: src/en/get-started/update.md:232
+#, markdown-text, no-wrap
+msgid "Updating graphical UI based installations"
+msgstr ""
+
+#. type: Plain text
+#: src/en/get-started/update.md:237
+#, markdown-text
+msgid ""
+"If you deployed the stack with a graphical Docker front end, pull the "
+"updated images before or during the redeployment. Redeploying alone keeps "
+"the images cached on the Docker host, so Zammad would run the old version.  "
+"Which files the redeployment uses depends on how the stack was created:"
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/get-started/update.md:247
+#, markdown-text
+msgid ""
+"**Deployed from a repository**: redeploy the stack from the same repository, "
+"so the front end fetches the updated files."
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/get-started/update.md:247
+#, markdown-text
+msgid ""
+"**Created from a pasted Compose recipe**: when a release changes the recipe, "
+"replace the Compose content with the current "
+"[docker-compose.yml](https://raw.githubusercontent.com/zammad/zammad-docker-compose/master/docker-compose.yml){target=_blank} "
+"before redeploying. Keep dependency versions compatible with the Zammad "
+"version you run: the recipe defaults track the latest release, so pin "
+"variables like `ELASTICSEARCH_VERSION` in your environment if you stay on an "
+"older `VERSION`. Merge your own adjustments and scenario settings into the "
+"fresh recipe first, in the order described under [Customizing the Zammad "
+"Stack](/en/get-started/installation/docker#customizing-the-zammad-stack), or "
+"they are lost with the replaced content."
+msgstr ""
+
+#. type: Plain text
+#: src/en/get-started/update.md:253
+#: src/en/tutorials/backup-restore-docker.md:61
+#, markdown-text
+msgid "Without specifying CPU cores:"
+msgstr ""
+
+#. type: Fenced code block (sh)
+#: src/en/get-started/update.md:254
+#: src/en/tutorials/backup-restore-docker.md:62
+#, no-wrap
+msgid ""
+"docker compose run --rm zammad-railsserver bundle exec rake "
+"zammad:searchindex:rebuild\n"
+msgstr ""
+
+#. type: Fenced code block (sh)
+#: src/en/get-started/update.md:260
 #: src/en/tutorials/backup-restore-docker.md:68
 #, no-wrap
 msgid ""
-"\n"
-"=== Docker Compose\n"
-"\n"
-"Without specifying CPU cores:\n"
-"\n"
-"```sh\n"
-"docker compose run --rm zammad-railsserver bundle exec rake "
-"zammad:searchindex:rebuild\n"
-"```\n"
-"\n"
-"With specifying CPU cores to use (example 8):\n"
-"\n"
-"```sh\n"
 "docker compose run --rm zammad-railsserver bundle exec rake "
 "zammad:searchindex:rebuild[8]\n"
-"```\n"
-"\n"
-"=== Portainer\n"
-"\n"
-"Open the [console via Portainer's "
-"GUI](/en/get-started/installation/docker#how-to-run-commands-in-the-stack) "
-"with the\n"
-"standard entrypoint `/bin/bash` and run:\n"
-"\n"
-"Without specifying CPU cores to use:\n"
-"\n"
-"```sh\n"
-"bundle exec rake zammad:searchindex:rebuild\n"
-"```\n"
-"\n"
-"With specifying CPU cores to use (example 8):\n"
-"\n"
-"```sh\n"
-"bundle exec rake zammad:searchindex:rebuild[8]\n"
-"```\n"
-"\n"
 msgstr ""
 
 #. type: Title ##
@@ -12750,9 +12719,9 @@ msgid ""
 "If the \"vanilla\" Zammad stack doesn't cover your use-case, you can use one "
 "of the pre-defined scenarios. We don't recommend to change the Compose files "
 "locally, because it will be hard to keep track of upstream changes for the "
-"stack then. This is why you should either use Portainer's repository build "
-"method or clone the repository and update it regularly, when using Docker "
-"Compose."
+"stack then. This is why you should either let your Docker front end build "
+"the stack from the repository or clone the repository and update it "
+"regularly, when using Docker Compose."
 msgstr ""
 
 #. type: Plain text
@@ -12795,7 +12764,7 @@ msgstr ""
 
 #. type: Title ###
 #: src/en/reference/docker-compose-scenarios.md:31
-#: src/en/reference/docker-compose-scenarios.md:114
+#: src/en/reference/docker-compose-scenarios.md:115
 #, markdown-text, no-wrap
 msgid "Disable Elasticsearch service"
 msgstr ""
@@ -12864,36 +12833,40 @@ msgstr ""
 msgid "General usage"
 msgstr ""
 
-#. type: Fenced div block (tabs)
+#. type: Title ###
 #: src/en/reference/docker-compose-scenarios.md:36
-#, no-wrap
-msgid ""
-"\n"
-"=== Docker Compose\n"
-"\n"
-"To use a scenario, list its compose file in the `COMPOSE_FILE` environment "
-"variable. Either create a `.env` file or\n"
-"copy and rename the `.env.dist` in the cloned repository folder. The main "
-"compose file must be specified first,\n"
-"followed by one or more scenarios, separated by a colon (`:`). The files are "
-"applied in the order given. Replace the\n"
-"placeholder in curly brackets with the filename of the scenario you want to "
-"use.\n"
-"\n"
-"**Example with two scenario placeholders:**\n"
-"\n"
-"``` sh\n"
-"COMPOSE_FILE=docker-compose.yml:scenarios/{scenario you want to "
-"use}.yml:scenarios/{another scenario you want to use}.yml\n"
-"```\n"
-"\n"
-"After specifying the scenarios, start the stack with `docker compose up "
-"-d`.\n"
-"\n"
+#, markdown-text, no-wrap
+msgid "Command line"
 msgstr ""
 
-#. type: Fenced div block (tabs|info)
-#: src/en/reference/docker-compose-scenarios.md:36
+#. type: Plain text
+#: src/en/reference/docker-compose-scenarios.md:42
+#, markdown-text
+msgid ""
+"To use a scenario, list its compose files in the `COMPOSE_FILE` environment "
+"variable. Either create a `.env` file or copy and rename the `.env.dist` in "
+"the cloned repository folder. The main compose file comes first, followed by "
+"one or more scenarios, separated by a colon (`:`), and the files are applied "
+"in that order. Replace the placeholder in curly brackets with the filename "
+"of the scenario you want to use."
+msgstr ""
+
+#. type: Plain text
+#: src/en/reference/docker-compose-scenarios.md:44
+#, markdown-text, no-wrap
+msgid "**Example with two scenario placeholders:**\n"
+msgstr ""
+
+#. type: Fenced code block (sh)
+#: src/en/reference/docker-compose-scenarios.md:45
+#, no-wrap
+msgid ""
+"COMPOSE_FILE=docker-compose.yml:scenarios/{scenario you want to "
+"use}.yml:scenarios/{another scenario you want to use}.yml\n"
+msgstr ""
+
+#. type: Fenced div block (info)
+#: src/en/reference/docker-compose-scenarios.md:49
 #, no-wrap
 msgid ""
 "\n"
@@ -12903,36 +12876,59 @@ msgid ""
 "\n"
 msgstr ""
 
-#. type: Fenced div block (tabs)
-#: src/en/reference/docker-compose-scenarios.md:36
-#, no-wrap
+#. type: Plain text
+#: src/en/reference/docker-compose-scenarios.md:57
+#, markdown-text
+msgid "After specifying the scenarios, start the stack with `docker compose up -d`."
+msgstr ""
+
+#. type: Title ###
+#: src/en/reference/docker-compose-scenarios.md:58
+#, markdown-text, no-wrap
+msgid "Graphical front end"
+msgstr ""
+
+#. type: Plain text
+#: src/en/reference/docker-compose-scenarios.md:65
+#, markdown-text
 msgid ""
-"\n"
-"=== Portainer\n"
-"\n"
-"Follow the [general deployment guide](/en/get-started/installation/docker) "
-"and apply the following changes.\n"
-"\n"
-"Below the \"Compose path\" field, click on the `Add file` button. This opens "
-"the \"Additional paths\" section where you\n"
-"can specify the scenario you want to use. Add `scenarios/{scenario you want "
-"to use}.yml` and replace the last part in\n"
-"`{}` brackets with the name of one of the scenario files. You can even "
-"combine the scenarios by adding additional paths.\n"
-"\n"
-"![Portainer additional paths "
-"configuration](/screenshots/get-started/installation/portainer-additional-paths.png)\n"
-"\n"
+"Add the same files to the stack definition: the main compose file first, "
+"then `scenarios/{scenario you want to use}.yml`, with `{}` replaced by the "
+"name of one of the scenario files. Scenarios can be combined by adding "
+"further files. Your front end has to apply multiple compose files in that "
+"order; if it can't, deploy from the cloned repository [with the command "
+"line](#command-line) instead. When switching a stack that already runs, keep "
+"two things in mind:"
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/reference/docker-compose-scenarios.md:72
+#, markdown-text
+msgid ""
+"**Project name**: Compose must address the existing stack, not a new "
+"one. Set `COMPOSE_PROJECT_NAME` in the `.env` file to the stack's name or "
+"pass the `-p` option with that name. Otherwise, the new project runs beside "
+"the existing one and conflicts with it on published host ports."
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/reference/docker-compose-scenarios.md:72
+#, markdown-text
+msgid ""
+"**Stack settings**: copy the environment values you configured in the front "
+"end, e.g. `NGINX_EXPOSE_PORT`, into the `.env` file and list the stack's "
+"scenario files in `COMPOSE_FILE`. Otherwise, Compose applies the recipe "
+"defaults and may recreate `zammad-nginx` on a different host port."
 msgstr ""
 
 #. type: Title ##
-#: src/en/reference/docker-compose-scenarios.md:72
+#: src/en/reference/docker-compose-scenarios.md:73
 #, markdown-text, no-wrap
 msgid "Making the stack available via HTTPS"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:76
+#: src/en/reference/docker-compose-scenarios.md:77
 #, markdown-text
 msgid ""
 "If you set up Zammad for production use, it needs to be secured by using an "
@@ -12940,13 +12936,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/reference/docker-compose-scenarios.md:77
+#: src/en/reference/docker-compose-scenarios.md:78
 #, markdown-text, no-wrap
 msgid "Add Cloudflare tunnel"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:81
+#: src/en/reference/docker-compose-scenarios.md:82
 #, markdown-text
 msgid ""
 "If you want to publish Zammad in a very convenient way, you can use a "
@@ -12954,19 +12950,19 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/reference/docker-compose-scenarios.md:87
+#: src/en/reference/docker-compose-scenarios.md:88
 #, markdown-text
 msgid "Use the scenario file `scenarios/add-cloudflare-tunnel.yml` for deployment"
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/reference/docker-compose-scenarios.md:87
+#: src/en/reference/docker-compose-scenarios.md:88
 #, markdown-text
 msgid "Add a sub-domain to an already existing domain in your Cloudflare dashboard"
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/reference/docker-compose-scenarios.md:87
+#: src/en/reference/docker-compose-scenarios.md:88
 #, markdown-text
 msgid ""
 "Create a tunnel for this subdomain and configure it to forward traffic to "
@@ -12974,7 +12970,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/reference/docker-compose-scenarios.md:87
+#: src/en/reference/docker-compose-scenarios.md:88
 #, markdown-text
 msgid ""
 "Provide your Cloudflare tunnel token to the Zammad stack by using the "
@@ -12982,13 +12978,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/reference/docker-compose-scenarios.md:88
+#: src/en/reference/docker-compose-scenarios.md:89
 #, markdown-text, no-wrap
 msgid "Add Nginx proxy manager"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:94
+#: src/en/reference/docker-compose-scenarios.md:95
 #, markdown-text
 msgid ""
 "A very common setup of publishing web services is to use a reverse proxy, "
@@ -12999,19 +12995,19 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/reference/docker-compose-scenarios.md:99
+#: src/en/reference/docker-compose-scenarios.md:100
 #, markdown-text
 msgid "Use the scenario file `scenarios/add-nginx-proxy-manager.yml` for deployment"
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/reference/docker-compose-scenarios.md:99
+#: src/en/reference/docker-compose-scenarios.md:100
 #, markdown-text
 msgid "Provide your FQDN for Zammad by using the environment variable `ZAMMAD_FQDN`"
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/reference/docker-compose-scenarios.md:99
+#: src/en/reference/docker-compose-scenarios.md:100
 #, markdown-text
 msgid ""
 "Configure your DNS. The chosen Zammad FQDN should point to the IP address of "
@@ -13019,7 +13015,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/reference/docker-compose-scenarios.md:99
+#: src/en/reference/docker-compose-scenarios.md:100
 #, markdown-text
 msgid ""
 "Configure a new proxy host in your NPM and follow the steps to get an SSL "
@@ -13027,7 +13023,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:102
+#: src/en/reference/docker-compose-scenarios.md:103
 #, markdown-text
 msgid ""
 "Kerberos single sign-on for the Docker stack builds on this scenario, see "
@@ -13035,13 +13031,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/reference/docker-compose-scenarios.md:103
+#: src/en/reference/docker-compose-scenarios.md:104
 #, markdown-text, no-wrap
 msgid "Add external Docker network to Nginx"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:108
+#: src/en/reference/docker-compose-scenarios.md:109
 #, markdown-text
 msgid ""
 "If you already have a reverse proxy which takes care about the SSL "
@@ -13051,7 +13047,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/reference/docker-compose-scenarios.md:111
+#: src/en/reference/docker-compose-scenarios.md:112
 #, markdown-text
 msgid ""
 "Use the scenario file `scenarios/add-external-network-to-nginx.yml` for "
@@ -13059,7 +13055,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/reference/docker-compose-scenarios.md:111
+#: src/en/reference/docker-compose-scenarios.md:112
 #, markdown-text
 msgid ""
 "Provide the name of your external network by using the environment variable "
@@ -13067,13 +13063,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/reference/docker-compose-scenarios.md:112
+#: src/en/reference/docker-compose-scenarios.md:113
 #, markdown-text, no-wrap
 msgid "Using external services"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:118
+#: src/en/reference/docker-compose-scenarios.md:119
 #, markdown-text
 msgid ""
 "Do you have an Elasticsearch instance already running and want to use it for "
@@ -13082,7 +13078,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/reference/docker-compose-scenarios.md:128
+#: src/en/reference/docker-compose-scenarios.md:129
 #, markdown-text
 msgid ""
 "Use the scenario file `scenarios/disable-elasticsearch-service.yml` for "
@@ -13090,7 +13086,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/reference/docker-compose-scenarios.md:128
+#: src/en/reference/docker-compose-scenarios.md:129
 #, markdown-text
 msgid ""
 "Use the following environment variables to provide information about the "
@@ -13098,43 +13094,43 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '  - '
-#: src/en/reference/docker-compose-scenarios.md:128
+#: src/en/reference/docker-compose-scenarios.md:129
 #, markdown-text
 msgid "`ELASTICSEARCH_SCHEMA`"
 msgstr ""
 
 #. type: Bullet: '  - '
-#: src/en/reference/docker-compose-scenarios.md:128
+#: src/en/reference/docker-compose-scenarios.md:129
 #, markdown-text
 msgid "`ELASTICSEARCH_HOST`"
 msgstr ""
 
 #. type: Bullet: '  - '
-#: src/en/reference/docker-compose-scenarios.md:128
+#: src/en/reference/docker-compose-scenarios.md:129
 #, markdown-text
 msgid "`ELASTICSEARCH_PORT`"
 msgstr ""
 
 #. type: Bullet: '  - '
-#: src/en/reference/docker-compose-scenarios.md:128
+#: src/en/reference/docker-compose-scenarios.md:129
 #, markdown-text
 msgid "`ELASTICSEARCH_USER`"
 msgstr ""
 
 #. type: Bullet: '  - '
-#: src/en/reference/docker-compose-scenarios.md:128
+#: src/en/reference/docker-compose-scenarios.md:129
 #, markdown-text
 msgid "`ELASTICSEARCH_PASS`"
 msgstr ""
 
 #. type: Title ##
-#: src/en/reference/docker-compose-scenarios.md:129
+#: src/en/reference/docker-compose-scenarios.md:130
 #, markdown-text, no-wrap
 msgid "Making services externally available"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:133
+#: src/en/reference/docker-compose-scenarios.md:134
 #, markdown-text
 msgid ""
 "These scenarios are meant to connect from external applications to Zammad "
@@ -13143,7 +13139,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (danger)
-#: src/en/reference/docker-compose-scenarios.md:134
+#: src/en/reference/docker-compose-scenarios.md:135
 #, no-wrap
 msgid ""
 "\n"
@@ -13155,7 +13151,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tip)
-#: src/en/reference/docker-compose-scenarios.md:141
+#: src/en/reference/docker-compose-scenarios.md:142
 #, no-wrap
 msgid ""
 "\n"
@@ -13165,13 +13161,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/reference/docker-compose-scenarios.md:147
+#: src/en/reference/docker-compose-scenarios.md:148
 #, markdown-text, no-wrap
 msgid "Add external Docker network to Elasticsearch"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:152
+#: src/en/reference/docker-compose-scenarios.md:153
 #, markdown-text
 msgid ""
 "A common use case for this is to use a reporting/visualization tool like "
@@ -13181,7 +13177,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/reference/docker-compose-scenarios.md:155
+#: src/en/reference/docker-compose-scenarios.md:156
 #, markdown-text
 msgid ""
 "Use the scenario file `scenarios/add-external-network-to-elasticsearch.yml` "
@@ -13189,7 +13185,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/reference/docker-compose-scenarios.md:155
+#: src/en/reference/docker-compose-scenarios.md:156
 #, markdown-text
 msgid ""
 "Provide the name of your external network by using the environment variable "
@@ -13197,13 +13193,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/reference/docker-compose-scenarios.md:156
+#: src/en/reference/docker-compose-scenarios.md:157
 #, markdown-text, no-wrap
 msgid "Add host port to Elasticsearch"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:160
+#: src/en/reference/docker-compose-scenarios.md:161
 #, markdown-text
 msgid ""
 "In case you want to expose the Elasticsearch service of the Zammad stack in "
@@ -13212,7 +13208,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/reference/docker-compose-scenarios.md:164
+#: src/en/reference/docker-compose-scenarios.md:165
 #, markdown-text
 msgid ""
 "Use the scenario file `scenarios/add-hostport-to-elasticsearch.yml` for "
@@ -13220,7 +13216,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/reference/docker-compose-scenarios.md:164
+#: src/en/reference/docker-compose-scenarios.md:165
 #, markdown-text
 msgid ""
 "The default port for Elasticsearch is `9200`. Change it to another port by "
@@ -13228,19 +13224,19 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/reference/docker-compose-scenarios.md:165
+#: src/en/reference/docker-compose-scenarios.md:166
 #, markdown-text, no-wrap
 msgid "Additional scenarios"
 msgstr ""
 
 #. type: Title ###
-#: src/en/reference/docker-compose-scenarios.md:167
+#: src/en/reference/docker-compose-scenarios.md:168
 #, markdown-text, no-wrap
 msgid "Disable backup service"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:171
+#: src/en/reference/docker-compose-scenarios.md:172
 #, markdown-text
 msgid ""
 "In case you want to handle backups in a different way, you can disable the "
@@ -13248,7 +13244,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:173
+#: src/en/reference/docker-compose-scenarios.md:174
 #, markdown-text
 msgid ""
 "You can do so by just using the scenario file "
@@ -13256,13 +13252,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/reference/docker-compose-scenarios.md:174
+#: src/en/reference/docker-compose-scenarios.md:175
 #, markdown-text, no-wrap
 msgid "Add Ollama"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:178
+#: src/en/reference/docker-compose-scenarios.md:179
 #, markdown-text
 msgid ""
 "You can spin up an additional [Ollama](https://ollama.com/){target=_blank} "
@@ -13270,7 +13266,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (info)
-#: src/en/reference/docker-compose-scenarios.md:179
+#: src/en/reference/docker-compose-scenarios.md:180
 #, no-wrap
 msgid ""
 "This is intended for development or testing purposes as running a productive "
@@ -13278,7 +13274,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:186
+#: src/en/reference/docker-compose-scenarios.md:187
 #, markdown-text
 msgid ""
 "To deploy an Ollama container inside the Zammad stack, use the scenario file "
@@ -13288,7 +13284,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:188
+#: src/en/reference/docker-compose-scenarios.md:189
 #, markdown-text
 msgid ""
 "To use it in Zammad, add the service name and port (`http://ollama:11434`) "
@@ -13296,13 +13292,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/reference/docker-compose-scenarios.md:189
+#: src/en/reference/docker-compose-scenarios.md:190
 #, markdown-text, no-wrap
 msgid "Add LibreTranslate"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:193
+#: src/en/reference/docker-compose-scenarios.md:194
 #, markdown-text
 msgid ""
 "You can run an additional "
@@ -13311,7 +13307,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:197
+#: src/en/reference/docker-compose-scenarios.md:198
 #, markdown-text
 msgid ""
 "To deploy a LibreTranslate container inside the Zammad stack, use the "
@@ -13321,7 +13317,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tip)
-#: src/en/reference/docker-compose-scenarios.md:198
+#: src/en/reference/docker-compose-scenarios.md:199
 #, no-wrap
 msgid ""
 "\n"
@@ -13332,13 +13328,13 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:206
+#: src/en/reference/docker-compose-scenarios.md:207
 #, markdown-text
 msgid "The scenario supports the following environment variables:"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:210
+#: src/en/reference/docker-compose-scenarios.md:211
 #, markdown-text, no-wrap
 msgid ""
 "LT_LOAD_ONLY\n"
@@ -13348,7 +13344,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:214
+#: src/en/reference/docker-compose-scenarios.md:215
 #, markdown-text, no-wrap
 msgid ""
 "LT_UPDATE_MODELS\n"
@@ -13359,7 +13355,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:218
+#: src/en/reference/docker-compose-scenarios.md:219
 #, markdown-text, no-wrap
 msgid ""
 "LT_API_KEYS\n"
@@ -13369,13 +13365,13 @@ msgid ""
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/reference/docker-compose-scenarios.md:219
+#: src/en/reference/docker-compose-scenarios.md:220
 #, no-wrap
 msgid "  docker compose exec libretranslate ltmanage keys add 120\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:225
+#: src/en/reference/docker-compose-scenarios.md:226
 #, markdown-text, no-wrap
 msgid ""
 "  The number is the allowed requests per minute for this key. The command "
@@ -13385,7 +13381,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:229
+#: src/en/reference/docker-compose-scenarios.md:230
 #, markdown-text, no-wrap
 msgid ""
 "LT_REQUIRE_API_KEY_SECRET\n"
@@ -13394,7 +13390,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (info)
-#: src/en/reference/docker-compose-scenarios.md:230
+#: src/en/reference/docker-compose-scenarios.md:231
 #, no-wrap
 msgid ""
 "\n"
@@ -13406,13 +13402,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/reference/docker-compose-scenarios.md:238
+#: src/en/reference/docker-compose-scenarios.md:239
 #, markdown-text, no-wrap
 msgid "Limit resources"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:244
+#: src/en/reference/docker-compose-scenarios.md:245
 #, markdown-text
 msgid ""
 "If you want to limit the hardware resources the Zammad stack is allowed to "
@@ -13424,13 +13420,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/reference/docker-compose-scenarios.md:245
+#: src/en/reference/docker-compose-scenarios.md:246
 #, markdown-text, no-wrap
 msgid "Other use cases"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:249
+#: src/en/reference/docker-compose-scenarios.md:250
 #, markdown-text
 msgid ""
 "Your scenario is not covered yet? Feel free to suggest your use case. We "
@@ -13438,13 +13434,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/reference/docker-compose-scenarios.md:250
+#: src/en/reference/docker-compose-scenarios.md:251
 #, markdown-text, no-wrap
 msgid "Customize the stack locally"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:255
+#: src/en/reference/docker-compose-scenarios.md:256
 #, markdown-text
 msgid ""
 "The default stack fits most environments, but sometimes you need to adapt "
@@ -13454,19 +13450,19 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:257
+#: src/en/reference/docker-compose-scenarios.md:258
 #, markdown-text
 msgid "How you do this depends on what you want to achieve:"
 msgstr ""
 
 #. type: Title ###
-#: src/en/reference/docker-compose-scenarios.md:258
+#: src/en/reference/docker-compose-scenarios.md:259
 #, markdown-text, no-wrap
 msgid "Change settings of the existing services"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:264
+#: src/en/reference/docker-compose-scenarios.md:265
 #, markdown-text
 msgid ""
 "The override file changes settings of the services that the main compose "
@@ -13477,13 +13473,13 @@ msgid ""
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/reference/docker-compose-scenarios.md:265
+#: src/en/reference/docker-compose-scenarios.md:266
 #, no-wrap
 msgid "cp docker-compose.override.yml.dist docker-compose.override.yml\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:271
+#: src/en/reference/docker-compose-scenarios.md:272
 #, markdown-text
 msgid ""
 "Loading scenarios is not supported here. To load a scenario, use the "
@@ -13492,13 +13488,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/reference/docker-compose-scenarios.md:272
+#: src/en/reference/docker-compose-scenarios.md:273
 #, markdown-text, no-wrap
 msgid "Add your own files"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:278
+#: src/en/reference/docker-compose-scenarios.md:279
 #, markdown-text
 msgid ""
 "With a Docker Compose deployment done by cloning the repository, you can "
@@ -13509,7 +13505,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/docker-compose-scenarios.md:283
+#: src/en/reference/docker-compose-scenarios.md:284
 #, markdown-text
 msgid ""
 "Files in `local/` are not loaded automatically. To use a custom Compose "
@@ -14295,8 +14291,8 @@ msgid ""
 "It depends on how you installed Zammad (package, Docker). Either set it via "
 "`zammad config` command as you can see below, use your system's way of "
 "setting variables via command line (e.g. `export VARIABLE=value)`, place an "
-"`.env` file in the directory or even use a GUI like Portainer to define them "
-"for a Docker installation."
+"`.env` file in the directory or even use a graphical Docker front end to "
+"define them for a Docker installation."
 msgstr ""
 
 #. type: Plain text
@@ -29147,13 +29143,6 @@ msgid ""
 "\n"
 msgstr ""
 
-#. type: Title #
-#: src/en/reference/software-bill-of-materials.md:1
-#: src/en/reference/software-bill-of-materials.md:6
-#, markdown-text, no-wrap
-msgid "Software bill of materials"
-msgstr ""
-
 #. type: Plain text
 #: src/en/reference/software-bill-of-materials.md:11
 #, markdown-text
@@ -29402,53 +29391,52 @@ msgid ""
 "commands below, depending on your deployment method."
 msgstr ""
 
-#. type: Fenced div block (tabs key:docker-portainer)
-#: src/en/tutorials/backup-restore-docker.md:28
+#. type: Plain text
+#: src/en/tutorials/backup-restore-docker.md:29
+#, markdown-text
+msgid "In your Docker Compose directory, run:"
+msgstr ""
+
+#. type: Fenced code block (sh)
+#: src/en/tutorials/backup-restore-docker.md:30
 #, no-wrap
+msgid "docker compose run --rm --env BACKUP_ONCE=true zammad-backup\n"
+msgstr ""
+
+#. type: Plain text
+#: src/en/tutorials/backup-restore-docker.md:36
+#, markdown-text
 msgid ""
-"\n"
-"=== Docker Compose\n"
-"\n"
-"In your Docker Compose directory, run:\n"
-"\n"
-"```sh\n"
-"docker compose run --rm --env BACKUP_ONCE=true zammad-backup\n"
-"```\n"
-"\n"
-"=== Portainer\n"
-"\n"
-"Open the [console via Portainer's "
-"GUI](/en/get-started/installation/docker#how-to-run-commands-in-the-stack) "
-"for the\n"
-"**zammad-backup** container with the standard entrypoint `/bin/bash` and "
-"run:\n"
-"\n"
-"```sh\n"
-"BACKUP_ONCE=true bin/docker-entrypoint zammad-backup\n"
-"```\n"
-"\n"
+"If you don't use the Docker Compose CLI, open a console on the running "
+"**zammad-backup** container in your Docker front end and run:"
+msgstr ""
+
+#. type: Fenced code block (sh)
+#: src/en/tutorials/backup-restore-docker.md:37
+#, no-wrap
+msgid "BACKUP_ONCE=true bin/docker-entrypoint zammad-backup\n"
 msgstr ""
 
 #. type: Title ##
-#: src/en/tutorials/backup-restore-docker.md:49
+#: src/en/tutorials/backup-restore-docker.md:41
 #, markdown-text, no-wrap
 msgid "Restore"
 msgstr ""
 
 #. type: Bullet: '1. '
-#: src/en/tutorials/backup-restore-docker.md:67
+#: src/en/tutorials/backup-restore-docker.md:59
 #, markdown-text
 msgid "Start the new stack at least once so a Zammad database is available."
 msgstr ""
 
 #. type: Bullet: '2. '
-#: src/en/tutorials/backup-restore-docker.md:67
+#: src/en/tutorials/backup-restore-docker.md:59
 #, markdown-text
 msgid "Stop the stack."
 msgstr ""
 
 #. type: Bullet: '3. '
-#: src/en/tutorials/backup-restore-docker.md:67
+#: src/en/tutorials/backup-restore-docker.md:59
 #, markdown-text
 msgid ""
 "In case you restore to a production stack with activated file system "
@@ -29458,7 +29446,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '4. '
-#: src/en/tutorials/backup-restore-docker.md:67
+#: src/en/tutorials/backup-restore-docker.md:59
 #, markdown-text
 msgid ""
 "Copy or move the backup files to `/var/tmp/zammad/restore/` inside the "
@@ -29470,7 +29458,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '5. '
-#: src/en/tutorials/backup-restore-docker.md:67
+#: src/en/tutorials/backup-restore-docker.md:59
 #, markdown-text
 msgid ""
 "Start the stack. The restore process is triggered in the `zammad-backup` "
@@ -29481,7 +29469,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '6. '
-#: src/en/tutorials/backup-restore-docker.md:67
+#: src/en/tutorials/backup-restore-docker.md:59
 #, markdown-text
 msgid ""
 "After the restore process has finished, the `restore` directory got "
@@ -29489,7 +29477,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '7. '
-#: src/en/tutorials/backup-restore-docker.md:67
+#: src/en/tutorials/backup-restore-docker.md:59
 #, markdown-text
 msgid ""
 "Rebuild the Elasticsearch index. You can use Zammad while the rebuild is "
@@ -30886,8 +30874,8 @@ msgstr ""
 #: src/en/tutorials/custom-kb-url.md:29
 #, markdown-text
 msgid ""
-"**Forward Port**: the port of your Zammad (by default `8080` in Portainer "
-"deployment)"
+"**Forward Port**: the port of your Zammad (by default `8080` in the Docker "
+"Compose stack)"
 msgstr ""
 
 #. type: Plain text
@@ -31101,16 +31089,16 @@ msgstr ""
 #: src/en/tutorials/docker-file-handling.md:51
 #, markdown-text, no-wrap
 msgid ""
-"**Requires:** console access to the host system or Portainer access with the "
-"permission to deploy a container.\n"
+"**Requires:** console access to the host system or access to a graphical "
+"Docker front end that can deploy containers.\n"
 msgstr ""
 
 #. type: Plain text
 #: src/en/tutorials/docker-file-handling.md:53
 #, markdown-text
 msgid ""
-"This can be useful if you use Portainer to deploy Zammad and have limited "
-"access to the host system."
+"This can be useful if you deployed Zammad with a graphical Docker front end "
+"and have limited access to the host system."
 msgstr ""
 
 #. type: Plain text
@@ -31143,42 +31131,69 @@ msgstr ""
 msgid "Deploy filebrowser"
 msgstr ""
 
-#. type: Fenced div block (tabs)
-#: src/en/tutorials/docker-file-handling.md:68
+#. type: Plain text
+#: src/en/tutorials/docker-file-handling.md:69
+#, markdown-text, no-wrap
+msgid "   Either run a one-off container from the console:\n"
+msgstr ""
+
+#. type: Fenced code block (sh)
+#: src/en/tutorials/docker-file-handling.md:70
 #, no-wrap
 msgid ""
-"\n"
-"   === Via console\n"
-"\n"
-"   Deploy the container and provide the volume of **zammad-backup** and\n"
-"   a port under which you want to access the web UI:\n"
-"\n"
-"   ``` sh\n"
-"   docker run -v zammad-docker-compose_zammad-backup:/srv -p 8089:80 "
+"   docker run --pull always -v <project>_zammad-backup:/srv -p 8089:80 "
 "filebrowser/filebrowser\n"
-"   ```\n"
-"\n"
-"   === Via Portainer\n"
-"\n"
-"   In your Portainer web UI, go to **Containers** in the left menu and\n"
-"   click the `Add container` button.\n"
-"\n"
-"   Add the following information:\n"
-"\n"
-"   - Name: enter a name which is not already in use.\n"
-"   - Image: `filebrowser/filebrowser`\n"
-"   - Map additional port: choose a port and map it to port `80` in the "
-"container.\n"
-"   - Advanced container settings:\n"
-"     - Switch to **Volumes** and click the `map additional volume` button.\n"
-"     - Enter `/srv` in the container section and select the volume "
-"containing `zammad-backup`\n"
-"   - Finally, click on **Deploy the container**.\n"
-"\n"
+msgstr ""
+
+#. type: Plain text
+#: src/en/tutorials/docker-file-handling.md:77
+#, markdown-text, no-wrap
+msgid ""
+"   The volume is named after the Compose project of your stack, followed by "
+"`_zammad-backup`, e.g.\n"
+"   `zammad-docker-compose_zammad-backup` for a stack deployed from the "
+"cloned repository. `--pull always` gets you\n"
+"   a current image, see step 3.\n"
+msgstr ""
+
+#. type: Plain text
+#: src/en/tutorials/docker-file-handling.md:79
+#, markdown-text, no-wrap
+msgid "   Or deploy a container from your Docker front end with these settings:\n"
+msgstr ""
+
+#. type: Bullet: '   - '
+#: src/en/tutorials/docker-file-handling.md:86
+#, markdown-text
+msgid ""
+"Image: `filebrowser/filebrowser`. Pull the image before deploying it, so an "
+"older cached image isn't reused."
+msgstr ""
+
+#. type: Bullet: '   - '
+#: src/en/tutorials/docker-file-handling.md:86
+#, markdown-text
+msgid "Port mapping: a free host port mapped to port `80` in the container"
+msgstr ""
+
+#. type: Bullet: '   - '
+#: src/en/tutorials/docker-file-handling.md:86
+#, markdown-text
+msgid ""
+"Volume: map the `zammad-backup` volume of the target stack to `/srv` in the "
+"container. It's the volume mounted at `/var/tmp/zammad` in that stack's "
+"`zammad-backup` container, not just any volume whose name contains "
+"`zammad-backup`."
+msgstr ""
+
+#. type: Bullet: '   - '
+#: src/en/tutorials/docker-file-handling.md:86
+#, markdown-text
+msgid "Name: any name that is not already in use"
 msgstr ""
 
 #. type: Bullet: '2. '
-#: src/en/tutorials/docker-file-handling.md:102
+#: src/en/tutorials/docker-file-handling.md:90
 #, markdown-text
 msgid ""
 "After the container is started, go to the web interface by using the IP "
@@ -31186,27 +31201,80 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '3. '
-#: src/en/tutorials/docker-file-handling.md:102
+#: src/en/tutorials/docker-file-handling.md:90
 #, markdown-text
-msgid "Log in with the default credentials `admin` / `admin`."
+msgid ""
+"Log in as `admin`. Current filebrowser versions generate a random admin "
+"password on first start and record it in the container log. Read it from the "
+"log, e.g. from the console:"
 msgstr ""
 
-#. type: Bullet: '4. '
-#: src/en/tutorials/docker-file-handling.md:102
-#, markdown-text
-msgid "You should now see at least 2 .gz files including a timestamp."
+#. type: Fenced code block (sh)
+#: src/en/tutorials/docker-file-handling.md:91
+#, no-wrap
+msgid "   docker logs <container-name>\n"
 msgstr ""
 
-#. type: Bullet: '5. '
+#. type: Plain text
 #: src/en/tutorials/docker-file-handling.md:102
+#, markdown-text, no-wrap
+msgid ""
+"   In a graphical Docker front end, open the log of the filebrowser "
+"container there instead.\n"
+"4. You should now see at least 2 .gz files including a timestamp.\n"
+"5. The backup files are written by the root user of the `zammad-backup` "
+"service, so filebrowser can't create\n"
+"   folders in the volume yet. Grant write access to the volume root for the "
+"user filebrowser runs as (user ID\n"
+"   `1000`. While you prepare the restore the stack is stopped, so its "
+"containers can't be entered from a console.\n"
+"   Run the command in a one-off container instead. From the Docker Compose "
+"CLI, in the stack's repository folder,\n"
+"   with the project name from the volume in step 1:\n"
+msgstr ""
+
+#. type: Fenced code block (sh)
+#: src/en/tutorials/docker-file-handling.md:103
+#, no-wrap
+msgid ""
+"   docker compose -p <project> run --rm --no-deps zammad-backup chown "
+"1000:1000 /var/tmp/zammad\n"
+msgstr ""
+
+#. type: Plain text
+#: src/en/tutorials/docker-file-handling.md:111
+#, markdown-text, no-wrap
+msgid ""
+"   `--no-deps` keeps the dependent services stopped. In a graphical Docker "
+"front end, deploy a throwaway\n"
+"   container from an image that runs as root, e.g. `alpine` with the command "
+"`chown 1000:1000 /var/tmp/zammad`,\n"
+"   and map the target stack's `zammad-backup` volume to `/var/tmp/zammad` as "
+"the volume bullet in step 1\n"
+"   describes. Remove the container afterwards.\n"
+msgstr ""
+
+#. type: Plain text
+#: src/en/tutorials/docker-file-handling.md:115
+#, markdown-text, no-wrap
+msgid ""
+"   If you want to keep the current owner of the directory, use `setfacl -m "
+"u:1000:rwx /var/tmp/zammad` instead of\n"
+"   the `chown`, from a throwaway container whose image provides "
+"`setfacl`. Don't make the backup files themselves\n"
+"   world-writable. Only their folder needs write access.\n"
+msgstr ""
+
+#. type: Bullet: '6. '
+#: src/en/tutorials/docker-file-handling.md:119
 #, markdown-text
 msgid ""
 "Create a `New folder` by using the button on the left side. Name it "
 "**restore**."
 msgstr ""
 
-#. type: Bullet: '6. '
-#: src/en/tutorials/docker-file-handling.md:102
+#. type: Bullet: '7. '
+#: src/en/tutorials/docker-file-handling.md:119
 #, markdown-text
 msgid ""
 "Enter this folder and upload your backup files (on the top right corner with "
@@ -31215,7 +31283,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/docker-file-handling.md:104
+#: src/en/tutorials/docker-file-handling.md:121
 #, markdown-text
 msgid ""
 "Now start the stack to execute the restore process. After that, you can "
@@ -35219,57 +35287,62 @@ msgstr ""
 #. type: Title ####
 #: src/en/tutorials/sso-kerberos.md:798
 #, markdown-text, no-wrap
-msgid "Portainer"
+msgid "Without shell access"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:801
+#: src/en/tutorials/sso-kerberos.md:802
 #, markdown-text
 msgid ""
-"Without shell access to the Docker host, you can build and run the same "
-"container through the Portainer UI:"
+"If you can't reach the Docker host's console, a stack-capable Docker front "
+"end covers the same steps. The build context, the secret files and the "
+"service become an image, a volume and a small stack of its own:"
 msgstr ""
 
 #. type: Bullet: '1. '
-#: src/en/tutorials/sso-kerberos.md:812
+#: src/en/tutorials/sso-kerberos.md:817
 #, markdown-text
 msgid ""
-"Under **Images**, choose **Build a new image**, upload a tarball that "
-"contains the three files of `zammad-sso/` at its top level (not the "
-"directory itself) and tag the image, e.g. `zammad-sso:local`. The image "
-"contains no keytab, so it holds no secret."
+"Build an image from a tarball that contains the three files of `zammad-sso/` "
+"at its top level (not the directory itself) and tag the image, "
+"e.g. `zammad-sso:local`. The image contains no keytab, so it holds no "
+"secret."
 msgstr ""
 
 #. type: Bullet: '2. '
-#: src/en/tutorials/sso-kerberos.md:812
+#: src/en/tutorials/sso-kerberos.md:817
 #, markdown-text
-msgid "Under **Volumes**, choose **Add volume** and create `zammad-sso-secrets`."
+msgid "Create a named volume, e.g. `zammad-sso-secrets`."
 msgstr ""
 
 #. type: Bullet: '3. '
-#: src/en/tutorials/sso-kerberos.md:812
+#: src/en/tutorials/sso-kerberos.md:817
 #, markdown-text
 msgid ""
-"Put `zammad.keytab` and `krb5.conf` into the volume. Portainer Business has "
-"a volume browser with upload. In the Community Edition, deploy a throwaway "
-"container (`alpine` with the command `sleep infinity`) that mounts the "
-"volume at `/secrets`, paste the files through its console (for example via "
-"`base64 -d`), set owner `33` and mode `0400` on the keytab, and remove the "
-"container again."
+"Put `zammad.keytab` and `krb5.conf` into the volume. Some front ends offer a "
+"file upload for volumes. Uploaded and pasted files arrive with the ownership "
+"and permissions the front end assigns, so both files need fixing afterwards, "
+"whichever way you used. The SSO container reads them as user `33`: the "
+"keytab must end up owned by user `33` with mode `0400`, and `krb5.conf` must "
+"be readable by user `33`. If your front end lets you set ownership and "
+"permissions on upload, use that. Otherwise, deploy a throwaway container "
+"(`alpine` with the command `sleep infinity`) that mounts the volume at "
+"`/secrets`, paste the files through its console (for example via `base64 "
+"-d`) if you can't upload them, run `chown 33 /secrets/zammad.keytab "
+"/secrets/krb5.conf`, `chmod u+r /secrets/krb5.conf` and `chmod 0400 "
+"/secrets/zammad.keytab` in that console and remove the container again."
 msgstr ""
 
 #. type: Bullet: '4. '
-#: src/en/tutorials/sso-kerberos.md:812
+#: src/en/tutorials/sso-kerberos.md:817
 #, markdown-text
 msgid ""
-"Under **Stacks**, choose **Add stack** and deploy the SSO container with the "
-"web editor as a stack of its own that joins the Zammad stack's "
-"network. Replace `<zammad-stack>` with the name of your Zammad stack in "
-"Portainer."
+"Deploy the SSO container as a stack of its own that joins the Zammad stack's "
+"network. Replace `<zammad-stack>` with the name of your Zammad stack."
 msgstr ""
 
 #. type: Fenced code block (yaml)
-#: src/en/tutorials/sso-kerberos.md:813
+#: src/en/tutorials/sso-kerberos.md:818
 #, no-wrap
 msgid ""
 "   services:\n"
@@ -35303,7 +35376,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:846
+#: src/en/tutorials/sso-kerberos.md:851
 #, markdown-text
 msgid ""
 "The reverse proxy is configured as above and has to be a trusted proxy of "
@@ -35311,13 +35384,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/tutorials/sso-kerberos.md:847
+#: src/en/tutorials/sso-kerberos.md:852
 #, markdown-text, no-wrap
 msgid "Step 3: Enable SSO in Zammad"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:852
+#: src/en/tutorials/sso-kerberos.md:857
 #, markdown-text, no-wrap
 msgid ""
 "Next, enable \"Authentication via SSO\" in Zammad's admin interface under\n"
@@ -35328,7 +35401,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tip)
-#: src/en/tutorials/sso-kerberos.md:853
+#: src/en/tutorials/sso-kerberos.md:858
 #, no-wrap
 msgid ""
 "On older versions of Zammad, visit `https://your.zammad.host/auth/sso`\n"
@@ -35336,13 +35409,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/tutorials/sso-kerberos.md:858
+#: src/en/tutorials/sso-kerberos.md:863
 #, markdown-text, no-wrap
 msgid "Step 4: Configure client system (Windows only)"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:862
+#: src/en/tutorials/sso-kerberos.md:867
 #, markdown-text
 msgid ""
 "For the full SSO experience (i.e. for passwordless one-click sign-in), "
@@ -35350,13 +35423,13 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '1. '
-#: src/en/tutorials/sso-kerberos.md:866
+#: src/en/tutorials/sso-kerberos.md:871
 #, markdown-text
 msgid "be on the Active Directory server's local intranet; and"
 msgstr ""
 
 #. type: Bullet: '2. '
-#: src/en/tutorials/sso-kerberos.md:866
+#: src/en/tutorials/sso-kerberos.md:871
 #, markdown-text
 msgid ""
 "modify their network settings for the Zammad host to be treated as a local "
@@ -35364,7 +35437,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:869
+#: src/en/tutorials/sso-kerberos.md:874
 #, markdown-text
 msgid ""
 "Without this step, users must enter their Active Directory credentials "
@@ -35372,7 +35445,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tabs)
-#: src/en/tutorials/sso-kerberos.md:870
+#: src/en/tutorials/sso-kerberos.md:875
 #, no-wrap
 msgid ""
 "\n"
@@ -35381,7 +35454,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tabs|tip)
-#: src/en/tutorials/sso-kerberos.md:870
+#: src/en/tutorials/sso-kerberos.md:875
 #, no-wrap
 msgid ""
 "This setting can be centrally managed across the entire intranet using\n"
@@ -35389,7 +35462,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tabs|tip)
-#: src/en/tutorials/sso-kerberos.md:870
+#: src/en/tutorials/sso-kerberos.md:875
 #, no-wrap
 msgid ""
 "\n"
@@ -35406,7 +35479,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tabs|info)
-#: src/en/tutorials/sso-kerberos.md:870
+#: src/en/tutorials/sso-kerberos.md:875
 #, no-wrap
 msgid ""
 "This option cannot be centrally managed because it is set in the\n"
@@ -35414,7 +35487,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tabs)
-#: src/en/tutorials/sso-kerberos.md:870
+#: src/en/tutorials/sso-kerberos.md:875
 #, no-wrap
 msgid ""
 "\n"
@@ -35427,7 +35500,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/tutorials/sso-kerberos.md:909
+#: src/en/tutorials/sso-kerberos.md:914
 #, markdown-text
 msgid ""
 "Are all relevant FQDNs/hostnames reachable from your Active Directory and "
@@ -35435,7 +35508,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/tutorials/sso-kerberos.md:909
+#: src/en/tutorials/sso-kerberos.md:914
 #, markdown-text
 msgid ""
 "Are the system clocks of your Active Directory and Zammad servers "
@@ -35444,19 +35517,19 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/tutorials/sso-kerberos.md:910
+#: src/en/tutorials/sso-kerberos.md:915
 #, markdown-text, no-wrap
 msgid "Errors in Zammad"
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:912
+#: src/en/tutorials/sso-kerberos.md:917
 #, markdown-text, no-wrap
 msgid "\"User `<name>` could not be found\""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:917
+#: src/en/tutorials/sso-kerberos.md:922
 #, markdown-text, no-wrap
 msgid ""
 "Kerberos authentication succeeded, but Zammad has no user whose login is "
@@ -35467,7 +35540,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:920
+#: src/en/tutorials/sso-kerberos.md:925
 #, markdown-text
 msgid ""
 "The LDAP integration skips Active Directory users whose first name, last "
@@ -35476,13 +35549,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/tutorials/sso-kerberos.md:921
+#: src/en/tutorials/sso-kerberos.md:926
 #, markdown-text, no-wrap
 msgid "Errors in Apache logs"
 msgstr ""
 
 #. type: Fenced div block (tip)
-#: src/en/tutorials/sso-kerberos.md:923
+#: src/en/tutorials/sso-kerberos.md:928
 #, no-wrap
 msgid ""
 "**Try raising your Apache log level temporarily.**\n"
@@ -35492,13 +35565,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:930
+#: src/en/tutorials/sso-kerberos.md:935
 #, markdown-text, no-wrap
 msgid "An unsupported mechanism was requested"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:934
+#: src/en/tutorials/sso-kerberos.md:939
 #, markdown-text
 msgid ""
 "Does your Active Directory service account have **Kerberos AES 256-bit "
@@ -35506,7 +35579,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:938
+#: src/en/tutorials/sso-kerberos.md:943
 #, markdown-text
 msgid ""
 "If for some reason your server does not support AES 256-bit encryption, the "
@@ -35515,13 +35588,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:939
+#: src/en/tutorials/sso-kerberos.md:944
 #, markdown-text, no-wrap
 msgid "Failed to verify krb5 credentials: Key version is not available"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:943
+#: src/en/tutorials/sso-kerberos.md:948
 #, markdown-text
 msgid ""
 "Did you use the exact **version number** (`vno`) provided by `ktpass` when "
@@ -35529,13 +35602,13 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:945 src/en/tutorials/sso-kerberos.md:952
+#: src/en/tutorials/sso-kerberos.md:950 src/en/tutorials/sso-kerberos.md:957
 #, markdown-text
 msgid "Try generating it again, just to be sure."
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:946
+#: src/en/tutorials/sso-kerberos.md:951
 #, markdown-text, no-wrap
 msgid ""
 "Unspecified GSS failure. Minor code may provide more information (, no key "
@@ -35543,7 +35616,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:950
+#: src/en/tutorials/sso-kerberos.md:955
 #, markdown-text
 msgid ""
 "Does the **service name** you provided to `setspn` exactly match the one you "
@@ -35552,13 +35625,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:953
+#: src/en/tutorials/sso-kerberos.md:958
 #, markdown-text, no-wrap
 msgid "No key table entry found for HTTP/FQDN@DOMAIN"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:957
+#: src/en/tutorials/sso-kerberos.md:962
 #, markdown-text
 msgid ""
 "Does your virtual host configuration's `KrbServiceName` setting exactly "
@@ -35566,13 +35639,13 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:959
+#: src/en/tutorials/sso-kerberos.md:964
 #, markdown-text
 msgid "This setting is case-sensitive."
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:960
+#: src/en/tutorials/sso-kerberos.md:965
 #, markdown-text, no-wrap
 msgid ""
 "Warning: Received token seems to be NTLM, which isn't supported by the "
@@ -35580,7 +35653,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:964
+#: src/en/tutorials/sso-kerberos.md:969
 #, markdown-text
 msgid ""
 "Is your Zammad host accessible at an FQDN? This error may indicate that you "
@@ -35588,13 +35661,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:965
+#: src/en/tutorials/sso-kerberos.md:970
 #, markdown-text, no-wrap
 msgid "Cannot decrypt ticket for HTTP/FQDN@DOMAIN"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:969
+#: src/en/tutorials/sso-kerberos.md:974
 #, markdown-text
 msgid ""
 "Did you make sure to change the password on your Active Directory service "
@@ -35602,7 +35675,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:972
+#: src/en/tutorials/sso-kerberos.md:977
 #, markdown-text
 msgid ""
 "And did you make sure to register the SPN (with `ktpass`) and generate your "
@@ -35610,7 +35683,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:978
+#: src/en/tutorials/sso-kerberos.md:983
 #, markdown-text, no-wrap
 msgid ""
 "Try running `kinit -k -t <path to keytab> HTTP/<zammad-host>@<DOMAIN>`.\n"
@@ -35621,7 +35694,7 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:979
+#: src/en/tutorials/sso-kerberos.md:984
 #, markdown-text, no-wrap
 msgid ""
 "Failed when verifying KDC\" and \"failed to verify krb5 credentials: Decrypt "
@@ -35629,19 +35702,19 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:982
+#: src/en/tutorials/sso-kerberos.md:987
 #, markdown-text
 msgid "Ensure `KrbServiceName` is the correct ServiceName provided via setspn."
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:984
+#: src/en/tutorials/sso-kerberos.md:989
 #, markdown-text
 msgid "Ensure your Active Directory supports the encryption method configured."
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:988
+#: src/en/tutorials/sso-kerberos.md:993
 #, markdown-text
 msgid ""
 "If all above is correct and the rest of FAQ also is ensured, make sure your "
@@ -35650,19 +35723,19 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/tutorials/sso-kerberos.md:989
+#: src/en/tutorials/sso-kerberos.md:994
 #, markdown-text, no-wrap
 msgid "Docker stack"
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:991
+#: src/en/tutorials/sso-kerberos.md:996
 #, markdown-text, no-wrap
 msgid "502 Bad Gateway on /auth/sso only, after recreating the SSO container"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:995
+#: src/en/tutorials/sso-kerberos.md:1000
 #, markdown-text
 msgid ""
 "The reverse proxy still holds the container's old address. Nginx Proxy "
@@ -35671,13 +35744,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:996
+#: src/en/tutorials/sso-kerberos.md:1001
 #, markdown-text, no-wrap
 msgid "SSO request from untrusted IP address, after recreating the reverse proxy"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:1002
+#: src/en/tutorials/sso-kerberos.md:1007
 #, markdown-text
 msgid ""
 "Zammad resolves the names in `RAILS_TRUSTED_PROXIES` when it starts, see "
@@ -35688,19 +35761,19 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:1003
+#: src/en/tutorials/sso-kerberos.md:1008
 #, markdown-text, no-wrap
 msgid "The zammad-sso container stays unhealthy"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:1006
+#: src/en/tutorials/sso-kerberos.md:1011
 #, markdown-text
 msgid "Two things can make the container unhealthy: the keytab and Apache itself."
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:1011
+#: src/en/tutorials/sso-kerberos.md:1016
 #, markdown-text
 msgid ""
 "Check whether the container's user can read the keytab: `docker compose exec "
@@ -35711,7 +35784,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:1015
+#: src/en/tutorials/sso-kerberos.md:1020
 #, markdown-text
 msgid ""
 "If the keytab is readable, Apache is the problem: `docker compose logs "
@@ -35721,13 +35794,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:1016
+#: src/en/tutorials/sso-kerberos.md:1021
 #, markdown-text, no-wrap
 msgid "Signing in via SSO fails although the zammad-sso container is healthy"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:1021
+#: src/en/tutorials/sso-kerberos.md:1026
 #, markdown-text
 msgid ""
 "The health check verifies that the keytab is readable and that Apache issues "
