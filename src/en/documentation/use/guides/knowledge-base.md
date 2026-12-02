@@ -34,12 +34,12 @@ An answer that has no translation in the selected language yet opens in an empty
 Every answer has one of four visibility states. The state is shown as a colored icon on the answer and on its
 category tile:
 
-| Color | Visibility | Who can see it                                        |
-|-------|------------|--------------------------------------------------------|
-| Green | Published  | Everyone, including customers on the public help site  |
-| Blue  | Internal   | Agents with knowledge base reader permission           |
-| Gray  | Draft      | Editors only                                           |
-| Gray  | Archived   | Editors only                                           |
+| Icon                                               | Color | Visibility | Who can see it                                        |
+|----------------------------------------------------|-------|------------|-------------------------------------------------------|
+| ![Open lock](/assets/kb-visibility-published.svg)  | Green | Published  | Everyone, including customers on the public help site |
+| ![Closed lock](/assets/kb-visibility-internal.svg) | Blue  | Internal   | Agents with knowledge base reader permission          |
+| ![Pencil](/assets/kb-visibility-draft.svg)         | Gray  | Draft      | Editors only                                          |
+| ![Archive box](/assets/kb-visibility-archived.svg) | Gray  | Archived   | Editors only                                          |
 
 When viewing or editing an answer, a badge in the top bar shows you the current or planned (scheduled) visibility too.
 
