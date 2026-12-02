@@ -8555,7 +8555,7 @@ msgstr ""
 #. type: Title ##
 #: src/en/documentation/use/guides/secure-email.md:76
 #: src/en/tutorials/connect-config-elasticsearch.md:131
-#: src/en/tutorials/sso-kerberos.md:907
+#: src/en/tutorials/sso-kerberos.md:927
 #: src/en/tutorials/webserver-config.md:303
 #, markdown-text, no-wrap
 msgid "Troubleshooting"
@@ -10662,7 +10662,7 @@ msgstr ""
 
 #. type: Title ###
 #: src/en/get-started/installation/docker.md:6
-#: src/en/tutorials/sso-kerberos.md:538
+#: src/en/tutorials/sso-kerberos.md:541
 #, markdown-text, no-wrap
 msgid "Docker installation"
 msgstr ""
@@ -11081,7 +11081,7 @@ msgstr ""
 
 #. type: Title ###
 #: src/en/get-started/installation/package.md:6
-#: src/en/tutorials/sso-kerberos.md:191
+#: src/en/tutorials/sso-kerberos.md:194
 #, markdown-text, no-wrap
 msgid "Package installation"
 msgstr ""
@@ -12418,7 +12418,7 @@ msgstr ""
 
 #. type: Title ##
 #: src/en/index.md:1 src/en/reference/graphql.md:24
-#: src/en/tutorials/sso-kerberos.md:77
+#: src/en/tutorials/sso-kerberos.md:80
 #, markdown-text, no-wrap
 msgid "Getting started"
 msgstr ""
@@ -13703,7 +13703,7 @@ msgstr ""
 msgid ""
 "  The same list decides which address Zammad treats as the client's, and "
 "single sign-on checks that address against\n"
-"  the **Trusted SSO Proxy IPs** setting, see [Single sign-on with "
+"  the **Allowed SSO IP addresses** setting, see [Single sign-on with "
 "Kerberos](/en/tutorials/sso-kerberos).\n"
 msgstr ""
 
@@ -33371,7 +33371,7 @@ msgstr ""
 
 #. type: Plain text
 #: src/en/tutorials/reporting-grafana.md:29
-#: src/en/tutorials/sso-kerberos.md:566
+#: src/en/tutorials/sso-kerberos.md:569
 #, markdown-text
 msgid "You need:"
 msgstr ""
@@ -34059,13 +34059,22 @@ msgid "the `X-Forwarded-User` request header"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:45
+#: src/en/tutorials/sso-kerberos.md:46
+#, markdown-text
+msgid ""
+"With the **SSO login source** setting in [Step "
+"3](#step-3-enable-sso-in-zammad), you can select one of them; Zammad then "
+"ignores the others."
+msgstr ""
+
+#. type: Plain text
+#: src/en/tutorials/sso-kerberos.md:48
 #, markdown-text
 msgid "Which one applies depends on your installation:"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:48
+#: src/en/tutorials/sso-kerberos.md:51
 #, markdown-text
 msgid ""
 "Package installation : Apache replaces Nginx on the Zammad host, "
@@ -34073,7 +34082,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:52
+#: src/en/tutorials/sso-kerberos.md:55
 #, markdown-text, no-wrap
 msgid ""
 "Docker stack\n"
@@ -34084,7 +34093,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (info)
-#: src/en/tutorials/sso-kerberos.md:53
+#: src/en/tutorials/sso-kerberos.md:56
 #, no-wrap
 msgid ""
 "**Wait. SSO allows you to sign in with only a username?**\n"
@@ -34111,7 +34120,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tip)
-#: src/en/tutorials/sso-kerberos.md:79
+#: src/en/tutorials/sso-kerberos.md:82
 #, no-wrap
 msgid ""
 "**Too busy to handle it on your own?**\n"
@@ -34122,43 +34131,43 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:88
+#: src/en/tutorials/sso-kerberos.md:91
 #, markdown-text
 msgid "You will need:"
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/tutorials/sso-kerberos.md:101
+#: src/en/tutorials/sso-kerberos.md:104
 #, markdown-text
 msgid "a Microsoft Active Directory environment with"
 msgstr ""
 
 #. type: Bullet: '  - '
-#: src/en/tutorials/sso-kerberos.md:101
+#: src/en/tutorials/sso-kerberos.md:104
 #, markdown-text
 msgid "root access"
 msgstr ""
 
 #. type: Bullet: '  - '
-#: src/en/tutorials/sso-kerberos.md:101
+#: src/en/tutorials/sso-kerberos.md:104
 #, markdown-text
 msgid "support for AES 256-bit encryption"
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/tutorials/sso-kerberos.md:101
+#: src/en/tutorials/sso-kerberos.md:104
 #, markdown-text
 msgid "a Zammad installation with a fully-qualified domain name (FQDN), either"
 msgstr ""
 
 #. type: Bullet: '  - '
-#: src/en/tutorials/sso-kerberos.md:101
+#: src/en/tutorials/sso-kerberos.md:104
 #, markdown-text
 msgid "a package installation with root access on the host, or"
 msgstr ""
 
 #. type: Bullet: '  - '
-#: src/en/tutorials/sso-kerberos.md:101
+#: src/en/tutorials/sso-kerberos.md:104
 #, markdown-text
 msgid ""
 "the Docker stack behind a reverse proxy that terminates TLS and routes by "
@@ -34167,7 +34176,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/tutorials/sso-kerberos.md:101
+#: src/en/tutorials/sso-kerberos.md:104
 #, markdown-text
 msgid ""
 "a Zammad account for every user who signs in via SSO, whose **login** is the "
@@ -34177,13 +34186,13 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/tutorials/sso-kerberos.md:101
+#: src/en/tutorials/sso-kerberos.md:104
 #, markdown-text
 msgid "some familiarity with system administration (e.g. Apache configuration)"
 msgstr ""
 
 #. type: Fenced div block (info)
-#: src/en/tutorials/sso-kerberos.md:102
+#: src/en/tutorials/sso-kerberos.md:105
 #, no-wrap
 msgid ""
 "Zammad matches the user name against the login only, ignoring case. An\n"
@@ -34191,13 +34200,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/tutorials/sso-kerberos.md:107
+#: src/en/tutorials/sso-kerberos.md:110
 #, markdown-text, no-wrap
 msgid "Step 1: Configure active directory"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:113
+#: src/en/tutorials/sso-kerberos.md:116
 #, markdown-text
 msgid ""
 "In the Kerberos authentication scheme, the **authentication server** (Active "
@@ -34207,19 +34216,19 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (info)
-#: src/en/tutorials/sso-kerberos.md:114
+#: src/en/tutorials/sso-kerberos.md:117
 #, no-wrap
 msgid "These directions have been confirmed on Windows Server 2016.\n"
 msgstr ""
 
 #. type: Title ###
-#: src/en/tutorials/sso-kerberos.md:118
+#: src/en/tutorials/sso-kerberos.md:121
 #, markdown-text, no-wrap
 msgid "1a. Create a service account"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:122
+#: src/en/tutorials/sso-kerberos.md:125
 #, markdown-text
 msgid ""
 "You may use an existing service account if you have one. Admin privileges "
@@ -34227,7 +34236,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:124
+#: src/en/tutorials/sso-kerberos.md:127
 #, markdown-text
 msgid ""
 "![Screenshot Active Directory service account "
@@ -34235,13 +34244,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/tutorials/sso-kerberos.md:125
+#: src/en/tutorials/sso-kerberos.md:128
 #, markdown-text, no-wrap
 msgid "1b. Reset password"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:129
+#: src/en/tutorials/sso-kerberos.md:132
 #, markdown-text
 msgid ""
 "Reset service account password after enabling the \"This account supports "
@@ -34249,7 +34258,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:132
+#: src/en/tutorials/sso-kerberos.md:135
 #, markdown-text
 msgid ""
 "Without this option, the keytab carries only RC4 keys, which current "
@@ -34257,32 +34266,32 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/tutorials/sso-kerberos.md:133
+#: src/en/tutorials/sso-kerberos.md:136
 #, markdown-text, no-wrap
 msgid "1c. Register a SPN for Zammad"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:136 src/en/tutorials/sso-kerberos.md:381
+#: src/en/tutorials/sso-kerberos.md:139 src/en/tutorials/sso-kerberos.md:384
 #, markdown-text
 msgid "Replace the following placeholders in the commands below:"
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/tutorials/sso-kerberos.md:143 src/en/tutorials/sso-kerberos.md:386
-#: src/en/tutorials/sso-kerberos.md:468
+#: src/en/tutorials/sso-kerberos.md:146 src/en/tutorials/sso-kerberos.md:389
+#: src/en/tutorials/sso-kerberos.md:471
 #, markdown-text
 msgid "`<zammad-host>`: Zammad FQDN"
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/tutorials/sso-kerberos.md:143
+#: src/en/tutorials/sso-kerberos.md:146
 #, markdown-text
 msgid "`<service-acct>`: Service account logon name"
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/tutorials/sso-kerberos.md:143
+#: src/en/tutorials/sso-kerberos.md:146
 #, markdown-text
 msgid ""
 "`<password>`: Password of the service account (Option `/pass *` did prove to "
@@ -34290,32 +34299,32 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/tutorials/sso-kerberos.md:143 src/en/tutorials/sso-kerberos.md:341
-#: src/en/tutorials/sso-kerberos.md:386 src/en/tutorials/sso-kerberos.md:468
+#: src/en/tutorials/sso-kerberos.md:146 src/en/tutorials/sso-kerberos.md:344
+#: src/en/tutorials/sso-kerberos.md:389 src/en/tutorials/sso-kerberos.md:471
 #, markdown-text
 msgid "`<domain>`: Windows domain"
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/tutorials/sso-kerberos.md:143
+#: src/en/tutorials/sso-kerberos.md:146
 #, markdown-text
 msgid "`<master-domain-controller>`: Master domain controller IP/FQD"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:145
+#: src/en/tutorials/sso-kerberos.md:148
 #, markdown-text
 msgid "The commands below will prompt for the users password:"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/tutorials/sso-kerberos.md:146
+#: src/en/tutorials/sso-kerberos.md:149
 #, no-wrap
 msgid "setspn -s HTTP/<zammad-host> <service-acct>\n"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/tutorials/sso-kerberos.md:150
+#: src/en/tutorials/sso-kerberos.md:153
 #, no-wrap
 msgid ""
 "ktpass /princ HTTP/<zammad-host>@<DOMAIN> \\\n"
@@ -34328,13 +34337,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/tutorials/sso-kerberos.md:160
+#: src/en/tutorials/sso-kerberos.md:163
 #, markdown-text, no-wrap
 msgid "1d. Note the secret key and version number"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:164
+#: src/en/tutorials/sso-kerberos.md:167
 #, markdown-text
 msgid ""
 "This step is for the package installation only. The Docker stack uses the "
@@ -34342,13 +34351,13 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:166
+#: src/en/tutorials/sso-kerberos.md:169
 #, markdown-text
 msgid "The output of the command above contains important data for Step 2f below:"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/tutorials/sso-kerberos.md:167
+#: src/en/tutorials/sso-kerberos.md:170
 #, no-wrap
 msgid ""
 "Using legacy password setting method\n"
@@ -34370,31 +34379,31 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:181
+#: src/en/tutorials/sso-kerberos.md:184
 #, markdown-text
 msgid "On the last line, take note of:"
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/tutorials/sso-kerberos.md:184
+#: src/en/tutorials/sso-kerberos.md:187
 #, markdown-text
 msgid "the secret key in parentheses at the end (**0x5ee827...**)"
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/tutorials/sso-kerberos.md:184
+#: src/en/tutorials/sso-kerberos.md:187
 #, markdown-text
 msgid "the secret key version number preceded by `vno` (**3**)"
 msgstr ""
 
 #. type: Title ##
-#: src/en/tutorials/sso-kerberos.md:185
+#: src/en/tutorials/sso-kerberos.md:188
 #, markdown-text, no-wrap
 msgid "Step 2: Set up the Kerberos endpoint"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:190
+#: src/en/tutorials/sso-kerberos.md:193
 #, markdown-text
 msgid ""
 "Next, requests to `/auth/sso` must pass a web server that performs the "
@@ -34405,7 +34414,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:195
+#: src/en/tutorials/sso-kerberos.md:198
 #, markdown-text
 msgid ""
 "Next, the Zammad host must be configured to support Kerberos (and to accept "
@@ -34413,7 +34422,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:199
+#: src/en/tutorials/sso-kerberos.md:202
 #, markdown-text
 msgid ""
 "In most cases, you would have to recompile NGINX from source with an extra "
@@ -34422,19 +34431,19 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (info)
-#: src/en/tutorials/sso-kerberos.md:200
+#: src/en/tutorials/sso-kerberos.md:203
 #, no-wrap
 msgid "All commands in this section must be run as root (or with `sudo`).\n"
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:204
+#: src/en/tutorials/sso-kerberos.md:207
 #, markdown-text, no-wrap
 msgid "2a. Turn off NGINX"
 msgstr ""
 
 #. type: Fenced div block (warning)
-#: src/en/tutorials/sso-kerberos.md:206
+#: src/en/tutorials/sso-kerberos.md:209
 #, no-wrap
 msgid ""
 "This will take your Zammad instance **offline** until Apache is fully\n"
@@ -34442,31 +34451,31 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:212
+#: src/en/tutorials/sso-kerberos.md:215
 #, markdown-text
 msgid "Turn off Nginx:"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/tutorials/sso-kerberos.md:213
+#: src/en/tutorials/sso-kerberos.md:216
 #, no-wrap
 msgid "sudo systemctl stop nginx\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:218
+#: src/en/tutorials/sso-kerberos.md:221
 #, markdown-text
 msgid "Keep it off after reboot:"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/tutorials/sso-kerberos.md:219
+#: src/en/tutorials/sso-kerberos.md:222
 #, no-wrap
 msgid "sudo systemctl disable nginx\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:226
+#: src/en/tutorials/sso-kerberos.md:229
 #, markdown-text
 msgid ""
 "If you wish to minimize downtime, you can save this step for last; just bear "
@@ -34475,7 +34484,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:229
+#: src/en/tutorials/sso-kerberos.md:232
 #, markdown-text
 msgid ""
 "If you can't complete this tutorial for any reason, simply turn off Apache "
@@ -34483,7 +34492,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (details)
-#: src/en/tutorials/sso-kerberos.md:230
+#: src/en/tutorials/sso-kerberos.md:233
 #, no-wrap
 msgid ""
 "\n"
@@ -34506,13 +34515,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:250
+#: src/en/tutorials/sso-kerberos.md:253
 #, markdown-text, no-wrap
 msgid "2b. Pre-configure Apache"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:256
+#: src/en/tutorials/sso-kerberos.md:259
 #, markdown-text
 msgid ""
 "This documentation expects an already working Apache configuration.  You "
@@ -34521,13 +34530,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:257
+#: src/en/tutorials/sso-kerberos.md:260
 #, markdown-text, no-wrap
 msgid "2c. Install further Apache dependencies"
 msgstr ""
 
 #. type: Fenced div block (tabs)
-#: src/en/tutorials/sso-kerberos.md:259
+#: src/en/tutorials/sso-kerberos.md:262
 #, no-wrap
 msgid ""
 "\n"
@@ -34560,13 +34569,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:289
+#: src/en/tutorials/sso-kerberos.md:292
 #, markdown-text, no-wrap
 msgid "2d. Enable Apache modules"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:293
+#: src/en/tutorials/sso-kerberos.md:296
 #, markdown-text
 msgid ""
 "SSO requires modules that are not enabled by default. By default you can use "
@@ -34574,7 +34583,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tabs)
-#: src/en/tutorials/sso-kerberos.md:294
+#: src/en/tutorials/sso-kerberos.md:297
 #, no-wrap
 msgid ""
 "\n"
@@ -34613,13 +34622,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:330
+#: src/en/tutorials/sso-kerberos.md:333
 #, markdown-text, no-wrap
 msgid "2e. Configure Kerberos"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:334
+#: src/en/tutorials/sso-kerberos.md:337
 #, markdown-text
 msgid ""
 "Kerberos realm configuration is how you tell the Zammad server how to reach "
@@ -34627,19 +34636,19 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:336
+#: src/en/tutorials/sso-kerberos.md:339
 #, markdown-text
 msgid "Replace the following placeholders in the sample config below:"
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/tutorials/sso-kerberos.md:341
+#: src/en/tutorials/sso-kerberos.md:344
 #, markdown-text
 msgid "`<domain-controller>`: Domain controller IP/FQDN(s)"
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/tutorials/sso-kerberos.md:341
+#: src/en/tutorials/sso-kerberos.md:344
 #, markdown-text
 msgid ""
 "`<master-domain-controller>`: Master domain controller IP/FQDN (must not be "
@@ -34647,7 +34656,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced code block (ini)
-#: src/en/tutorials/sso-kerberos.md:342
+#: src/en/tutorials/sso-kerberos.md:345
 #, no-wrap
 msgid ""
 "# /etc/krb5.conf\n"
@@ -34684,13 +34693,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:375
+#: src/en/tutorials/sso-kerberos.md:378
 #, markdown-text, no-wrap
 msgid "2f. Generate keytab"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:379
+#: src/en/tutorials/sso-kerberos.md:382
 #, markdown-text
 msgid ""
 "Apache needs a Kerberos _keytab_ (key table) to manage its shared secrets "
@@ -34698,19 +34707,19 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/tutorials/sso-kerberos.md:386
+#: src/en/tutorials/sso-kerberos.md:389
 #, markdown-text
 msgid "`<secret-key>`: Secret key (**omit the leading** `0x`)"
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/tutorials/sso-kerberos.md:386
+#: src/en/tutorials/sso-kerberos.md:389
 #, markdown-text
 msgid "`<vno>`: Secret key version number"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:389
+#: src/en/tutorials/sso-kerberos.md:392
 #, markdown-text
 msgid ""
 "The secret key and version number were found in [Step 1: Configure active "
@@ -34718,25 +34727,25 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:391
+#: src/en/tutorials/sso-kerberos.md:394
 #, markdown-text
 msgid "Enter ktutil:"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/tutorials/sso-kerberos.md:392
+#: src/en/tutorials/sso-kerberos.md:395
 #, no-wrap
 msgid "ktutil\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:397
+#: src/en/tutorials/sso-kerberos.md:400
 #, markdown-text
 msgid "Add keytab:"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/tutorials/sso-kerberos.md:398
+#: src/en/tutorials/sso-kerberos.md:401
 #, no-wrap
 msgid ""
 "ktutil: addent -key -p HTTP/<zammad-host>@<DOMAIN> -k <vno> -e aes256-cts\n"
@@ -34744,13 +34753,13 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:404
+#: src/en/tutorials/sso-kerberos.md:407
 #, markdown-text
 msgid "Confirm the entry was added successfully:"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/tutorials/sso-kerberos.md:405
+#: src/en/tutorials/sso-kerberos.md:408
 #, no-wrap
 msgid ""
 "ktutil: list\n"
@@ -34760,31 +34769,31 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:413
+#: src/en/tutorials/sso-kerberos.md:416
 #, markdown-text
 msgid "Write keytab to disk:"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/tutorials/sso-kerberos.md:414
+#: src/en/tutorials/sso-kerberos.md:417
 #, no-wrap
 msgid "ktutil: wkt /root/zammad.keytab\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:419
+#: src/en/tutorials/sso-kerberos.md:422
 #, markdown-text
 msgid "Leave ktutil:"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/tutorials/sso-kerberos.md:420
+#: src/en/tutorials/sso-kerberos.md:423
 #, no-wrap
 msgid "ktutil: quit\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:426
+#: src/en/tutorials/sso-kerberos.md:429
 #, markdown-text
 msgid ""
 "Then, place the keytab in the Apache config directory and set the "
@@ -34792,7 +34801,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tabs)
-#: src/en/tutorials/sso-kerberos.md:427
+#: src/en/tutorials/sso-kerberos.md:430
 #, no-wrap
 msgid ""
 "\n"
@@ -34827,13 +34836,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:459
+#: src/en/tutorials/sso-kerberos.md:462
 #, markdown-text, no-wrap
 msgid "2g. Configure Apache"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:463
+#: src/en/tutorials/sso-kerberos.md:466
 #, markdown-text
 msgid ""
 "Add the following directive to the end of the virtual host configuration "
@@ -34841,13 +34850,13 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:465
+#: src/en/tutorials/sso-kerberos.md:468
 #, markdown-text
 msgid "Replace the following placeholders in the command below:"
 msgstr ""
 
 #. type: Fenced div block (tabs)
-#: src/en/tutorials/sso-kerberos.md:469
+#: src/en/tutorials/sso-kerberos.md:472
 #, no-wrap
 msgid ""
 "\n"
@@ -34913,19 +34922,19 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:532
+#: src/en/tutorials/sso-kerberos.md:535
 #, markdown-text, no-wrap
 msgid "2h. Restart Apache to apply changes"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/tutorials/sso-kerberos.md:534
+#: src/en/tutorials/sso-kerberos.md:537
 #, no-wrap
 msgid "sudo systemctl restart apache2\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:545
+#: src/en/tutorials/sso-kerberos.md:548
 #, markdown-text
 msgid ""
 "The Docker stack runs its web server inside the `zammad-nginx` image, so you "
@@ -34938,7 +34947,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced code block (text)
-#: src/en/tutorials/sso-kerberos.md:546
+#: src/en/tutorials/sso-kerberos.md:549
 #, no-wrap
 msgid ""
 "browser ──► reverse proxy (TLS)\n"
@@ -34950,7 +34959,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:555
+#: src/en/tutorials/sso-kerberos.md:558
 #, markdown-text
 msgid ""
 "The SSO container forwards `/auth/sso` to Zammad's application server "
@@ -34960,7 +34969,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (info)
-#: src/en/tutorials/sso-kerberos.md:556
+#: src/en/tutorials/sso-kerberos.md:559
 #, no-wrap
 msgid ""
 "**Your reverse proxy can do Kerberos itself?**\n"
@@ -34975,7 +34984,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/tutorials/sso-kerberos.md:574
+#: src/en/tutorials/sso-kerberos.md:577
 #, markdown-text
 msgid ""
 "the stack behind a reverse proxy that routes by path. This guide uses the "
@@ -34989,7 +34998,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/tutorials/sso-kerberos.md:574
+#: src/en/tutorials/sso-kerberos.md:577
 #, markdown-text
 msgid ""
 "the `zammad.keytab` file written by `ktpass` in [1c. Register a SPN for "
@@ -34999,13 +35008,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:575
+#: src/en/tutorials/sso-kerberos.md:578
 #, markdown-text, no-wrap
 msgid "Files"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:578
+#: src/en/tutorials/sso-kerberos.md:581
 #, markdown-text
 msgid ""
 "The SSO container consists of the following files next to the stack's "
@@ -35013,7 +35022,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced code block (text)
-#: src/en/tutorials/sso-kerberos.md:579
+#: src/en/tutorials/sso-kerberos.md:582
 #, no-wrap
 msgid ""
 "docker-compose.override.yml   adds the SSO container to the stack\n"
@@ -35027,7 +35036,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:594
+#: src/en/tutorials/sso-kerberos.md:597
 #, markdown-text
 msgid ""
 "Keep the keytab out of the build context: Docker reads every file in "
@@ -35040,7 +35049,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/tutorials/sso-kerberos.md:595
+#: src/en/tutorials/sso-kerberos.md:598
 #, no-wrap
 msgid ""
 "docker run --rm -v \"$PWD/local/zammad-sso:/k\" alpine \\\n"
@@ -35048,7 +35057,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:602
+#: src/en/tutorials/sso-kerberos.md:605
 #, markdown-text
 msgid ""
 "Afterwards, your own user on the host can no longer read the keytab. To "
@@ -35057,7 +35066,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (info)
-#: src/en/tutorials/sso-kerberos.md:603
+#: src/en/tutorials/sso-kerberos.md:606
 #, no-wrap
 msgid ""
 "With a rootless Docker daemon, user ID 33 inside a container is a different "
@@ -35067,7 +35076,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (warning)
-#: src/en/tutorials/sso-kerberos.md:608
+#: src/en/tutorials/sso-kerberos.md:611
 #, no-wrap
 msgid ""
 "Don't solve the permission problem by making the keytab readable for "
@@ -35076,7 +35085,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:614
+#: src/en/tutorials/sso-kerberos.md:617
 #, markdown-text
 msgid ""
 "`zammad-sso/Dockerfile` builds Apache with `mod_auth_gssapi` from the Debian "
@@ -35084,7 +35093,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced code block (dockerfile)
-#: src/en/tutorials/sso-kerberos.md:615
+#: src/en/tutorials/sso-kerberos.md:618
 #, no-wrap
 msgid ""
 "FROM debian:trixie-slim\n"
@@ -35140,7 +35149,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:661
+#: src/en/tutorials/sso-kerberos.md:664
 #, markdown-text
 msgid ""
 "`zammad-sso/apache2-foreground` starts Apache as the container's main "
@@ -35148,7 +35157,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/tutorials/sso-kerberos.md:662
+#: src/en/tutorials/sso-kerberos.md:665
 #, no-wrap
 msgid ""
 "#!/bin/sh\n"
@@ -35165,7 +35174,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:675
+#: src/en/tutorials/sso-kerberos.md:678
 #, markdown-text
 msgid ""
 "`zammad-sso/zammad-sso.conf` authenticates `/auth/sso` and forwards it to "
@@ -35173,7 +35182,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced code block (apache)
-#: src/en/tutorials/sso-kerberos.md:676
+#: src/en/tutorials/sso-kerberos.md:679
 #, no-wrap
 msgid ""
 "<VirtualHost *:8080>\n"
@@ -35204,7 +35213,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:707
+#: src/en/tutorials/sso-kerberos.md:710
 #, markdown-text
 msgid ""
 "Add the `zammad-sso` service to your `docker-compose.override.yml`. If the "
@@ -35214,7 +35223,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced code block (yaml)
-#: src/en/tutorials/sso-kerberos.md:708
+#: src/en/tutorials/sso-kerberos.md:711
 #, no-wrap
 msgid ""
 "---\n"
@@ -35228,7 +35237,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:721
+#: src/en/tutorials/sso-kerberos.md:724
 #, markdown-text
 msgid ""
 "`local/zammad-sso/krb5.conf` tells the container how to reach your domain "
@@ -35237,7 +35246,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced code block (text)
-#: src/en/tutorials/sso-kerberos.md:722
+#: src/en/tutorials/sso-kerberos.md:725
 #, no-wrap
 msgid ""
 "[libdefaults]\n"
@@ -35258,13 +35267,13 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:741
+#: src/en/tutorials/sso-kerberos.md:744
 #, markdown-text
 msgid "Add the override file and the reverse proxy as trusted proxy to your `.env`:"
 msgstr ""
 
 #. type: Fenced code block (text)
-#: src/en/tutorials/sso-kerberos.md:742
+#: src/en/tutorials/sso-kerberos.md:745
 #, no-wrap
 msgid ""
 "COMPOSE_FILE=docker-compose.yml:scenarios/add-nginx-proxy-manager.yml:docker-compose.override.yml\n"
@@ -35274,19 +35283,19 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:750
+#: src/en/tutorials/sso-kerberos.md:753
 #, markdown-text
 msgid "Then build and start the stack:"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/tutorials/sso-kerberos.md:751
+#: src/en/tutorials/sso-kerberos.md:754
 #, no-wrap
 msgid "docker compose up -d --build\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:758
+#: src/en/tutorials/sso-kerberos.md:761
 #, markdown-text
 msgid ""
 "The `zammad-sso` container reports `healthy` once the keytab is readable and "
@@ -35296,19 +35305,19 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:759
+#: src/en/tutorials/sso-kerberos.md:762
 #, markdown-text, no-wrap
 msgid "Configure the reverse proxy"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:762
+#: src/en/tutorials/sso-kerberos.md:765
 #, markdown-text
 msgid "In Nginx Proxy Manager:"
 msgstr ""
 
 #. type: Bullet: '1. '
-#: src/en/tutorials/sso-kerberos.md:766
+#: src/en/tutorials/sso-kerberos.md:769
 #, markdown-text
 msgid ""
 "Create a proxy host for your Zammad FQDN with scheme `http`, forward host "
@@ -35317,7 +35326,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '2. '
-#: src/en/tutorials/sso-kerberos.md:766
+#: src/en/tutorials/sso-kerberos.md:769
 #, markdown-text
 msgid ""
 "Add a **Custom Location** for `/auth/sso` with scheme `http`, forward host "
@@ -35325,7 +35334,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:770
+#: src/en/tutorials/sso-kerberos.md:773
 #, markdown-text
 msgid ""
 "Do not rely on the **Advanced** field to strip headers: `proxy_set_header` "
@@ -35335,7 +35344,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:773
+#: src/en/tutorials/sso-kerberos.md:776
 #, markdown-text
 msgid ""
 "With Traefik, the equivalent is a router that points at the SSO container, "
@@ -35344,19 +35353,19 @@ msgid ""
 msgstr ""
 
 #. type: Fenced code block (text)
-#: src/en/tutorials/sso-kerberos.md:774
+#: src/en/tutorials/sso-kerberos.md:777
 #, no-wrap
 msgid "Host(`<zammad-host>`) && PathPrefix(`/auth/sso`)\n"
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:778
+#: src/en/tutorials/sso-kerberos.md:781
 #, markdown-text, no-wrap
 msgid "Trusted proxies"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:785
+#: src/en/tutorials/sso-kerberos.md:788
 #, markdown-text
 msgid ""
 "Zammad has to trust the reverse proxy, so that it takes the address of the "
@@ -35370,10 +35379,10 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:790
+#: src/en/tutorials/sso-kerberos.md:793
 #, markdown-text
 msgid ""
-"The **Trusted SSO Proxy IPs** setting in [Step "
+"The **Allowed SSO IP addresses** setting in [Step "
 "3](#step-3-enable-sso-in-zammad) then holds the address ranges from which "
 "users may sign in via SSO, typically your intranet. A changed value applies "
 "after at most 15 seconds. Without the reverse proxy in "
@@ -35383,7 +35392,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (warning)
-#: src/en/tutorials/sso-kerberos.md:791
+#: src/en/tutorials/sso-kerberos.md:794
 #, no-wrap
 msgid ""
 "The setting guards the way in through the reverse proxy only. Inside the "
@@ -35392,17 +35401,17 @@ msgid ""
 "send the `X-Forwarded-For` header the\n"
 "check relies on along with it. Keep `zammad-railsserver` reachable only from "
 "the stack's own containers and the SSO\n"
-"container, and set the trusted IPs before you enable SSO.\n"
+"container, and set the allowed IP addresses before you enable SSO.\n"
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:798
+#: src/en/tutorials/sso-kerberos.md:801
 #, markdown-text, no-wrap
 msgid "Without shell access"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:802
+#: src/en/tutorials/sso-kerberos.md:805
 #, markdown-text
 msgid ""
 "If you can't reach the Docker host's console, a stack-capable Docker front "
@@ -35411,7 +35420,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '1. '
-#: src/en/tutorials/sso-kerberos.md:817
+#: src/en/tutorials/sso-kerberos.md:820
 #, markdown-text
 msgid ""
 "Build an image from a tarball that contains the three files of `zammad-sso/` "
@@ -35421,13 +35430,13 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '2. '
-#: src/en/tutorials/sso-kerberos.md:817
+#: src/en/tutorials/sso-kerberos.md:820
 #, markdown-text
 msgid "Create a named volume, e.g. `zammad-sso-secrets`."
 msgstr ""
 
 #. type: Bullet: '3. '
-#: src/en/tutorials/sso-kerberos.md:817
+#: src/en/tutorials/sso-kerberos.md:820
 #, markdown-text
 msgid ""
 "Put `zammad.keytab` and `krb5.conf` into the volume. Some front ends offer a "
@@ -35445,7 +35454,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '4. '
-#: src/en/tutorials/sso-kerberos.md:817
+#: src/en/tutorials/sso-kerberos.md:820
 #, markdown-text
 msgid ""
 "Deploy the SSO container as a stack of its own that joins the Zammad stack's "
@@ -35453,7 +35462,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced code block (yaml)
-#: src/en/tutorials/sso-kerberos.md:818
+#: src/en/tutorials/sso-kerberos.md:821
 #, no-wrap
 msgid ""
 "   services:\n"
@@ -35487,7 +35496,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:851
+#: src/en/tutorials/sso-kerberos.md:854
 #, markdown-text
 msgid ""
 "The reverse proxy is configured as above and has to be a trusted proxy of "
@@ -35495,24 +35504,65 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/tutorials/sso-kerberos.md:852
+#: src/en/tutorials/sso-kerberos.md:855
 #, markdown-text, no-wrap
 msgid "Step 3: Enable SSO in Zammad"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:857
+#: src/en/tutorials/sso-kerberos.md:860
 #, markdown-text, no-wrap
 msgid ""
 "Next, enable \"Authentication via SSO\" in Zammad's admin interface under\n"
-"_Settings > Security > Third-party Applications_. Make sure to configure the "
-"trusted SSO proxy IPs for production\n"
-"systems. For the Docker stack, [Trusted proxies](#trusted-proxies) explains "
-"which addresses belong there.\n"
+"_Settings > Security > Third-party Applications_. The section holds two more "
+"settings, which you save together with\n"
+"`Submit`:\n"
+msgstr ""
+
+#. type: Plain text
+#: src/en/tutorials/sso-kerberos.md:867
+#, markdown-text, no-wrap
+msgid ""
+"Allowed SSO IP addresses\n"
+": The IP addresses or CIDR ranges that may sign in via SSO, typically your "
+"intranet. Zammad matches them against the\n"
+"  client address it determines for the request: the address of the user's "
+"browser, provided that every proxy in front\n"
+"  of the authenticating web server is a trusted proxy, otherwise the address "
+"of the untrusted proxy closest to Zammad.\n"
+"  In the package installation, browsers connect to Apache directly. For the "
+"Docker stack,\n"
+"  [Trusted proxies](#trusted-proxies) explains which proxy has to be trusted "
+"and which addresses belong in the list.\n"
+msgstr ""
+
+#. type: Plain text
+#: src/en/tutorials/sso-kerberos.md:871
+#, markdown-text, no-wrap
+msgid ""
+"  The list only applies to requests that pass the authenticating web server, "
+"so make sure `/auth/sso` can't be reached\n"
+"  any other way. By default, the list is empty and Zammad accepts SSO logins "
+"from any address. Fill it in before you\n"
+"  enable SSO, otherwise the section shows a warning.\n"
+msgstr ""
+
+#. type: Plain text
+#: src/en/tutorials/sso-kerberos.md:877
+#, markdown-text, no-wrap
+msgid ""
+"SSO login source\n"
+": The source Zammad reads the user name from, see [How does it "
+"work?](#how-does-it-work). Zammad ignores all other\n"
+"  sources. The default, `Any (REMOTE_USER, Remote-User, X-Forwarded-User)`, "
+"checks all of them in the order listed\n"
+"  there and refuses the login if they contain different user names. Both "
+"setups in this guide set `X-Forwarded-User`,\n"
+"  so select `X-Forwarded-User header`.\n"
 msgstr ""
 
 #. type: Fenced div block (tip)
-#: src/en/tutorials/sso-kerberos.md:858
+#: src/en/tutorials/sso-kerberos.md:878
 #, no-wrap
 msgid ""
 "On older versions of Zammad, visit `https://your.zammad.host/auth/sso`\n"
@@ -35520,13 +35570,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/tutorials/sso-kerberos.md:863
+#: src/en/tutorials/sso-kerberos.md:883
 #, markdown-text, no-wrap
 msgid "Step 4: Configure client system (Windows only)"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:867
+#: src/en/tutorials/sso-kerberos.md:887
 #, markdown-text
 msgid ""
 "For the full SSO experience (i.e. for passwordless one-click sign-in), "
@@ -35534,13 +35584,13 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '1. '
-#: src/en/tutorials/sso-kerberos.md:871
+#: src/en/tutorials/sso-kerberos.md:891
 #, markdown-text
 msgid "be on the Active Directory server's local intranet; and"
 msgstr ""
 
 #. type: Bullet: '2. '
-#: src/en/tutorials/sso-kerberos.md:871
+#: src/en/tutorials/sso-kerberos.md:891
 #, markdown-text
 msgid ""
 "modify their network settings for the Zammad host to be treated as a local "
@@ -35548,7 +35598,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:874
+#: src/en/tutorials/sso-kerberos.md:894
 #, markdown-text
 msgid ""
 "Without this step, users must enter their Active Directory credentials "
@@ -35556,7 +35606,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tabs)
-#: src/en/tutorials/sso-kerberos.md:875
+#: src/en/tutorials/sso-kerberos.md:895
 #, no-wrap
 msgid ""
 "\n"
@@ -35565,7 +35615,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tabs|tip)
-#: src/en/tutorials/sso-kerberos.md:875
+#: src/en/tutorials/sso-kerberos.md:895
 #, no-wrap
 msgid ""
 "This setting can be centrally managed across the entire intranet using\n"
@@ -35573,7 +35623,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tabs|tip)
-#: src/en/tutorials/sso-kerberos.md:875
+#: src/en/tutorials/sso-kerberos.md:895
 #, no-wrap
 msgid ""
 "\n"
@@ -35590,7 +35640,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tabs|info)
-#: src/en/tutorials/sso-kerberos.md:875
+#: src/en/tutorials/sso-kerberos.md:895
 #, no-wrap
 msgid ""
 "This option cannot be centrally managed because it is set in the\n"
@@ -35598,7 +35648,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tabs)
-#: src/en/tutorials/sso-kerberos.md:875
+#: src/en/tutorials/sso-kerberos.md:895
 #, no-wrap
 msgid ""
 "\n"
@@ -35611,7 +35661,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/tutorials/sso-kerberos.md:914
+#: src/en/tutorials/sso-kerberos.md:934
 #, markdown-text
 msgid ""
 "Are all relevant FQDNs/hostnames reachable from your Active Directory and "
@@ -35619,7 +35669,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/tutorials/sso-kerberos.md:914
+#: src/en/tutorials/sso-kerberos.md:934
 #, markdown-text
 msgid ""
 "Are the system clocks of your Active Directory and Zammad servers "
@@ -35628,19 +35678,19 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/tutorials/sso-kerberos.md:915
+#: src/en/tutorials/sso-kerberos.md:935
 #, markdown-text, no-wrap
 msgid "Errors in Zammad"
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:917
+#: src/en/tutorials/sso-kerberos.md:937
 #, markdown-text, no-wrap
 msgid "\"User `<name>` could not be found\""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:922
+#: src/en/tutorials/sso-kerberos.md:942
 #, markdown-text, no-wrap
 msgid ""
 "Kerberos authentication succeeded, but Zammad has no user whose login is "
@@ -35651,7 +35701,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:925
+#: src/en/tutorials/sso-kerberos.md:945
 #, markdown-text
 msgid ""
 "The LDAP integration skips Active Directory users whose first name, last "
@@ -35660,13 +35710,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/tutorials/sso-kerberos.md:926
+#: src/en/tutorials/sso-kerberos.md:946
 #, markdown-text, no-wrap
 msgid "Errors in Apache logs"
 msgstr ""
 
 #. type: Fenced div block (tip)
-#: src/en/tutorials/sso-kerberos.md:928
+#: src/en/tutorials/sso-kerberos.md:948
 #, no-wrap
 msgid ""
 "**Try raising your Apache log level temporarily.**\n"
@@ -35676,13 +35726,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:935
+#: src/en/tutorials/sso-kerberos.md:955
 #, markdown-text, no-wrap
 msgid "An unsupported mechanism was requested"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:939
+#: src/en/tutorials/sso-kerberos.md:959
 #, markdown-text
 msgid ""
 "Does your Active Directory service account have **Kerberos AES 256-bit "
@@ -35690,7 +35740,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:943
+#: src/en/tutorials/sso-kerberos.md:963
 #, markdown-text
 msgid ""
 "If for some reason your server does not support AES 256-bit encryption, the "
@@ -35699,13 +35749,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:944
+#: src/en/tutorials/sso-kerberos.md:964
 #, markdown-text, no-wrap
 msgid "Failed to verify krb5 credentials: Key version is not available"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:948
+#: src/en/tutorials/sso-kerberos.md:968
 #, markdown-text
 msgid ""
 "Did you use the exact **version number** (`vno`) provided by `ktpass` when "
@@ -35713,13 +35763,13 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:950 src/en/tutorials/sso-kerberos.md:957
+#: src/en/tutorials/sso-kerberos.md:970 src/en/tutorials/sso-kerberos.md:977
 #, markdown-text
 msgid "Try generating it again, just to be sure."
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:951
+#: src/en/tutorials/sso-kerberos.md:971
 #, markdown-text, no-wrap
 msgid ""
 "Unspecified GSS failure. Minor code may provide more information (, no key "
@@ -35727,7 +35777,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:955
+#: src/en/tutorials/sso-kerberos.md:975
 #, markdown-text
 msgid ""
 "Does the **service name** you provided to `setspn` exactly match the one you "
@@ -35736,13 +35786,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:958
+#: src/en/tutorials/sso-kerberos.md:978
 #, markdown-text, no-wrap
 msgid "No key table entry found for HTTP/FQDN@DOMAIN"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:962
+#: src/en/tutorials/sso-kerberos.md:982
 #, markdown-text
 msgid ""
 "Does your virtual host configuration's `KrbServiceName` setting exactly "
@@ -35750,13 +35800,13 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:964
+#: src/en/tutorials/sso-kerberos.md:984
 #, markdown-text
 msgid "This setting is case-sensitive."
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:965
+#: src/en/tutorials/sso-kerberos.md:985
 #, markdown-text, no-wrap
 msgid ""
 "Warning: Received token seems to be NTLM, which isn't supported by the "
@@ -35764,7 +35814,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:969
+#: src/en/tutorials/sso-kerberos.md:989
 #, markdown-text
 msgid ""
 "Is your Zammad host accessible at an FQDN? This error may indicate that you "
@@ -35772,13 +35822,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:970
+#: src/en/tutorials/sso-kerberos.md:990
 #, markdown-text, no-wrap
 msgid "Cannot decrypt ticket for HTTP/FQDN@DOMAIN"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:974
+#: src/en/tutorials/sso-kerberos.md:994
 #, markdown-text
 msgid ""
 "Did you make sure to change the password on your Active Directory service "
@@ -35786,7 +35836,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:977
+#: src/en/tutorials/sso-kerberos.md:997
 #, markdown-text
 msgid ""
 "And did you make sure to register the SPN (with `ktpass`) and generate your "
@@ -35794,7 +35844,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:983
+#: src/en/tutorials/sso-kerberos.md:1003
 #, markdown-text, no-wrap
 msgid ""
 "Try running `kinit -k -t <path to keytab> HTTP/<zammad-host>@<DOMAIN>`.\n"
@@ -35805,7 +35855,7 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:984
+#: src/en/tutorials/sso-kerberos.md:1004
 #, markdown-text, no-wrap
 msgid ""
 "Failed when verifying KDC\" and \"failed to verify krb5 credentials: Decrypt "
@@ -35813,19 +35863,19 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:987
+#: src/en/tutorials/sso-kerberos.md:1007
 #, markdown-text
 msgid "Ensure `KrbServiceName` is the correct ServiceName provided via setspn."
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:989
+#: src/en/tutorials/sso-kerberos.md:1009
 #, markdown-text
 msgid "Ensure your Active Directory supports the encryption method configured."
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:993
+#: src/en/tutorials/sso-kerberos.md:1013
 #, markdown-text
 msgid ""
 "If all above is correct and the rest of FAQ also is ensured, make sure your "
@@ -35834,19 +35884,19 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/tutorials/sso-kerberos.md:994
+#: src/en/tutorials/sso-kerberos.md:1014
 #, markdown-text, no-wrap
 msgid "Docker stack"
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:996
+#: src/en/tutorials/sso-kerberos.md:1016
 #, markdown-text, no-wrap
 msgid "502 Bad Gateway on /auth/sso only, after recreating the SSO container"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:1000
+#: src/en/tutorials/sso-kerberos.md:1020
 #, markdown-text
 msgid ""
 "The reverse proxy still holds the container's old address. Nginx Proxy "
@@ -35855,36 +35905,36 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:1001
+#: src/en/tutorials/sso-kerberos.md:1021
 #, markdown-text, no-wrap
 msgid "SSO request from untrusted IP address, after recreating the reverse proxy"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:1007
+#: src/en/tutorials/sso-kerberos.md:1027
 #, markdown-text
 msgid ""
 "Zammad resolves the names in `RAILS_TRUSTED_PROXIES` when it starts, see "
 "[environment variables](/en/reference/environment-variables), so it still "
 "trusts the proxy's old address, sees the new one as the client and checks it "
-"against **Trusted SSO Proxy IPs**. Restart the services that trust the "
+"against **Allowed SSO IP addresses**. Restart the services that trust the "
 "proxy: `docker compose restart zammad-railsserver zammad-websocket`."
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:1008
+#: src/en/tutorials/sso-kerberos.md:1028
 #, markdown-text, no-wrap
 msgid "The zammad-sso container stays unhealthy"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:1011
+#: src/en/tutorials/sso-kerberos.md:1031
 #, markdown-text
 msgid "Two things can make the container unhealthy: the keytab and Apache itself."
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:1016
+#: src/en/tutorials/sso-kerberos.md:1036
 #, markdown-text
 msgid ""
 "Check whether the container's user can read the keytab: `docker compose exec "
@@ -35895,7 +35945,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:1020
+#: src/en/tutorials/sso-kerberos.md:1040
 #, markdown-text
 msgid ""
 "If the keytab is readable, Apache is the problem: `docker compose logs "
@@ -35905,13 +35955,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ####
-#: src/en/tutorials/sso-kerberos.md:1021
+#: src/en/tutorials/sso-kerberos.md:1041
 #, markdown-text, no-wrap
 msgid "Signing in via SSO fails although the zammad-sso container is healthy"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/sso-kerberos.md:1026
+#: src/en/tutorials/sso-kerberos.md:1046
 #, markdown-text
 msgid ""
 "The health check verifies that the keytab is readable and that Apache issues "

@@ -41,6 +41,9 @@ The user name can arrive in one of three forms, which Zammad checks in this orde
 - the `Remote-User` request header, which Zammad sees as `HTTP_REMOTE_USER`
 - the `X-Forwarded-User` request header
 
+With the **SSO login source** setting in [Step 3](#step-3-enable-sso-in-zammad), you can select one of them; Zammad
+then ignores the others.
+
 Which one applies depends on your installation:
 
 Package installation
@@ -783,7 +786,7 @@ see [environment variables](/en/reference/environment-variables). The SSO contai
 Zammad takes the address the reverse proxy forwarded and falls back to the sending container only when no untrusted
 forwarded address is left.
 
-The **Trusted SSO Proxy IPs** setting in [Step 3](#step-3-enable-sso-in-zammad) then holds the address ranges from
+The **Allowed SSO IP addresses** setting in [Step 3](#step-3-enable-sso-in-zammad) then holds the address ranges from
 which users may sign in via SSO, typically your intranet. A changed value applies after at most 15 seconds. Without
 the reverse proxy in `RAILS_TRUSTED_PROXIES`, Zammad takes a container's address as the client, and the setting would
 have to hold the stack's network range, which admits every container.
@@ -792,7 +795,7 @@ have to hold the stack's network range, which admits every container.
 The setting guards the way in through the reverse proxy only. Inside the stack's network, `zammad-railsserver`
 accepts an `X-Forwarded-User` header from any container, and a container can send the `X-Forwarded-For` header the
 check relies on along with it. Keep `zammad-railsserver` reachable only from the stack's own containers and the SSO
-container, and set the trusted IPs before you enable SSO.
+container, and set the allowed IP addresses before you enable SSO.
 :::
 
 #### Without shell access
@@ -852,8 +855,25 @@ The reverse proxy is configured as above and has to be a trusted proxy of the Za
 ## Step 3: Enable SSO in Zammad
 
 Next, enable "Authentication via SSO" in Zammad's admin interface under
-_Settings > Security > Third-party Applications_. Make sure to configure the trusted SSO proxy IPs for production
-systems. For the Docker stack, [Trusted proxies](#trusted-proxies) explains which addresses belong there.
+_Settings > Security > Third-party Applications_. The section holds two more settings, which you save together with
+`Submit`:
+
+Allowed SSO IP addresses
+: The IP addresses or CIDR ranges that may sign in via SSO, typically your intranet. Zammad matches them against the
+  client address it determines for the request: the address of the user's browser, provided that every proxy in front
+  of the authenticating web server is a trusted proxy, otherwise the address of the untrusted proxy closest to Zammad.
+  In the package installation, browsers connect to Apache directly. For the Docker stack,
+  [Trusted proxies](#trusted-proxies) explains which proxy has to be trusted and which addresses belong in the list.
+
+  The list only applies to requests that pass the authenticating web server, so make sure `/auth/sso` can't be reached
+  any other way. By default, the list is empty and Zammad accepts SSO logins from any address. Fill it in before you
+  enable SSO, otherwise the section shows a warning.
+
+SSO login source
+: The source Zammad reads the user name from, see [How does it work?](#how-does-it-work). Zammad ignores all other
+  sources. The default, `Any (REMOTE_USER, Remote-User, X-Forwarded-User)`, checks all of them in the order listed
+  there and refuses the login if they contain different user names. Both setups in this guide set `X-Forwarded-User`,
+  so select `X-Forwarded-User header`.
 
 ::: tip
 On older versions of Zammad, visit `https://your.zammad.host/auth/sso`
@@ -1002,7 +1022,7 @@ its configuration, so reload it: `docker compose exec nginx-proxy-manager nginx 
 
 Zammad resolves the names in `RAILS_TRUSTED_PROXIES` when it starts, see
 [environment variables](/en/reference/environment-variables), so it still trusts the proxy's old address, sees the new
-one as the client and checks it against **Trusted SSO Proxy IPs**. Restart the services that trust the proxy:
+one as the client and checks it against **Allowed SSO IP addresses**. Restart the services that trust the proxy:
 `docker compose restart zammad-railsserver zammad-websocket`.
 
 #### The zammad-sso container stays unhealthy
