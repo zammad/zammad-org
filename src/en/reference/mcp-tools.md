@@ -60,11 +60,13 @@ data: `read` changes nothing, `write` changes a ticket.
 | `search_tickets` | read | Searches tickets by a query, by filters or both. |
 | `search_users` | read | Finds users by name, email, login or phone number. |
 | `send_shared_draft` | write | Sends the shared draft of a ticket as it is saved. |
+| `set_ticket_references` | write | Links a ticket to GitHub issues, GitLab issues or i-doit objects, and removes such links. Only switched-on integrations can be used. |
 | `set_ticket_tags` | write | Adds tags to a ticket and removes tags from it. |
 | `update_ticket` | write | Changes title, state, priority, group, owner, pending time or custom fields of a ticket. |
 
 The three knowledge base tools, `get_knowledge_base_answer`, `link_knowledge_base_answer` and `search_knowledge_base`,
-appear only where a knowledge base is active.
+appear only where a knowledge base is active. `set_ticket_references` appears only where at least one of the GitHub,
+GitLab or i-doit integrations is switched on.
 
 ## Limits
 
