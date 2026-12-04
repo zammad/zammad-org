@@ -96,7 +96,7 @@ download the files, stop and remove the filebrowser container and redeploy it, f
 4. You should now see at least 2 .gz files including a timestamp.
 5. The backup files are written by the root user of the `zammad-backup` service, so filebrowser can't create
    folders in the volume yet. Grant write access to the volume root for the user filebrowser runs as (user ID
-   `1000`. While you prepare the restore the stack is stopped, so its containers can't be entered from a console.
+   `1000`). While you prepare the restore the stack is stopped, so its containers can't be entered from a console.
    Run the command in a one-off container instead. From the Docker Compose CLI, in the stack's repository folder,
    with the project name from the volume in step 1:
 

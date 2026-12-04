@@ -19114,7 +19114,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/mcp-tools.md:65
+#: src/en/reference/mcp-tools.md:66
 #, markdown-text, no-wrap
 msgid ""
 "| Tool | Access | What it does |\n"
@@ -19168,6 +19168,9 @@ msgid ""
 "number. |\n"
 "| `send_shared_draft` | write | Sends the shared draft of a ticket as it is "
 "saved. |\n"
+"| `set_ticket_references` | write | Links a ticket to GitHub issues, GitLab "
+"issues or i-doit objects, and removes such links. Only switched-on "
+"integrations can be used. |\n"
 "| `set_ticket_tags` | write | Adds tags to a ticket and removes tags from "
 "it. |\n"
 "| `update_ticket` | write | Changes title, state, priority, group, owner, "
@@ -19175,22 +19178,23 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/mcp-tools.md:68
+#: src/en/reference/mcp-tools.md:70
 #, markdown-text
 msgid ""
 "The three knowledge base tools, `get_knowledge_base_answer`, "
 "`link_knowledge_base_answer` and `search_knowledge_base`, appear only where "
-"a knowledge base is active."
+"a knowledge base is active. `set_ticket_references` appears only where at "
+"least one of the GitHub, GitLab or i-doit integrations is switched on."
 msgstr ""
 
 #. type: Title ##
-#: src/en/reference/mcp-tools.md:69
+#: src/en/reference/mcp-tools.md:71
 #, markdown-text, no-wrap
 msgid "Limits"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/mcp-tools.md:74
+#: src/en/reference/mcp-tools.md:76
 #, markdown-text
 msgid ""
 "A tool reads the text of a text file: plain text, logs, CSV, JSON, XML or "
@@ -19200,7 +19204,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/mcp-tools.md:77
+#: src/en/reference/mcp-tools.md:79
 #, markdown-text
 msgid ""
 "Files cannot be sent through the server. `create_article` and "
@@ -19209,7 +19213,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/mcp-tools.md:79
+#: src/en/reference/mcp-tools.md:81
 #, markdown-text
 msgid ""
 "Which messages a client sends without a further approval, and when Zammad "
@@ -31337,7 +31341,7 @@ msgid ""
 "service, so filebrowser can't create\n"
 "   folders in the volume yet. Grant write access to the volume root for the "
 "user filebrowser runs as (user ID\n"
-"   `1000`. While you prepare the restore the stack is stopped, so its "
+"   `1000`). While you prepare the restore the stack is stopped, so its "
 "containers can't be entered from a console.\n"
 "   Run the command in a one-off container instead. From the Docker Compose "
 "CLI, in the stack's repository folder,\n"
