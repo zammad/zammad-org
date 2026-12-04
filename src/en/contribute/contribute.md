@@ -36,16 +36,18 @@ Zammad's GitHub repository has several branches:
 
 #### `stable`
 
-- This is the current stable release, e.g. Zammad 5.2.
+- This is the current stable release, e.g. Zammad 7.3.
 - Use this branch for production installations.
 - This branch is actively supported and receives regular bug fixes and security updates (see
   [Security Policy](https://github.com/zammad/zammad/blob/develop/SECURITY.md){target=_blank} for more details).
 
 #### `stable-x.y`
 
-- These are the branches of old versions of Zammad like `stable-5.1` for Zammad 5.1.
+- These are the branches of old versions of Zammad like `stable-7.2` for Zammad 7.2.
 - Don't use it for production!
-- Bug fixes and security updates are not applied to these branches.
+- The branch of the previous minor version receives security updates (see
+  [Security Policy](https://github.com/zammad/zammad/blob/develop/SECURITY.md){target=_blank} for more details).
+- Older branches receive neither bug fixes nor security updates.
 
 ## Documentation
 
