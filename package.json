@@ -59,7 +59,7 @@
     "node": ">=24",
     "pnpm": ">=11"
   },
-  "packageManager": "pnpm@12.25.1",
+  "packageManager": "pnpm@12.26.0",
   "lint-staged": {
     "./src/en/**/*.md": [
       "pnpm lint:cmd",
