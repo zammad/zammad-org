@@ -32,7 +32,48 @@ test.describe('Secure Email', () => {
     }).toPass({ timeout: 30_000 })
     await editor.focus()
     await page.keyboard.type(text)
+    await securityOptionsLoaded(page)
     return editor
+  }
+
+  // Opening the reply triggers a form updater request whose response carries the
+  // security options. It travels over Zammad's ActionCable channel, and the first
+  // one after a fresh login is occasionally lost - nothing retries it, so "Encrypt"
+  // keeps rendering disabled and unselected, and the screenshot shows the wrong
+  // state. A body change triggers a fresh refetch, so nudge the editor when the
+  // options did not arrive. Both tests expect the default of a reply to a keyed
+  // customer, i.e. encryption and signing selected.
+  const securityOptionsLoaded = async (page) => {
+    const form = page.locator('#ticketArticleReplyForm')
+    const option = (name) => form.locator('[role="option"]').filter({ hasText: new RegExp(`^${name}$`) })
+    const encrypt = option('Encrypt')
+    const sign = option('Sign')
+
+    const selected = async () => {
+      if ((await encrypt.count()) === 0) return false
+      return (await encrypt.getAttribute('aria-selected')) === 'true'
+    }
+
+    for (let attempt = 0; attempt < 4; attempt += 1) {
+      // expect.poll resolves void on success, so turn it into a boolean: the
+      // chained `.catch()` alone never reports success and always nudges.
+      const ready = await expect
+        .poll(selected, { timeout: attempt === 0 ? 5_000 : 8_000 })
+        .toBe(true)
+        .then(() => true, () => false)
+      if (ready) break
+      // A character typed and removed is a body change - the same request that
+      // carries the options, without altering what the screenshot shows.
+      const editor = page.locator("[contenteditable='true']")
+      await editor.press('End')
+      await page.keyboard.type(' ')
+      await page.waitForTimeout(400)
+      await page.keyboard.press('Backspace')
+    }
+
+    await expect(encrypt).toHaveAttribute('aria-selected', 'true', { timeout: 10_000 })
+    await expect(sign).toHaveAttribute('aria-selected', 'true', { timeout: 10_000 })
+    await expect(encrypt).toBeEnabled({ timeout: 10_000 })
   }
 
   // Incoming decrypted and verified email.
