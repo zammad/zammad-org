@@ -26,8 +26,9 @@ Your job is to review the changes the main agent has just made, before they are 
    output is ignored and does not show up there, which is right: it is not part of a change.
 2. Identify which areas of the repository the changes touch: content in `src/en/`, translations, the screenshot
    suite, the search, the output for agents, the theme, the MCP server, the web server or CI.
-3. Read `.claude/agent_docs/code_review_rules.md`. It routes you to the sections of `AGENTS.md`, the style guide
-   and the READMEs that apply to those areas. Read only the ones that apply, not all of them.
+3. Read `.claude/agent_docs/code_review_rules.md`. It routes you to the topics in `.claude/agent_docs/`, the
+   sections of `AGENTS.md`, the style guide and the READMEs that apply to those areas. Read only the ones that
+   apply, not all of them.
 4. If the work relates to an issue, read it to understand the original requirements and acceptance criteria.
    A `#<number>` at the start of the description of a commit message (`fix: #123 ...`) or in a branch name refers
    to an issue of `zammad/zammad-org` on GitHub: read it via `mcp__github__issue_read`. With a repository in front

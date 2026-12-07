@@ -5,8 +5,9 @@ Single source of truth for how an AI review of this repository decides what to f
 This file is **tool-neutral on purpose**. It says nothing about `glab`, worktrees, GitLab or GitHub APIs, approval
 gates or output transport. Those belong to whichever caller is using these rules.
 
-It is also **not a duplicate of the conventions**. `AGENTS.md`, the style guide in
-`src/en/contribute/style-guide.md` and the three READMEs are the conventions. This file tells a reviewer which of
+It is also **not a duplicate of the conventions**. `AGENTS.md`, the topics next to this file in
+`.claude/agent_docs/`, the style guide in `src/en/contribute/style-guide.md` and the three READMEs are the
+conventions. This file tells a reviewer which of
 them to read and how to turn a violation into a useful comment. When a convention changes, it changes there.
 
 ## Consumers
@@ -24,23 +25,25 @@ When a rule changes, it changes **here** and every consumer picks it up. Do not 
 Before reviewing, identify which areas the diff touches and read **only** the applicable references. Do not read
 them all upfront, and do not review conventions from memory. These files are the authority, and they change.
 
-The sections named below are headings of `AGENTS.md`.
+A bare file name below is a topic in `.claude/agent_docs/`, next to this file. A quoted name is a heading of the
+file it is named with.
 
 | The diff touches... | Read |
 | --- | --- |
-| Pages in `src/en/` | "Writing documentation", `src/en/contribute/style-guide.md` |
-| A renamed or moved page, a renamed heading | "When a URL or a heading changes" |
-| `src/fixtures/`, `src/public/`, image links | "Links, snippets and images" |
-| `i18n/`, `.po4a.conf`, `.vitepress/*.en.yaml`, front matter keys | "Translations" |
-| A list of languages, anywhere | "Adding a language" |
-| `.screenshots/`, links to `/screenshots/generated/` | "Automatic screenshots", "Automatic Screenshots" in `README.md` |
-| `.vitepress/search/`, `.vitepress/theme/search/`, `relevance/*.json` | "Search", "Search" in `README.md` |
-| `.vitepress/llms/`, the build hooks in `.vitepress/config.mts` | "Agent access", "Agents (`llms.txt`, MCP)" in `README.md` |
-| `.vitepress/theme/`, the rest of `.vitepress/config.mts` | "Code style" |
-| `mcp/` | "The MCP server", `mcp/README.md` |
-| `docker/` | "Web server and deployment", `docker/README.md` |
-| `.gitlab-ci.yml`, `.gitlab/`, `.github/workflows/ci.yml` | "Continuous integration", "In CI" |
-| `package.json`, a lockfile, `mcp/Gemfile*`, a pinned version | "Ground rules", "Code style" |
+| Pages in `src/en/` | `writing_documentation.md`, `src/en/contribute/style-guide.md` |
+| A renamed or moved page, a renamed heading | "When a URL or a heading changes" in `writing_documentation.md` |
+| `src/fixtures/`, `src/public/`, image links | "Links, snippets and images" in `writing_documentation.md` |
+| `.markdownlint*`, `.vale*` | "Linting" in `writing_documentation.md` |
+| `i18n/`, `.po4a.conf`, `.vitepress/*.en.yaml`, front matter keys | `translations.md` |
+| A list of languages, anywhere | "Adding a language" in `translations.md` |
+| `.screenshots/`, links to `/screenshots/generated/` | `screenshots.md`, "Automatic Screenshots" in `README.md` |
+| `.vitepress/search/`, `.vitepress/theme/search/`, `relevance/*.json` | `search.md`, "Search" in `README.md` |
+| `.vitepress/llms/`, the build hooks in `.vitepress/config.mts` | "Build output for agents" in `agent_access.md`, "Agents (`llms.txt`, MCP)" in `README.md` |
+| `.vitepress/theme/`, the rest of `.vitepress/config.mts` | "Code style" in `AGENTS.md` |
+| `mcp/` | "The MCP server" in `agent_access.md`, `mcp/README.md` |
+| `docker/` | "Web server and deployment" in `ci_and_deployment.md`, `docker/README.md` |
+| `.gitlab-ci.yml`, `.gitlab/`, `.github/workflows/` | "Continuous integration" in `ci_and_deployment.md`, "In CI" in `screenshots.md` |
+| `package.json`, a lockfile, `mcp/Gemfile*`, a pinned version | "Ground rules" and "Code style" in `AGENTS.md` |
 
 A convention violation is a finding. "The surrounding content doesn't follow it either" is not a defence: if the
 reference says it, the change should do it.
@@ -83,8 +86,8 @@ Also out of scope in every review:
 
 - Style and formatting that a linter owns (markdownlint and Vale for `src/en/`, RuboCop for `mcp/`), unless it
   actively obscures meaning or breaks a documented standard.
-- Wording preferences that neither the style guide nor `AGENTS.md` covers. Another way to phrase a correct
-  sentence is not a finding, and every reworded paragraph costs its translations.
+- Wording preferences that neither the style guide nor `writing_documentation.md` covers. Another way to phrase a
+  correct sentence is not a finding, and every reworded paragraph costs its translations.
 - The quality of translations in `i18n/*.po` and of generated content. Their presence in a change is not out of
   scope, see Translations: `[i18n]` below.
 - Speculative future requirements that are not in the issue.
@@ -370,8 +373,8 @@ dropping them entirely is worse. A contradiction _between_ two use cases is stil
 
 ### Content principles: `[content]`
 
-Only when the change touches `src/en/`, `src/fixtures/` or `src/public/`. These expand "Writing documentation" in
-`AGENTS.md`. Read the style guide for everything else about how pages are written.
+Only when the change touches `src/en/`, `src/fixtures/` or `src/public/`. These expand
+`writing_documentation.md`. Read the style guide for everything else about how pages are written.
 
 They regress silently because the page still builds. It just misleads some readers, hides from the search or
 points to something that is gone.
@@ -423,14 +426,14 @@ Never flag a change to `i18n/*.po` as the fix. Those files are managed in Weblat
 
 ### Tooling: `[tooling]`
 
-The conventions live in the sections of `AGENTS.md` routed in Step 1. Read those rather than reviewing VitePress,
+The conventions live in the files routed in Step 1. Read those rather than reviewing VitePress,
 Playwright or Rack practice from memory. Beyond them, the recurring concerns worth checking:
 
 - **Places that have to stay in step.** Several values exist more than once, and nothing fails when only one
-  changes. Grep for the others before accepting a change to: a list of languages (see "Adding a language"), the
-  search request (`typesense.mts` and `QUERY` in `mcp/lib/zammad_docs_mcp/search.rb`), the sections
-  (`searchSections` and `Search::SECTIONS`), the Typesense version (three files), the Ruby version (three files),
-  the rules of `screenshots` and `screenshots:reuse`, and a check that the GitLab pipeline and the GitHub
+  changes. Grep for the others before accepting a change to: a list of languages (see "Adding a language" in
+  `translations.md`), the search request (`typesense.mts` and `QUERY` in `mcp/lib/zammad_docs_mcp/search.rb`), the
+  sections (`searchSections` and `Search::SECTIONS`), the Typesense version (three files), the Ruby version (three
+  files), the rules of `screenshots` and `screenshots:reuse`, and a check that the GitLab pipeline and the GitHub
   workflow both run.
 - **Loud failures.** The build, the indexer and the checks stop on purpose rather than produce less: a page
   without h1, a pin to an unknown URL, a language without search documents, a sidebar entry missing from
@@ -444,14 +447,15 @@ Playwright or Rack practice from memory. Beyond them, the recurring concerns wor
   tab or changed data behind, a fixed wait that is not a commented CSS transition, a selector on styling classes,
   and data created through the UI that belongs in `seeds.rb`. Flag a renamed spec or screenshot whose links in
   `src/en/` did not follow.
-- **MCP server.** The rules under "The MCP server" are short and each one is a finding when broken: read-only, a
-  canonical URL in every result, marked fallbacks, an output schema, `failure` instead of an exception, and a new
-  tool registered in all five places.
+- **MCP server.** The rules under "The MCP server" in `agent_access.md` are short and each one is a finding when
+  broken: read-only, a canonical URL in every result, marked fallbacks, an output schema, `failure` instead of an
+  exception, and a new tool registered in all five places.
 - **Deployment.** The site has to be served while Typesense or the MCP server is down. Flag a `depends_on`, a
   static `proxy_pass` or a health check that ties nginx to them. Flag a job that changes the outside world without
   `interruptible: false`.
-- **Documentation of the tooling.** A change of behavior without the README, the `AGENTS.md` section and the code
-  comment that describe it leaves the next reader with a wrong description. Flag the one that is now false.
+- **Documentation of the tooling.** A change of behavior without the README, the agent instructions (`AGENTS.md`
+  or its topic in `.claude/agent_docs/`) and the code comment that describe it leaves the next reader with a wrong
+  description. Flag the one that is now false.
 
 ### Tests: `[test]`
 
