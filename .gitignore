@@ -6,6 +6,10 @@ node_modules
 cache
 dist
 
+# Skills of Claude Code, linked from a local checkout. No trailing slash: the
+# entry is a symbolic link, which a directory pattern would not match.
+/.claude/skills
+
 # Left behind by vitepress when loading the config is aborted.
 .vitepress/config.mts.timestamp-*
 
