@@ -205,7 +205,7 @@ importers:
         version: 3.0.2(markdown-it@14.3.1)
       node-html-parser:
         specifier: ^9.0.6
-        version: 9.0.7
+        version: 9.0.10
       serve:
         specifier: ^14.2.6
         version: 14.2.8(supports-color@7.2.0)
@@ -1342,8 +1342,8 @@ packages:
     resolution: {integrity: sha512-myRT3DiWPHqho5PrJaIRyaMv2kgYf0mUVgBNOYMuCH5Ki1yEiQaf/ZJuQ62nvpc44wL5WDbTX7yGJi1Neevw8w==}
     engines: {node: '>= 0.6'}
 
-  node-html-parser@9.0.7:
-    resolution: {integrity: sha512-0Io6nKYNN2e+QSoJFxU991Z8kX4H2Ogy3l14Ow0XxR2Wonk9l5qBonx1dYO97UyVfYJ1U9H0WHZOIZW6q5KPrA==}
+  node-html-parser@9.0.10:
+    resolution: {integrity: sha512-P/vamr83CSnn/TpFppqFK2G8pvFvPYQS+eROmXNPtZdi4LV8Ey9la+DsnQCfM//nIXnP9aw9DXHkPqauWjqgUA==}
 
   nth-check@2.1.1:
     resolution: {integrity: sha512-lqjrjmaOoAnWfMmBPL+XNnynZh2+swxiX3WUE0s4yEHI6m+AwrK2UZOimIRl3X/4QctVqS8AiZjFqyOGrMXb/w==}
@@ -2830,7 +2830,7 @@ snapshots:
 
   negotiator@0.6.4: {}
 
-  node-html-parser@9.0.7:
+  node-html-parser@9.0.10:
     dependencies:
       css-select: 5.2.2
       entities: 8.1.0
