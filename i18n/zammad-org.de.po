@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-02 06:26+0000\n"
+"PO-Revision-Date: 2026-12-08 05:41+0000\n"
 "Last-Translator: Ralf Schmid <rsc@zammad.com>\n"
 "Language-Team: German <https://translations.zammad.org/projects/"
 "documentations/zammad-org/de/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #. type: Hash Value: themeConfig docFooter next
 #: .vitepress/config.en.yaml:1
@@ -207,7 +207,7 @@ msgstr "Ergebnisse anzeigen aus"
 #: .vitepress/search.en.yaml:1 src/en/documentation/introduction.md:1
 #, no-wrap
 msgid "User documentation"
-msgstr "Benutzer Dokumentation"
+msgstr "Benutzer-Dokumentation"
 
 #. type: Hash Value: translations modal backButtonTitle
 #: .vitepress/search.en.yaml:1
@@ -1070,7 +1070,7 @@ msgid ""
 "Use a [detail box](#custom-boxes) when content may not be relevant for all "
 "the readers or may break the reading flow otherwise."
 msgstr ""
-"Verwenden Sie einen [Detail-Kasten](#custom-boxes), wenn der Inhalt nicht "
+"Verwenden Sie einen [Detail-Kasten](#spezial-boxen), wenn der Inhalt nicht "
 "für alle Leser relevant ist oder den Lesefluss unterbrechen könnte."
 
 #. type: Bullet: '- '
@@ -1079,8 +1079,8 @@ msgid ""
 "If available, use icons for important UI buttons like ::+:: and ::x:: (see "
 "[examples](#text-and-ui) below)."
 msgstr ""
-"Falls vorhanden, verwenden Sie Icons für wichtige UI-Buttons wie ::+:: "
-"und ::x:: (siehe [Beispiele](#text-and-ui) unten)."
+"Falls vorhanden, verwenden Sie Icons für wichtige UI-Buttons wie ::+:: und "
+"::x:: (siehe [Beispiele](#text-und-ui) unten)."
 
 #. type: Bullet: '- '
 #: src/en/contribute/style-guide.md:104
@@ -2963,7 +2963,7 @@ msgid ""
 msgstr ""
 "Wenn Tickets zu verwandten Themen auftauchen, können sie zur einfacheren "
 "Auffindbarkeit und Referenz miteinander verknüpft werden. [Zusammengefasste]"
-"(#tickets-zusammenfassen) und [abgespaltene](#tickets-abspalten) Tickets "
+"(#ticket-zusammenfassen) und [abgespaltene](#tickets-abspalten) Tickets "
 "werden automatisch verknüpft."
 
 #. type: Plain text
@@ -3187,7 +3187,7 @@ msgstr ""
 "ein Avatar-Symbol, egal ob es sich im Header, in der Fußzeile, im "
 "Hauptinhalt oder in der Seitenleiste der Ticket-Detailansicht befindet. Um "
 "weitere Details zu sehen, klicken Sie auf den Avatar eines Benutzers, um die "
-"[Benutzer-Detailseite](#user-detail-page) zu öffnen."
+"[Benutzer-Detailseite](#benutzer-detailseite) zu öffnen."
 
 #. type: Plain text
 #: src/en/documentation/use/advanced-features.md:413
@@ -4898,8 +4898,10 @@ msgid ""
 "  See [Merge Tickets](/en/documentation/use/advanced-features#merge-tickets) for details.\n"
 msgstr ""
 "Zusammenfassen\n"
-": Übertragen Sie alle Nachrichten/Notizen in ein anderes Ticket. Nützlich, wenn Sie mehr als ein Ticket zu einem einzelnen Kundenproblem haben.\n"
-"  Siehe [Tickets zusammenfassen](/de/documentation/use/advanced-features#tickets-zusammenfassen) für weitere Informationen.\n"
+": Übertragen Sie alle Nachrichten/Notizen in ein anderes Ticket. Nützlich, "
+"wenn Sie mehr als ein Ticket zu einem einzelnen Kundenproblem haben.\n"
+"  Siehe [Tickets zusammenfassen](/de/documentation/use/advanced-"
+"features#ticket-zusammenfassen) für weitere Informationen.\n"
 
 #. type: Plain text
 #: src/en/documentation/use/basics/work-with-tickets.md:158
@@ -5627,7 +5629,7 @@ msgid ""
 msgstr ""
 "Wenn Sie nur eine Frage haben oder eine Information benötigen, können Sie "
 "auch einfach einen Kollegen in einem Artikel [erwähnen](advanced-"
-"features#erwahnen-von-benutzern), indem Sie [[@]][[@]] verwenden und Ihre "
+"features#einen-benutzer-erwahnen), indem Sie [[@]][[@]] verwenden und Ihre "
 "Frage stellen."
 
 #. type: Title ###
@@ -5686,7 +5688,7 @@ msgid ""
 "possible option."
 msgstr ""
 "Das geht am besten, indem Sie in einem Artikel einen [Kollegen erwähnen]"
-"(advanced-features#erwahnen-von-benutzern), indem Sie [[@]][[@]] verwenden "
+"(advanced-features#einen-benutzer-erwahnen), indem Sie [[@]][[@]] verwenden "
 "und Ihre Frage stellen. Dies löst eine Benachrichtigung an Ihren Kollegen "
 "aus. Abhängig von Ihren internen Abläufen könnte auch ein Wechsel des "
 "Besitzers des Tickets eine Möglichkeit sein."
@@ -6238,7 +6240,12 @@ msgid ""
 "This feature is optional. Your admin has to set up a chat channel under _Channels > Chat_ and embed the widget in the\n"
 "website first. With the permission for it, the **Customer Chat** entry appears in the navigation. It stays hidden\n"
 "while the chat feature is switched off.\n"
-msgstr "Diese Funktion ist optional. Ihr Administrator muss zunächst einen Chat-Kanal unter _Kanäle > Chat_ einrichten und das Widget in die Website einbetten. Mit der entsprechenden Berechtigung erscheint der Eintrag **Kunden-Chat** in der Navigation. Er bleibt ausgeblendet, solange die Chat-Funktion ausgeschaltet ist.\n"
+msgstr ""
+"Diese Funktion ist optional. Ihr Administrator muss zunächst einen Chat-"
+"Kanal unter _Kanäle > Chat_ einrichten und das Widget\n"
+"in die Website einbetten. Mit der entsprechenden Berechtigung erscheint der "
+"Eintrag **Kunden-Chat** in der Navigation. Er bleibt\n"
+"ausgeblendet, solange die Chat-Funktion ausgeschaltet ist.\n"
 
 #. type: Title ##
 #: src/en/documentation/use/guides/chat.md:16
@@ -6802,7 +6809,7 @@ msgstr ""
 "noch öffnen und jeden Anruf sehen. Dies ist eine persönliche Einstellung und "
 "das Ausschalten beeinflusst nur, was Ihr eigener Browser anzeigt. Für die "
 "Seitenleiste mit aktivierter Telefon-Funktion und einem eingehenden Anruf "
-"siehe [Anrufe annehmen](#answer-calls)."
+"siehe [Anrufe annehmen](#anrufe-annehmen)."
 
 #. type: Title ##
 #: src/en/documentation/use/guides/cti.md:40
@@ -7565,14 +7572,7 @@ msgstr ""
 
 #. type: Plain text
 #: src/en/documentation/use/guides/knowledge-base.md:43
-#, fuzzy, no-wrap
-#| msgid ""
-#| "| Color | Visibility | Who can see it                                        |\n"
-#| "|-------|------------|--------------------------------------------------------|\n"
-#| "| Green | Published  | Everyone, including customers on the public help site  |\n"
-#| "| Blue  | Internal   | Agents with knowledge base reader permission           |\n"
-#| "| Gray  | Draft      | Editors only                                           |\n"
-#| "| Gray  | Archived   | Editors only                                           |\n"
+#, no-wrap
 msgid ""
 "| Icon                                               | Color | Visibility | Who can see it                                        |\n"
 "|----------------------------------------------------|-------|------------|-------------------------------------------------------|\n"
@@ -7581,12 +7581,20 @@ msgid ""
 "| ![Pencil](/assets/kb-visibility-draft.svg)         | Gray  | Draft      | Editors only                                          |\n"
 "| ![Archive box](/assets/kb-visibility-archived.svg) | Gray  | Archived   | Editors only                                          |\n"
 msgstr ""
-"| Farbe | Sichtbarkeit     | Wer kann es sehen                                        |\n"
-"|-------|-----------|--------------------------------------------------------|\n"
-"| Grün | Veröffentlicht | Alle, einschließlich Kunden in der öffentlichen Hilfe-Website  |\n"
-"| Blau  | Intern  | Agenten mit Leseberechtigung für die Knowledge Base           |\n"
-"| Grau  | Entwurf     | Nur Bearbeiter                                           |\n"
-"| Grau  | Archiviert  | Nur Bearbeiter                                           |\n"
+"| Symbol                                              | Farbe | Sichtbarkeit"
+"     | Wer kann es sehen                                     |\n"
+"|-----------------------------------------------------|-------"
+"|------------------|-------------------------------------------------------"
+"|\n"
+"| ![Geöffnetes Schloss](/assets/kb-visibility-published.svg) | Grün | "
+"Veröffentlicht | Alle, einschließlich Kunden auf der öffentlichen Hilfe-"
+"Website |\n"
+"| ![Geschlossenes Schloss](/assets/kb-visibility-internal.svg) | Blau | "
+"Intern | Agenten mit Leseberechtigung für die Knowledge Base |\n"
+"| ![Stift](/assets/kb-visibility-draft.svg) | Grau | Entwurf | Nur "
+"Bearbeiter |\n"
+"| ![Archivbox](/assets/kb-visibility-archived.svg) | Grau | Archiviert | Nur "
+"Bearbeiter |\n"
 
 #. type: Plain text
 #: src/en/documentation/use/guides/knowledge-base.md:45
@@ -8477,7 +8485,12 @@ msgstr ""
 msgid ""
 "The token works like your password. Do not put it in a configuration file that others can read or that ends up in a\n"
 "repository. Keep the file private, or use the reference to a stored secret where your client supports one.\n"
-msgstr "Das Token funktioniert wie Ihr Passwort. Speichern Sie es nicht in einer Konfigurationsdatei, die andere lesen können oder die in einem Repository landen könnte. Bewahren Sie die Datei vertraulich auf oder verweisen Sie auf ein gespeichertes Secret, sofern Ihr Client dies unterstützt.\n"
+msgstr ""
+"Das Token funktioniert wie Ihr Passwort. Speichern Sie es nicht in einer "
+"Konfigurationsdatei, die andere lesen\n"
+"können oder die in einem Repository landen könnte. Bewahren Sie die Datei "
+"vertraulich auf oder verweisen Sie\n"
+"auf ein gespeichertes Secret, sofern Ihr Client dies unterstützt.\n"
 
 #. type: Plain text
 #: src/en/documentation/use/guides/mcp-server.md:60
@@ -9264,7 +9277,7 @@ msgid ""
 "agent](ai#ai-agents) is currently working on the ticket."
 msgstr ""
 "Wenn Sie einen Kreis mit einem blau/pinken Farbverlauf sehen, bedeutet das, "
-"dass ein [KI-Agent](ai#ai-agents) gerade an dem Ticket arbeitet."
+"dass ein [KI-Agent](ai#ki-agenten) gerade an dem Ticket arbeitet."
 
 #. type: Plain text
 #: src/en/documentation/use/guides/overviews.md:66
@@ -9531,7 +9544,7 @@ msgstr ""
 "diesem Begriff beginnen. Wenn Sie beispielsweise nach `brooks` suchen werden "
 "auch Werte wie `brookster` gefunden. Dies gilt nicht, wenn Sie mittels "
 "spezifischer Attribute wie `owner.lastname:brooks` suchen (wie im Abschnitt "
-"[Elasticsearch-Syntax](#using-elasticsearch-syntax) weiter unten "
+"[Elasticsearch-Syntax](#elasticsearch-syntax-verwenden) weiter unten "
 "beschrieben), da die Suche dann nur nach exakten Werten sucht."
 
 #. type: Plain text
@@ -12973,7 +12986,7 @@ msgid ""
 msgstr ""
 "Optional: Verwenden Sie eine zusätzliche `.yml`-Datei, um ein vordefiniertes "
 "Szenario zu verwenden. Lesen Sie im Abschnitt [Anpassung des Stacks]"
-"(#customizing-the-zammad-stack) weiter."
+"(#anpassen-des-zammad-stacks) weiter."
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:61
@@ -16228,7 +16241,8 @@ msgid ""
 msgstr ""
 "Das Laden von Szenarien wird hier nicht unterstützt. Um ein Szenario zu "
 "laden, verwenden Sie die Variable `COMPOSE_FILE` in Ihrer `.env` Datei, wie "
-"im obigen Abschnitt [Allgemeine Verwendung](#general-usage) beschrieben."
+"im obigen Abschnitt [Allgemeine Verwendung](#allgemeine-verwendung) "
+"beschrieben."
 
 #. type: Title ###
 #: src/en/reference/docker-compose-scenarios.md:273
@@ -16268,9 +16282,9 @@ msgstr ""
 "Datei über die Option `COMPOSE_FILE` auf diese Datei, beispielsweise mit "
 "einem Pfad wie `./local/my-file`. Beachten Sie, dass die Verwendung der "
 "Variable `COMPOSE_FILE` die automatische Berücksichtigung der Override-Datei "
-"deaktiviert; siehe dazu [Allgemeine Verwendung](#general-usage) weiter oben. "
-"Docker Compose löst relative Pfade relativ zum Verzeichnis auf, das die "
-"Haupt-Compose-Datei enthält, einschließlich der Pfade, die von "
+"deaktiviert; siehe dazu [Allgemeine Verwendung](#allgemeine-verwendung) "
+"weiter oben. Docker Compose löst relative Pfade relativ zum Verzeichnis auf, "
+"das die Haupt-Compose-Datei enthält, einschließlich der Pfade, die von "
 "benutzerdefinierten Szenariodateien in `local/` verwendet werden."
 
 #. type: Title #
@@ -16477,16 +16491,16 @@ msgstr ""
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:80
-#, fuzzy, no-wrap
-#| msgid ""
-#| "  The same list decides which address Zammad treats as the client's, and single sign-on checks that address against\n"
-#| "  the **Trusted SSO Proxy IPs** setting, see [Single sign-on with Kerberos](/en/tutorials/sso-kerberos).\n"
+#, no-wrap
 msgid ""
 "  The same list decides which address Zammad treats as the client's, and single sign-on checks that address against\n"
 "  the **Allowed SSO IP addresses** setting, see [Single sign-on with Kerberos](/en/tutorials/sso-kerberos).\n"
 msgstr ""
-"  Anhand derselben Liste wird festgelegt, welche Adresse Zammad als die des Clients behandelt, und beim Single Sign-On wird diese Adresse mit\n"
-"  der Einstellung **Vertrauenswürdige SSO-Proxy-IP-Adressen** abgeglichen; siehe [Single Sign-On mit Kerberos](/de/tutorials/sso-kerberos).\n"
+"  Anhand derselben Liste wird festgelegt, welche Adresse Zammad als die des "
+"Clients behandelt, und beim\n"
+"  Single Sign-On wird diese Adresse mit der Einstellung **Erlaubte SSO-IP-"
+"Adressen** abgeglichen, siehe [Single Sign-On mit Kerberos](/de/tutorials/"
+"sso-kerberos).\n"
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:84
@@ -17937,7 +17951,7 @@ msgid ""
 "(#group-1) for more information."
 msgstr ""
 "Details zur Gruppe des Tickets. Weitere Informationen finden Sie im "
-"Abschnitt [Gruppe](#gruppe-1)."
+"Abschnitt [Gruppe](#gruppe)."
 
 #. type: Fenced div block (details)
 #: src/en/reference/es-indexed-attributes.md:222
@@ -18115,7 +18129,7 @@ msgid ""
 "[organization section](#organization-2) for more information."
 msgstr ""
 "Details der Organisation des Kunden des Tickets. Weitere Informationen "
-"finden Sie im Abschnitt [Organisation](#organisation-2)."
+"finden Sie im Abschnitt [Organisation](#organisation)."
 
 #. type: Fenced div block (details)
 #: src/en/reference/es-indexed-attributes.md:287
@@ -22285,36 +22299,7 @@ msgstr ""
 
 #. type: Plain text
 #: src/en/reference/mcp-tools.md:66
-#, fuzzy, no-wrap
-#| msgid ""
-#| "| Tool | Access | What it does |\n"
-#| "| --- | --- | --- |\n"
-#| "| `add_internal_note` | write | Adds an internal note to a ticket. The customer never sees it. |\n"
-#| "| `create_article` | write | Adds an article to a ticket or sends a reply to the customer. |\n"
-#| "| `create_ticket` | write | Creates a ticket with a first message from a phone call or an email, or as an internal note. |\n"
-#| "| `get_current_user` | read | Reads the user the connection works as, with their groups and their knowledge base access. |\n"
-#| "| `get_knowledge_base_answer` | read | Reads a knowledge base answer in the locale asked for, or in the agent's own or the knowledge base's primary locale where the knowledge base lacks that one. Where the answer has no text in that locale, its primary or another available translation is read. `detailed` gives the text up to 8,000 characters and marks a longer one as truncated, while `concise` gives only its start and the counts. |\n"
-#| "| `get_organization` | read | Reads an organization with its domain, VIP flag, note, custom fields and members. |\n"
-#| "| `get_overview_tickets` | read | Reads the tickets of an overview, such as \"My Assigned Tickets\". |\n"
-#| "| `get_shared_draft` | read | Reads the shared draft saved for a ticket. |\n"
-#| "| `get_ticket` | read | Reads a ticket with its customer, organization, owner, links and messages. |\n"
-#| "| `get_ticket_articles` | read | Reads the messages of a ticket: an index, a search in them or chosen ones with their text. |\n"
-#| "| `get_ticket_fields` | read | Lists the fields a ticket has, with the values to choose from. |\n"
-#| "| `get_ticket_history` | read | Reads what changed on a ticket, when and by whom or by which automation. |\n"
-#| "| `get_user` | read | Reads a user with email, phone, mobile, organizations and custom fields. |\n"
-#| "| `link_knowledge_base_answer` | write | Links a knowledge base answer to a ticket. |\n"
-#| "| `link_tickets` | write | Links two tickets. |\n"
-#| "| `list_overviews` | read | Lists the overviews with their number of tickets. |\n"
-#| "| `list_tags` | read | Lists the tags that exist, the most used first. |\n"
-#| "| `read_attachment` | read | Reads the text of a file attached to a ticket message. See [Limits](#limits) for which files it reads. |\n"
-#| "| `save_shared_draft` | write | Saves a reply as the shared draft of a ticket. Nothing is sent. |\n"
-#| "| `search_knowledge_base` | read | Searches the knowledge base by words or by meaning. |\n"
-#| "| `search_organizations` | read | Finds organizations by their name or their domain. |\n"
-#| "| `search_tickets` | read | Searches tickets by a query, by filters or both. |\n"
-#| "| `search_users` | read | Finds users by name, email, login or phone number. |\n"
-#| "| `send_shared_draft` | write | Sends the shared draft of a ticket as it is saved. |\n"
-#| "| `set_ticket_tags` | write | Adds tags to a ticket and removes tags from it. |\n"
-#| "| `update_ticket` | write | Changes title, state, priority, group, owner, pending time or custom fields of a ticket. |\n"
+#, no-wrap
 msgid ""
 "| Tool | Access | What it does |\n"
 "| --- | --- | --- |\n"
@@ -22348,40 +22333,71 @@ msgid ""
 msgstr ""
 "| Werkzeug | Zugriff | Funktion |\n"
 "| --- | --- | --- |\n"
-"| `add_internal_note` | write | Fügt einem Ticket eine interne Notiz hinzu. Der Kunde sieht sie nie. |\n"
-"| `create_article` | write | Fügt einem Ticket einen Artikel hinzu oder sendet dem Kunden eine Antwort. |\n"
-"| `create_ticket` | write | Erstellt ein Ticket mit einer ersten Nachricht aus einem Telefonat oder einer E-Mail, oder als interne Notiz. |\n"
-"| `get_current_user` | read | Liest den Benutzer, mit dem die Verbindung arbeitet, mit seinen Gruppen und seinem Knowledge-Base-Zugriff. |\n"
-"| `get_knowledge_base_answer` | read | Liest eine Antwort der Knowledge Base vollständig, in der angefragten Sprache, oder in der eigenen Sprache des Agenten oder der primären Sprache der Knowledge Base, wenn diese die angefragte nicht hat. Hat die Antwort in dieser Sprache keinen Text, wird ihre primäre oder eine andere verfügbare Übersetzung gelesen. `detailed` liefert den Text bis zu 8.000 Zeichen und markiert einen längeren als abgeschnitten, `concise` nur seinen Anfang und die Anzahlen. |\n"
-"| `get_organization` | read | Liest eine Organisation mit ihrer Domain, dem VIP-Kennzeichen, der Notiz, den benutzerdefinierten Feldern und den Mitgliedern. |\n"
-"| `get_overview_tickets` | read | Liest die Tickets einer Übersicht, etwa \"Meine zugewiesenen Tickets\". |\n"
-"| `get_shared_draft` | read | Liest den für ein Ticket gespeicherten gemeinsamen Entwurf. |\n"
-"| `get_ticket` | read | Liest ein Ticket mit seinem Kunden, seiner Organisation, seinem Besitzer, seinen Verknüpfungen und seinen Nachrichten. |\n"
-"| `get_ticket_articles` | read | Liest die Nachrichten eines Tickets: eine Liste, eine Suche darin oder ausgewählte mit ihrem Text. |\n"
-"| `get_ticket_fields` | read | Listet die Felder eines Tickets mit den Werten zur Auswahl auf. |\n"
-"| `get_ticket_history` | read | Liest, was sich an einem Ticket geändert hat, wann und durch wen oder welche Automatisierung. |\n"
-"| `get_user` | read | Liest einen Benutzer mit E-Mail, Telefon, Mobiltelefon, Organisationen und benutzerdefinierten Feldern. |\n"
-"| `link_knowledge_base_answer` | write | Verknüpft eine Antwort der Knowledge Base mit einem Ticket. |\n"
+"| `add_internal_note` | write | Fügt einem Ticket eine interne Notiz hinzu. "
+"Der Kunde sieht sie nie. |\n"
+"| `create_article` | write | Fügt einem Ticket einen Artikel hinzu oder "
+"sendet dem Kunden eine Antwort. |\n"
+"| `create_ticket` | write | Erstellt ein Ticket mit einer ersten Nachricht "
+"aus einem Telefonat oder einer E-Mail, oder als interne Notiz. |\n"
+"| `get_current_user` | read | Liest den Benutzer, mit dem die Verbindung "
+"arbeitet, mit seinen Gruppen und seinem Knowledge-Base-Zugriff. |\n"
+"| `get_knowledge_base_answer` | read | Liest eine Antwort der Knowledge Base "
+"in der angefragten Sprache, oder in der eigenen Sprache des Agenten oder der "
+"primären Sprache der Knowledge Base, wenn diese die angefragte nicht hat. "
+"Hat die Antwort in dieser Sprache keinen Text, wird ihre primäre oder eine "
+"andere verfügbare Übersetzung gelesen. `detailed` liefert den Text bis zu "
+"8.000 Zeichen und markiert einen längeren als abgeschnitten, `concise` nur "
+"seinen Anfang und die Anzahlen. |\n"
+"| `get_organization` | read | Liest eine Organisation mit ihrer Domain, dem "
+"VIP-Kennzeichen, der Notiz, den benutzerdefinierten Feldern und den "
+"Mitgliedern. |\n"
+"| `get_overview_tickets` | read | Liest die Tickets einer Übersicht, etwa "
+"\"Meine zugewiesenen Tickets\". |\n"
+"| `get_shared_draft` | read | Liest den für ein Ticket gespeicherten "
+"gemeinsamen Entwurf. |\n"
+"| `get_ticket` | read | Liest ein Ticket mit seinem Kunden, seiner "
+"Organisation, seinem Besitzer, seinen Verknüpfungen und seinen Nachrichten. "
+"|\n"
+"| `get_ticket_articles` | read | Liest die Nachrichten eines Tickets: eine "
+"Liste, eine Suche darin oder ausgewählte mit ihrem Text. |\n"
+"| `get_ticket_fields` | read | Listet die Felder eines Tickets mit den "
+"Werten zur Auswahl auf. |\n"
+"| `get_ticket_history` | read | Liest, was sich an einem Ticket geändert "
+"hat, wann und durch wen oder welche Automatisierung. |\n"
+"| `get_user` | read | Liest einen Benutzer mit E-Mail, Telefon, "
+"Mobiltelefon, Organisationen und benutzerdefinierten Feldern. |\n"
+"| `link_knowledge_base_answer` | write | Verknüpft eine Antwort der "
+"Knowledge Base mit einem Ticket. |\n"
 "| `link_tickets` | write | Verknüpft zwei Tickets. |\n"
-"| `list_overviews` | read | Listet die Übersichten mit ihrer Anzahl an Tickets auf. |\n"
-"| `list_tags` | read | Listet die vorhandenen Tags auf, die meistgenutzten zuerst. |\n"
-"| `read_attachment` | read | Liest den Text einer an eine Ticket-Nachricht angehängten Datei. Welche Dateien gelesen werden, steht unter [Einschränkungen](#einschrankungen). |\n"
-"| `save_shared_draft` | write | Speichert eine Antwort als gemeinsamen Entwurf eines Tickets. Es wird nichts versendet. |\n"
-"| `search_knowledge_base` | read | Durchsucht die Knowledge Base nach Wörtern oder nach Bedeutung. |\n"
-"| `search_organizations` | read | Findet Organisationen anhand ihres Namens oder ihrer Domain. |\n"
-"| `search_tickets` | read | Durchsucht Tickets anhand einer Abfrage, anhand von Filtern oder beidem. |\n"
-"| `search_users` | read | Findet Benutzer anhand von Name, E-Mail, Login oder Telefonnummer. |\n"
-"| `send_shared_draft` | write | Sendet den gemeinsamen Entwurf eines Tickets so, wie er gespeichert ist. |\n"
-"| `set_ticket_tags` | write | Fügt einem Ticket Tags hinzu und entfernt Tags daraus. |\n"
-"| `update_ticket` | write | Ändert Titel, Status, Priorität, Gruppe, Besitzer, Wartezeit oder benutzerdefinierte Felder eines Tickets. |\n"
+"| `list_overviews` | read | Listet die Übersichten mit ihrer Anzahl an "
+"Tickets auf. |\n"
+"| `list_tags` | read | Listet die vorhandenen Tags auf, die meistgenutzten "
+"zuerst. |\n"
+"| `read_attachment` | read | Liest den Text einer an eine Ticket-Nachricht "
+"angehängten Datei. Welche Dateien gelesen werden, steht unter "
+"[Einschränkungen](#einschrankungen). |\n"
+"| `save_shared_draft` | write | Speichert eine Antwort als gemeinsamen "
+"Entwurf eines Tickets. Es wird nichts versendet. |\n"
+"| `search_knowledge_base` | read | Durchsucht die Knowledge Base nach "
+"Wörtern oder nach Bedeutung. |\n"
+"| `search_organizations` | read | Findet Organisationen anhand ihres Namens "
+"oder ihrer Domain. |\n"
+"| `search_tickets` | read | Durchsucht Tickets anhand einer Abfrage, anhand "
+"von Filtern oder beidem. |\n"
+"| `search_users` | read | Findet Benutzer anhand von Name, E-Mail, Login "
+"oder Telefonnummer. |\n"
+"| `send_shared_draft` | write | Sendet den gemeinsamen Entwurf eines Tickets "
+"so, wie er gespeichert ist. |\n"
+"| `set_ticket_references` | write | Verknüpft ein Ticket mit GitHub-Issues, "
+"GitLab-Issues oder i-doit-Objekten und entfernt solche Verknüpfungen. Es "
+"können nur eingeschaltete Integrationen verwendet werden. |\n"
+"| `set_ticket_tags` | write | Fügt einem Ticket Tags hinzu und entfernt Tags "
+"daraus. |\n"
+"| `update_ticket` | write | Ändert Titel, Status, Priorität, Gruppe, "
+"Besitzer, Wartezeit oder benutzerdefinierte Felder eines Tickets. |\n"
 
 #. type: Plain text
 #: src/en/reference/mcp-tools.md:70
-#, fuzzy
-#| msgid ""
-#| "The three knowledge base tools, `get_knowledge_base_answer`, "
-#| "`link_knowledge_base_answer` and `search_knowledge_base`, appear only "
-#| "where a knowledge base is active."
 msgid ""
 "The three knowledge base tools, `get_knowledge_base_answer`, "
 "`link_knowledge_base_answer` and `search_knowledge_base`, appear only where "
@@ -22389,8 +22405,10 @@ msgid ""
 "least one of the GitHub, GitLab or i-doit integrations is switched on."
 msgstr ""
 "Die drei Knowledge-Base-Werkzeuge `get_knowledge_base_answer`, "
-"`link_knowledge_base_answer` und\n"
-"`search_knowledge_base` erscheinen nur, wo eine Knowledge Base aktiv ist."
+"`link_knowledge_base_answer` und `search_knowledge_base` erscheinen nur, wo "
+"eine Knowledge Base aktiv ist. `set_ticket_references` erscheint nur, wo "
+"mindestens eine der Integrationen GitHub, GitLab oder i-doit eingeschaltet "
+"ist."
 
 #. type: Title ##
 #: src/en/reference/mcp-tools.md:71
@@ -22810,12 +22828,17 @@ msgid ""
 "under _System > Data privacy_, where it is visible and\n"
 "reviewable. For users, only the data privacy task is offered.\n"
 msgstr ""
-"Um sie automatisch zu löschen, legen Sie eine Aufgabe unter _Verwalten > Automatisierung_ an.\n"
+"Um sie automatisch zu löschen, legen Sie eine Aufgabe unter _Verwalten > "
+"Automatisierung_ an.\n"
 "Wählen Sie **Ticket** oder **Benutzer** als Objekt, fügen Sie Bedingungen\n"
-"hinzu, die die zu löschenden Datensätze auswählen (z.B. einen Status und ein Alter), und wählen Sie eine\n"
-"Aktion: **Sofort löschen** entfernt Tickets ohne Spuren, während **Datenschutz-Löschaufgabe hinzufügen** die Löschung über den Datenschutz-Bereich\n"
+"hinzu, die die zu löschenden Datensätze auswählen (z.B. einen Status und ein "
+"Alter), und wählen Sie eine\n"
+"Aktion: **Sofort löschen** entfernt Tickets ohne Spuren, während "
+"**Datenschutz-Löschaufgabe hinzufügen**\n"
+"die Löschung über den Datenschutz-Bereich\n"
 "unter _System > Datenschutz_ laufen lässt, wo sie sichtbar und\n"
-"nachvollziehbar ist. Für Benutzer wird nur die Datenschutzaufgabe angeboten.\n"
+"nachvollziehbar ist. Für Benutzer wird nur die Datenschutzaufgabe "
+"angeboten.\n"
 
 #. type: Plain text
 #: src/en/reference/privacy.md:104
@@ -26361,7 +26384,7 @@ msgid ""
 "[list](#list-articles-by-ticket) affected articles first.\n"
 msgstr ""
 "Wenn Sie sich nicht sicher sind, welche Artikel ein Ticket enthält,\n"
-"[listen Sie die Artikel](#artikel-per-ticket-auflisten) zuerst auf.\n"
+"[listen Sie die Artikel](#artikel-je-ticket-auflisten) zuerst auf.\n"
 
 #. type: Plain text
 #: src/en/reference/rest-api/audit-log.md:10
@@ -34549,7 +34572,7 @@ msgid ""
 msgstr ""
 "Dienste neben Zammad: PostgreSQL, Redis, Elasticsearch, Memcached, der "
 "Webserver einer Paket-Installation und\n"
-"  die Drittanbieter-Images des Docker-Compose-Stacks und des Helm-Charts."
+" die Drittanbieter-Images des Docker-Compose-Stacks und des Helm-Charts."
 
 #. type: Bullet: '- '
 #: src/en/reference/software-bill-of-materials.md:36
@@ -34560,7 +34583,7 @@ msgid ""
 msgstr ""
 "Add-on-Pakete, die Sie später über die Admin-Oberfläche installieren. Docker-"
 "Images, die mit Add-on-Paketen in\n"
-"  `packages/install` gebaut werden, enthalten deren Gems."
+" `packages/install` gebaut werden, enthalten deren Gems."
 
 #. type: Title ##
 #: src/en/reference/software-bill-of-materials.md:37
@@ -36086,7 +36109,7 @@ msgstr "zammad run rails r \"Setting.set('es_asciifolding', false)\"\n"
 #: src/en/tutorials/connect-config-elasticsearch.md:119
 #, no-wrap
 msgid "SSL verification"
-msgstr "SSL-Verizifierung"
+msgstr "SSL-Verifizierung"
 
 #. type: Plain text
 #: src/en/tutorials/connect-config-elasticsearch.md:122
@@ -36838,15 +36861,7 @@ msgstr "   docker logs <container-name>\n"
 
 #. type: Plain text
 #: src/en/tutorials/docker-file-handling.md:102
-#, fuzzy, no-wrap
-#| msgid ""
-#| "   In a graphical Docker front end, open the log of the filebrowser container there instead.\n"
-#| "4. You should now see at least 2 .gz files including a timestamp.\n"
-#| "5. The backup files are written by the root user of the `zammad-backup` service, so filebrowser can't create\n"
-#| "   folders in the volume yet. Grant write access to the volume root for the user filebrowser runs as (user ID\n"
-#| "   `1000`. While you prepare the restore the stack is stopped, so its containers can't be entered from a console.\n"
-#| "   Run the command in a one-off container instead. From the Docker Compose CLI, in the stack's repository folder,\n"
-#| "   with the project name from the volume in step 1:\n"
+#, no-wrap
 msgid ""
 "   In a graphical Docker front end, open the log of the filebrowser container there instead.\n"
 "4. You should now see at least 2 .gz files including a timestamp.\n"
@@ -36856,12 +36871,18 @@ msgid ""
 "   Run the command in a one-off container instead. From the Docker Compose CLI, in the stack's repository folder,\n"
 "   with the project name from the volume in step 1:\n"
 msgstr ""
-"   Öffnen Sie in einer grafischen Docker-Oberfläche stattdessen dort das Log des filebrowser-Containers.\n"
+"   Öffnen Sie in einer grafischen Docker-Oberfläche stattdessen dort das Log "
+"des filebrowser-Containers.\n"
 "4. Sie sollten nun mindestens 2 .gz-Dateien mit Zeitstempel sehen.\n"
-"5. Die Sicherungsdateien werden vom root-Benutzer des Dienstes `zammad-backup` geschrieben, filebrowser kann\n"
-"   im Volume also noch keine Ordner anlegen. Geben Sie dem Benutzer, unter dem filebrowser läuft (Benutzer-ID\n"
-"   `1000`), Schreibzugriff auf das Wurzelverzeichnis des Volumes. Während Sie die Wiederherstellung vorbereiten, ist der Stack gestoppt, seine Container können also nicht über eine Konsole betreten werden.\n"
-"   Führen Sie den Befehl stattdessen in einem Einmal-Container aus. Über die Docker-Compose-CLI im Repository-Ordner des Stacks,\n"
+"5. Die Sicherungsdateien werden vom root-Benutzer des Dienstes `zammad-"
+"backup` geschrieben, filebrowser kann\n"
+"   im Volume also noch keine Ordner anlegen. Geben Sie dem Benutzer, unter "
+"dem filebrowser läuft (Benutzer-ID\n"
+"   `1000`), Schreibzugriff auf das Wurzelverzeichnis des Volumes. Während "
+"Sie die Wiederherstellung vorbereiten, ist der Stack gestoppt, seine "
+"Container können also nicht über eine Konsole betreten werden.\n"
+"   Führen Sie den Befehl stattdessen in einem Einmal-Container aus. Über die "
+"Docker-Compose-CLI im Repository-Ordner des Stacks,\n"
 "   mit dem Projektnamen aus dem Volume in Schritt 1:\n"
 
 #. type: Fenced code block (sh)
@@ -37793,7 +37814,8 @@ msgid ""
 "received an attachment dump!\n"
 msgstr ""
 "Migration von Zammad SaaS? Springen Sie zu\n"
-"[Schritt 7](#schritt-7-transfer-der-backup-dateien). Zur Wiederherstellung haben Sie\n"
+"[Schritt 7](#schritt-7-transfer-der-sicherungsdateien). Zur "
+"Wiederherstellung haben Sie\n"
 "einen Anhangs-Dump erhalten!\n"
 
 #. type: Title ##
@@ -37943,7 +37965,7 @@ msgid ""
 "the new host."
 msgstr ""
 "Folgen Sie der [Wiederherstellungsanleitung](/de/tutorials/backup-"
-"restore#backup-wiederherstellen) bis einschließlich \"Backup "
+"restore#sicherungen-wiederherstellen) bis einschließlich \"Backup "
 "wiederherstellen\", um die Sicherung auf dem neuen Host wiederherzustellen."
 
 #. type: Plain text
@@ -38162,8 +38184,8 @@ msgid ""
 "adjustments)."
 msgstr ""
 "Wenn Sie irgendwelche Umgebungseinstellungen vorgenommen haben, wenden Sie "
-"diese jetzt wieder an. Sie haben diese in [Schritt 1](#step-1-notieren-sie-"
-"ihre-umgebungseinstellungen) gesichert."
+"diese jetzt wieder an. Sie haben diese in [Schritt 1](#schritt-1-notieren-"
+"sie-ihre-umgebungseinstellungen) gesichert."
 
 #. type: Plain text
 #: src/en/tutorials/migrate-host.md:188
@@ -40265,6 +40287,9 @@ msgid ""
 "With the **SSO login source** setting in [Step 3](#step-3-enable-sso-in-"
 "zammad), you can select one of them; Zammad then ignores the others."
 msgstr ""
+"Mit der Einstellung **SSO-Anmeldequelle** in [Schritt 3](#schritt-3-"
+"aktivieren-sie-sso-in-zammad) können Sie eine davon auswählen; Zammad "
+"ignoriert dann die übrigen."
 
 #. type: Plain text
 #: src/en/tutorials/sso-kerberos.md:48
@@ -40398,7 +40423,7 @@ msgid ""
 msgstr ""
 "den Docker-Stack hinter einem Reverse Proxy, der TLS terminiert und nach "
 "Pfad routet, etwa das\n"
-"  [Szenario mit Nginx Proxy Manager](/de/reference/docker-compose-"
+" [Szenario mit Nginx Proxy Manager](/de/reference/docker-compose-"
 "scenarios#nginx-proxy-manager-hinzufugen)"
 
 #. type: Bullet: '- '
@@ -41477,15 +41502,15 @@ msgid ""
 msgstr ""
 "den Stack hinter einem Reverse Proxy, der nach Pfad routet. Diese Anleitung "
 "verwendet das\n"
-"  [Szenario mit Nginx Proxy Manager](/de/reference/docker-compose-"
+"[Szenario mit Nginx Proxy Manager](/de/reference/docker-compose-"
 "scenarios#nginx-proxy-manager-hinzufugen). Jeder Proxy mit\n"
-"  pfadbasiertem Routing funktioniert genauso. Läuft Ihr Proxy in einem "
-"eigenen Compose-Projekt, verwenden Sie das\n"
-"  [Szenario mit externem Netzwerk](/de/reference/docker-compose-"
+"pfadbasiertem Routing funktioniert genauso. Läuft Ihr Proxy in einem eigenen "
+"Compose-Projekt, verwenden Sie das\n"
+"[Szenario mit externem Netzwerk](/de/reference/docker-compose-"
 "scenarios#externes-docker-netzwerk-zu-nginx-hinzufugen) und\n"
-"  fügen Sie dieses Netzwerk auch dem Dienst `zammad-sso` in der Override-"
-"Datei hinzu, damit der Proxy ihn erreichen\n"
-"  kann."
+"fügen Sie dieses Netzwerk auch dem Dienst `zammad-sso` in der Override-Datei "
+"hinzu, damit der Proxy ihn erreichen\n"
+"kann."
 
 #. type: Bullet: '- '
 #: src/en/tutorials/sso-kerberos.md:577
@@ -41495,10 +41520,10 @@ msgid ""
 "the Docker host. The `ktutil` step of the package installation is not needed."
 msgstr ""
 "die Datei `zammad.keytab`, die `ktpass` in\n"
-"  [1c. Registrieren eines SPN für Zammad](/de/tutorials/sso-kerberos#_1c-"
+"[1c. Registrieren eines SPN für Zammad](/de/tutorials/sso-kerberos#_1c-"
 "registrieren-eines-spn-fur-zammad)\n"
-"  geschrieben hat, kopiert auf den Docker-Host. Der `ktutil`-Schritt der "
-"Paket-Installation ist nicht nötig."
+"geschrieben hat, kopiert auf den Docker-Host. Der `ktutil`-Schritt der Paket-"
+"Installation ist nicht nötig."
 
 #. type: Title ####
 #: src/en/tutorials/sso-kerberos.md:578
@@ -42020,14 +42045,6 @@ msgstr ""
 
 #. type: Plain text
 #: src/en/tutorials/sso-kerberos.md:793
-#, fuzzy
-#| msgid ""
-#| "The **Trusted SSO Proxy IPs** setting in [Step 3](#step-3-enable-sso-in-"
-#| "zammad) then holds the address ranges from which users may sign in via "
-#| "SSO, typically your intranet. A changed value applies after at most 15 "
-#| "seconds. Without the reverse proxy in `RAILS_TRUSTED_PROXIES`, Zammad "
-#| "takes a container's address as the client, and the setting would have to "
-#| "hold the stack's network range, which admits every container."
 msgid ""
 "The **Allowed SSO IP addresses** setting in [Step 3](#step-3-enable-sso-in-"
 "zammad) then holds the address ranges from which users may sign in via SSO, "
@@ -42036,34 +42053,31 @@ msgid ""
 "container's address as the client, and the setting would have to hold the "
 "stack's network range, which admits every container."
 msgstr ""
-"Die Einstellung **Vertrauenswürdige SSO-Proxy-IP-Adressen** in\n"
-"[Schritt 3](#schritt-3-aktivieren-sie-sso-in-zammad) enthält dann die "
-"Adressbereiche, von denen aus sich Benutzer per\n"
-"SSO anmelden dürfen, in der Regel Ihr Intranet. Ein geänderter Wert greift "
-"nach höchstens 15 Sekunden. Ohne den\n"
-"Reverse Proxy in `RAILS_TRUSTED_PROXIES` nimmt Zammad die Adresse eines "
-"Containers als Client, und die Einstellung\n"
-"müsste den Netzwerkbereich des Stacks enthalten, der jeden Container zulässt."
+"Die Einstellung **Erlaubte SSO-IP-Adressen** in [Schritt 3](#schritt-3-"
+"aktivieren-sie-sso-in-zammad) enthält dann die Adressbereiche, von denen aus "
+"sich Benutzer per SSO anmelden dürfen, in der Regel Ihr Intranet. Ein "
+"geänderter Wert greift nach höchstens 15 Sekunden. Ohne den Reverse Proxy in "
+"`RAILS_TRUSTED_PROXIES` nimmt Zammad die Adresse eines Containers als "
+"Client, und die Einstellung müsste den Netzwerkbereich des Stacks enthalten, "
+"der jeden Container zulässt."
 
 #. type: Fenced div block (warning)
 #: src/en/tutorials/sso-kerberos.md:794
-#, fuzzy, no-wrap
-#| msgid ""
-#| "The setting guards the way in through the reverse proxy only. Inside the stack's network, `zammad-railsserver`\n"
-#| "accepts an `X-Forwarded-User` header from any container, and a container can send the `X-Forwarded-For` header the\n"
-#| "check relies on along with it. Keep `zammad-railsserver` reachable only from the stack's own containers and the SSO\n"
-#| "container, and set the trusted IPs before you enable SSO.\n"
+#, no-wrap
 msgid ""
 "The setting guards the way in through the reverse proxy only. Inside the stack's network, `zammad-railsserver`\n"
 "accepts an `X-Forwarded-User` header from any container, and a container can send the `X-Forwarded-For` header the\n"
 "check relies on along with it. Keep `zammad-railsserver` reachable only from the stack's own containers and the SSO\n"
 "container, and set the allowed IP addresses before you enable SSO.\n"
 msgstr ""
-"Die Einstellung sichert nur den Weg über den Reverse Proxy ab. Innerhalb des Netzwerks des Stacks akzeptiert\n"
-"`zammad-railsserver` einen `X-Forwarded-User`-Header von jedem Container, und ein Container kann den\n"
-"`X-Forwarded-For`-Header, auf dem die Prüfung beruht, gleich mit senden. Halten Sie `zammad-railsserver` nur aus den\n"
-"eigenen Containern des Stacks und dem SSO-Container erreichbar und legen Sie die vertrauenswürdigen IPs fest, bevor\n"
-"Sie SSO aktivieren.\n"
+"Die Einstellung sichert nur den Weg über den Reverse Proxy ab. Innerhalb des "
+"Netzwerks des Stacks akzeptiert\n"
+"`zammad-railsserver` einen `X-Forwarded-User`-Header von jedem Container, "
+"und ein Container kann den\n"
+"`X-Forwarded-For`-Header, auf dem die Prüfung beruht, gleich mit senden. "
+"Halten Sie `zammad-railsserver` nur aus den\n"
+"eigenen Containern des Stacks und dem SSO-Container erreichbar und legen Sie "
+"die erlaubten IP-Adressen fest, bevor Sie SSO aktivieren.\n"
 
 #. type: Title ####
 #: src/en/tutorials/sso-kerberos.md:801
@@ -42221,17 +42235,17 @@ msgstr "Schritt 3: Aktivieren Sie SSO in Zammad"
 
 #. type: Plain text
 #: src/en/tutorials/sso-kerberos.md:860
-#, fuzzy, no-wrap
-#| msgid ""
-#| "Next, enable \"Authentication via SSO\" in Zammad's admin interface under\n"
-#| "_Settings > Security > Third-party Applications_\n"
+#, no-wrap
 msgid ""
 "Next, enable \"Authentication via SSO\" in Zammad's admin interface under\n"
 "_Settings > Security > Third-party Applications_. The section holds two more settings, which you save together with\n"
 "`Submit`:\n"
 msgstr ""
-"Als Nächstes aktivieren Sie \"Anmeldung über SSO\" im Admin Bereich unter\n"
-"_Einstellungen > Sicherheit > Anwendungen von Drittanbietern_.\n"
+"Als Nächstes aktivieren Sie \"Anmeldung über SSO\" in der "
+"Verwaltungsoberfläche von Zammad unter\n"
+"_Einstellungen > Sicherheit > Anwendungen von Drittanbietern_. Der Abschnitt "
+"enthält zwei weitere Einstellungen, die\n"
+"Sie zusammen mit `Übermitteln` speichern:\n"
 
 #. type: Plain text
 #: src/en/tutorials/sso-kerberos.md:867
@@ -42244,6 +42258,18 @@ msgid ""
 "  In the package installation, browsers connect to Apache directly. For the Docker stack,\n"
 "  [Trusted proxies](#trusted-proxies) explains which proxy has to be trusted and which addresses belong in the list.\n"
 msgstr ""
+"Erlaubte SSO-IP-Adressen\n"
+": Die IP-Adressen oder CIDR-Bereiche, von denen aus die Anmeldung per SSO "
+"erlaubt ist, in der Regel Ihr Intranet.\n"
+"  Zammad gleicht sie mit der Client-Adresse ab, die es für die Anfrage "
+"ermittelt: der Adresse des Browsers der\n"
+"  Benutzer, sofern jeder Proxy vor dem authentifizierenden Webserver ein "
+"vertrauenswürdiger Proxy ist, andernfalls der\n"
+"  Adresse des nicht vertrauenswürdigen Proxy, der Zammad am nächsten liegt. "
+"In der Paketinstallation verbinden sich\n"
+"  Browser direkt mit Apache. Beim Docker-Stack erklärt [Vertrauenswürdige "
+"Proxies](#vertrauenswurdige-proxies), welchem Proxy vertraut werden muss und "
+"welche Adressen in die Liste gehören.\n"
 
 #. type: Plain text
 #: src/en/tutorials/sso-kerberos.md:871
@@ -42253,6 +42279,12 @@ msgid ""
 "  any other way. By default, the list is empty and Zammad accepts SSO logins from any address. Fill it in before you\n"
 "  enable SSO, otherwise the section shows a warning.\n"
 msgstr ""
+"  Die Liste gilt nur für Anfragen, die den authentifizierenden Webserver "
+"passieren; stellen Sie daher sicher, dass\n"
+"  `/auth/sso` auf keinem anderen Weg erreichbar ist. Standardmäßig ist die "
+"Liste leer und Zammad akzeptiert\n"
+"  SSO-Anmeldungen von jeder Adresse. Füllen Sie sie aus, bevor Sie SSO "
+"aktivieren, andernfalls zeigt der Abschnitt eine Warnung an.\n"
 
 #. type: Plain text
 #: src/en/tutorials/sso-kerberos.md:877
@@ -42264,6 +42296,15 @@ msgid ""
 "  there and refuses the login if they contain different user names. Both setups in this guide set `X-Forwarded-User`,\n"
 "  so select `X-Forwarded-User header`.\n"
 msgstr ""
+"SSO-Anmeldequelle\n"
+": Die Quelle, aus der Zammad den Benutzernamen liest, siehe [Wie "
+"funktioniert das?](#wie-funktioniert-das). Zammad\n"
+"  ignoriert alle anderen Quellen. Der Standardwert `Any (REMOTE_USER, Remote-"
+"User, X-Forwarded-User)` prüft alle in der\n"
+"  dort genannten Reihenfolge und lehnt die Anmeldung ab, wenn sie "
+"unterschiedliche Benutzernamen enthalten. Beide\n"
+"  Setups in dieser Anleitung setzen `X-Forwarded-User`, wählen Sie daher `X-"
+"Forwarded-User-Header`.\n"
 
 #. type: Fenced div block (tip)
 #: src/en/tutorials/sso-kerberos.md:878
@@ -42679,13 +42720,6 @@ msgstr "SSO-Anfrage von einer nicht vertrauenswürdigen IP-Adresse, nach dem ern
 
 #. type: Plain text
 #: src/en/tutorials/sso-kerberos.md:1027
-#, fuzzy
-#| msgid ""
-#| "Zammad resolves the names in `RAILS_TRUSTED_PROXIES` when it starts, see "
-#| "[environment variables](/en/reference/environment-variables), so it still "
-#| "trusts the proxy's old address, sees the new one as the client and checks "
-#| "it against **Trusted SSO Proxy IPs**. Restart the services that trust the "
-#| "proxy: `docker compose restart zammad-railsserver zammad-websocket`."
 msgid ""
 "Zammad resolves the names in `RAILS_TRUSTED_PROXIES` when it starts, see "
 "[environment variables](/en/reference/environment-variables), so it still "
@@ -42693,11 +42727,10 @@ msgid ""
 "against **Allowed SSO IP addresses**. Restart the services that trust the "
 "proxy: `docker compose restart zammad-railsserver zammad-websocket`."
 msgstr ""
-"Zammad löst die Namen in `RAILS_TRUSTED_PROXIES` beim Start auf, siehe\n"
+"Zammad löst die Namen in `RAILS_TRUSTED_PROXIES` beim Start auf, siehe "
 "[Umgebungsvariablen](/de/reference/environment-variables), daher vertraut es "
-"weiterhin der alten Adresse des Proxy,\n"
-"sieht die neue als Client und prüft sie gegen die **Vertrauenswürdigen SSO-"
-"Proxy-IP-Adressen**. Starten Sie die\n"
+"weiterhin der alten Adresse des Proxy, sieht die neue als Client und prüft "
+"sie gegen die Einstellung **Erlaubte SSO-IP-Adressen**. Starten Sie die "
 "Dienste neu, die dem Proxy vertrauen: `docker compose restart zammad-"
 "railsserver zammad-websocket`."
 

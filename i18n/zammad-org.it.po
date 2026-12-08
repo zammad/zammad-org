@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-11-29 17:12+0000\n"
+"PO-Revision-Date: 2026-12-07 09:12+0000\n"
 "Last-Translator: albanobattistella <albanobattistella@gmail.com>\n"
 "Language-Team: Italian <https://translations.zammad.org/projects/"
 "documentations/zammad-org/it/>\n"
@@ -35663,10 +35663,9 @@ msgstr ""
 
 #. type: Title ##
 #: src/en/tutorials/custom-kb-url.md:12
-#, fuzzy, no-wrap
-#| msgid "Manage Zammad"
+#, no-wrap
 msgid "Configure Zammad"
-msgstr "Gestisci Zammad"
+msgstr "Configurare Zammad"
 
 #. type: Bullet: '- '
 #: src/en/tutorials/custom-kb-url.md:19
@@ -36592,7 +36591,7 @@ msgstr ""
 #. type: Bullet: '- '
 #: src/en/tutorials/first-steps.md:75
 msgid "Add Text Modules"
-msgstr "Aggiungere Moduli di Testo"
+msgstr "Aggiungere moduli di testo"
 
 #. type: Bullet: '- '
 #: src/en/tutorials/first-steps.md:75
