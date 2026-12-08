@@ -13,9 +13,9 @@ external assistants and coding agents. See [#239](https://github.com/zammad/zamm
 
 ## Tools
 
-All tools only read, and every result carries the canonical URL to cite. Every tool takes `locale` (`en`, `de`, `sr`,
-`it`, `pt_BR`, `cs`; default `en`). Where the language has no answer, the tools fall back to English and mark it
-(`fallback: true`); pass `fallback: false` to prevent that.
+All tools only read, and every result carries the canonical URL to cite. Every tool takes `locale` (one of the
+languages in `locales.json` at the root of the repository; default `en`). Where the language has no answer, the tools
+fall back to English and mark it (`fallback: true`); pass `fallback: false` to prevent that.
 
 | Tool | Purpose |
 | --- | --- |
@@ -119,7 +119,7 @@ pnpm mcp:test       # RSpec and RuboCop
 ```
 
 `pnpm mcp:dev` reads the build output of the repository and searches the local Typesense with its dev key. The server
-refuses to start without build output; run `pnpm build:<language>` for every language it should answer in.
+refuses to start without build output; run `pnpm build <language>` for every language it should answer in.
 
 The specs in `spec/integration/` run against the build output of the repository and a Typesense with its index, as CI
 does after `pnpm build` (`test mcp` in GitLab, `build` in GitHub). They expect every language to be built and indexed.
@@ -141,6 +141,7 @@ cd mcp && MCP_INTEGRATION=1 TYPESENSE_SEARCH_KEY=local-dev-search-key bundle exe
 | `TYPESENSE_SEARCH_KEY` | | Search-only key, the same nginx uses (see `docker/README.md`). |
 | `AGENT_DATA_DIR` | `../agent-data` | Agent data of the build. |
 | `PAGES_DIR` | `../dist` | Built apps with the Markdown pages. |
+| `LOCALES_FILE` | `../locales.json` | Languages of the site, read once at start. |
 | `MCP_ALLOWED_HOSTS` | host of `SITE_URL` | `Host` headers accepted besides loopback (comma-separated), against DNS rebinding. |
 | `MCP_ALLOWED_ORIGINS` | `SITE_URL` | `Origin` headers accepted (comma-separated). |
 | `PUMA_THREADS`, `PORT` | `5`, `9292` | Puma. |

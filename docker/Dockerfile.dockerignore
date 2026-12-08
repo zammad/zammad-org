@@ -2,8 +2,9 @@
 *
 !dist
 !docker/nginx
-# search-init: the search documents of the build, the indexer and the search
-# client it shares with the site.
+# search-init: the search documents of the build, the indexer, the search
+# client it shares with the site and the languages of the site.
 !search-index
 !.vitepress/search
 !.vitepress/theme/search/typesense.mts
+!locales.json

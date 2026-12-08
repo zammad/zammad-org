@@ -13,21 +13,12 @@ import { writeAgentData } from './llms/agent-data.mts'
 import { checkLlmsTxt } from './llms/check.mts'
 import { indexPages, mainSidebar, renderToc, sidebarLinks, type Sidebar } from './llms/sidebar.mts'
 import { builtPagePath, extractSearchDocuments } from './search/extract.mts'
-import { supportedLocales } from './search/locales.mts'
+import { localeOf, supportedLocales } from './search/locales.mts'
 import { loadRelevance } from './search/relevance.mts'
 import { aliasName } from './search/schema.mts'
 
 // Avoids a `@types/node` dependency for reading the environment.
 const env: Record<string, string | undefined> = (globalThis as any).process?.env ?? {}
-
-const localeLabels: Record<string, string> = {
-  en: 'English',
-  de: 'Deutsch',
-  sr: 'српски',
-  it: 'Italiano',
-  pt_BR: 'Português (Brasil)',
-  cs: 'Čeština',
-}
 
 /*
  * Every locale is built as its own app with its own base path (`/<locale>/`),
@@ -373,7 +364,7 @@ export default defineConfig(
      * to link to the other apps explicitly, see .vitepress/theme/VPLangSwitcher.vue.
      */
     locales: {
-      root: { label: localeLabels[locale], ...localeConfigFile },
+      root: { label: localeOf(locale).label, ...localeConfigFile },
     },
     vite: {
       clearScreen: false,
@@ -404,7 +395,7 @@ export default defineConfig(
             details: [
               'Other languages:',
               '',
-              ...otherLocales.map((l) => `- [${localeLabels[l]}](${siteUrl}/${l}/llms.txt)`),
+              ...otherLocales.map((l) => `- [${localeOf(l).label}](${siteUrl}/${l}/llms.txt)`),
             ].join('\n'),
             /*
              * The table of contents follows the main sidebar, rendered here
@@ -474,7 +465,7 @@ export default defineConfig(
        * corresponding page exists. See theme/VPLangSwitcher.vue.
        */
       langLinks: supportedLocales.map((l) => ({
-        label: localeLabels[l],
+        label: localeOf(l).label,
         locale: l,
         link: `/${l}/`,
         current: l === locale,

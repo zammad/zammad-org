@@ -138,8 +138,8 @@ jobs:
     # po4a generates the content of the non-English locales.
     - run: sudo apt-get update && sudo apt-get install -y po4a
     - run: pnpm install --frozen-lockfile
-    # The language lists of the nginx config have to match the site's, see
-    # docker/check_nginx_locales.mts.
+    # The language lists of the nginx config have to match locales.json, see
+    # docker/nginx_locales.mts.
     - run: pnpm check:nginx
     # Builds every language into its own directory below dist/, and its search
     # documents into search-index/.

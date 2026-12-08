@@ -8,8 +8,8 @@ It contains the new documentation system which is based on Vitepress. Their docu
 
 - Clone this repository.
 - Install dependencies via `pnpm install --frozen-lockfile`.
-- Get the dev system running via `pnpm dev` and access it at `http://localhost:5173/en/`. This serves the English app; use `pnpm dev:de` to generate that language's content and serve it at `http://localhost:5173/de/`.
-- Every language is an app of its own and built into its own directory. `pnpm build` builds all of them into `dist/<language>/`, a single one can be built with e.g. `pnpm build:de`. Serve the build with `pnpm preview` at `http://localhost:4173/`. To build locally, the screenshots are required, see below.
+- Get the dev system running via `pnpm dev` and access it at `http://localhost:5173/en/`. This serves the English app; use `pnpm dev de` to generate that language's content and serve it at `http://localhost:5173/de/`.
+- Every language is an app of its own and built into its own directory. `pnpm build` builds all of them into `dist/<language>/`, one or several can be built with e.g. `pnpm build de`. Serve the build with `pnpm preview` at `http://localhost:4173/`. To build locally, the screenshots are required, see below.
 
 ## Search
 
@@ -63,6 +63,7 @@ Only the content in `src/en/` directory and child directories should be modified
 
 - `LOCALE=de pnpm i18n:locale` generates the content of a single language and everything that language's app needs. `pnpm i18n` does the same for all languages.
 - The content is generated automatically before the language is built, see `.gitlab/i18n_locale.sh`.
+- The languages of the site are listed in `locales.json`. To add one, see [Adding a language](.claude/agent_docs/translations.md#adding-a-language).
 - Please submit your translations via [Weblate](https://translations.zammad.org) and they will be automatically applied.
 
 ## Deployment

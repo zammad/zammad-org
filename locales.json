@@ -1,0 +1,24 @@
+{
+  "$comment": [
+    "Languages of the site, in the order of its language switcher. The one list of them: the build, the search, the",
+    "MCP server, the po4a configuration and the language lists of nginx are all derived from it. See 'Adding a",
+    "language' in .claude/agent_docs/translations.md for what else a new language needs.",
+    "code: the language of the app and of its PO file (xx or xx_YY), also its base path (/xx/).",
+    "label: the name of the language in that language, for the language switcher and llms.txt.",
+    "name: the name of the language in English, for the instructions and tool descriptions of the MCP server.",
+    "typesense: locale of the Typesense tokenizer and whether its stemmer is used, see .vitepress/search/schema.mts."
+  ],
+  "locales": [
+    { "code": "en", "label": "English", "name": "English", "typesense": { "locale": "en", "stem": true } },
+    { "code": "de", "label": "Deutsch", "name": "German", "typesense": { "locale": "de", "stem": true } },
+    { "code": "sr", "label": "српски", "name": "Serbian", "typesense": { "locale": "sr", "stem": true } },
+    { "code": "it", "label": "Italiano", "name": "Italian", "typesense": { "locale": "it", "stem": true } },
+    {
+      "code": "pt_BR",
+      "label": "Português (Brasil)",
+      "name": "Brazilian Portuguese",
+      "typesense": { "locale": "pt", "stem": true }
+    },
+    { "code": "cs", "label": "Čeština", "name": "Czech", "typesense": { "locale": "en", "stem": false } }
+  ]
+}

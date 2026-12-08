@@ -4,6 +4,18 @@ set -e
 
 echo "Updating .po4a.conf…"
 
+# The languages to translate into: every language of the site but English,
+# the source, from locales.json. Read through the module that validates it, and
+# assigned on a line of its own, so that `set -e` stops on a broken file before
+# .po4a.conf is touched.
+LANGS=$(node --input-type=module -e "
+  import { supportedLocales } from './.vitepress/search/locales.mts'
+  console.log(supportedLocales.filter((code) => code !== 'en').join(' '))
+")
+export LANGS
+
+perl -i -pe 's/^\[po4a_langs\].*/[po4a_langs] $ENV{LANGS}/' .po4a.conf
+
 # shellcheck disable=SC2155
 # LC_ALL=C keeps the generated order stable across environments (CI and local
 # shells sort differently for mixed upper/lower case paths).

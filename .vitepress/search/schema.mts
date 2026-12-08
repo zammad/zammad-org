@@ -7,6 +7,7 @@
  * section, so that a result always lands on an anchor the reader can see in
  * the outline. See https://github.com/zammad/zammad-org/issues/242.
  */
+import { localeOf } from './locales.mts'
 
 /**
  * Part of the site a page belongs to, derived from its path. Root-level pages
@@ -66,29 +67,16 @@ export function collectionPrefix(locale: string): string {
 }
 
 /**
- * Typesense locale of a site locale, and whether its stemmer is used.
+ * Typesense locale of a site locale, and whether its stemmer is used: the
+ * `typesense` entry of the language in `locales.json`.
  *
  * The Typesense locale decides tokenization as well: `en` is its default and
  * folds diacritics, so `přihlášení` is indexed as `prihlaseni`; the other
  * locales keep them. Czech has no stemmer, and is indexed with `en` without
  * stemming — the folding is what keeps its search usable without accents.
  */
-const typesenseLocales: Record<string, { locale: string; stem: boolean }> = {
-  en: { locale: 'en', stem: true },
-  de: { locale: 'de', stem: true },
-  it: { locale: 'it', stem: true },
-  pt_BR: { locale: 'pt', stem: true },
-  sr: { locale: 'sr', stem: true },
-  cs: { locale: 'en', stem: false },
-}
-
-/** Entry of `typesenseLocales`, which has to cover every site locale. */
 function typesenseLocaleOf(locale: string) {
-  const entry = typesenseLocales[locale]
-
-  if (!entry) throw new Error(`Search: no Typesense locale for "${locale}"`)
-
-  return entry
+  return localeOf(locale).typesense
 }
 
 /** Typesense locale of a site locale, e.g. `pt` for `pt_BR`. */

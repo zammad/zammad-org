@@ -227,8 +227,8 @@ build documentation:
       optional: true
   script:
     - pnpm install --frozen-lockfile
-    # The language lists of the nginx config have to match the site's, see
-    # docker/check_nginx_locales.mts.
+    # The language lists of the nginx config have to match locales.json, see
+    # docker/nginx_locales.mts.
     - pnpm check:nginx
     # Builds every language into its own directory below dist/, its search
     # documents into search-index/ and the data of the MCP server into

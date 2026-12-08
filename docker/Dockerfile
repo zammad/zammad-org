@@ -15,6 +15,8 @@ WORKDIR /search
 COPY search-index/ search-index/
 COPY .vitepress/search/ .vitepress/search/
 COPY .vitepress/theme/search/typesense.mts .vitepress/theme/search/
+# The languages of the site, read by .vitepress/search/locales.mts.
+COPY locales.json ./
 
 USER node
 CMD ["node", ".vitepress/search/indexer.mts"]

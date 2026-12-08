@@ -38,6 +38,7 @@ COPY --from=gems /usr/local/bundle /usr/local/bundle
 WORKDIR /app
 COPY mcp/ ./
 COPY agent-data/ ./content/agent-data/
+COPY locales.json ./content/locales.json
 COPY --from=pages /pages/ ./content/pages/
 
 ENV BUNDLE_DEPLOYMENT=1 \
@@ -45,6 +46,7 @@ ENV BUNDLE_DEPLOYMENT=1 \
   BUNDLE_WITHOUT=development:test \
   RACK_ENV=production \
   AGENT_DATA_DIR=/app/content/agent-data \
+  LOCALES_FILE=/app/content/locales.json \
   PAGES_DIR=/app/content/pages
 
 USER mcp

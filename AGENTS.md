@@ -19,7 +19,7 @@ behaves, update the README that describes it.
 | Before you work on | Read |
 | --- | --- |
 | Pages in `src/en/`, `src/fixtures/` or `src/public/`, a renamed page or heading, `.markdownlint*`, `.vale*` | [Writing documentation](.claude/agent_docs/writing_documentation.md) |
-| `i18n/`, `.po4a.conf`, the language YAML files, front matter keys, a list of languages | [Translations](.claude/agent_docs/translations.md) |
+| `i18n/`, `.po4a.conf`, the language YAML files, front matter keys, `locales.json` or a language | [Translations](.claude/agent_docs/translations.md) |
 | `.screenshots/`, a new or changed link to `/screenshots/generated/` | [Automatic screenshots](.claude/agent_docs/screenshots.md) |
 | `.vitepress/search/`, `.vitepress/theme/search/`, Typesense | [Search](.claude/agent_docs/search.md) |
 | `.vitepress/llms/`, the build hooks in `.vitepress/config.mts`, `mcp/` | [Agent access](.claude/agent_docs/agent_access.md) |
@@ -37,8 +37,8 @@ When you change a convention, change it in the topic that holds it. Each rule li
   `src/public/screenshots/generated/`, `.po4a.<language>.conf`. They are in `.gitignore` for that reason.
 - After a change to `src/en/` or to the language YAML files, run `pnpm i18n` and commit the regenerated
   `i18n/zammad-org.pot`, `.po4a.conf` and `.vitepress/*.en.yaml.json` together with your change.
-- The language list exists in several places that have to agree, see
-  [Adding a language](.claude/agent_docs/translations.md#adding-a-language).
+- The languages of the site are listed in `locales.json` only. Everything else reads that file or is written from
+  it, see [Adding a language](.claude/agent_docs/translations.md#adding-a-language).
 - Do not bump dependency versions on the side. Renovate does that, one merge request per update.
 - No secrets in the repository. The keys in `docker/.env` and in the CI files are made up for local and throwaway
   containers; production keys exist only on the web host.
@@ -68,6 +68,7 @@ selected by `BUILD_LOCALE`. `pnpm build` runs them one after another.
 | Path | What it is |
 | --- | --- |
 | `src/en/` | The documentation, in English. The only content you edit. |
+| `locales.json` | The languages of the site, see [Adding a language](.claude/agent_docs/translations.md#adding-a-language). |
 | `src/fixtures/` | JSON examples that pages include as code snippets (REST API, GraphQL, Elasticsearch). |
 | `src/public/` | Static files: `assets/`, and `screenshots/` with the hand-made screenshots. |
 | `i18n/` | Translation catalog (`zammad-org.pot`) and the PO files of Weblate. |
@@ -92,15 +93,15 @@ access to the Docker engine of the host. Install the dependencies with `pnpm ins
 
 | Command | Purpose |
 | --- | --- |
-| `pnpm dev` | English dev server at `http://localhost:5173/en/`. `pnpm dev:de` and so on for other languages. |
-| `pnpm build:en` | Build one language into `dist/en/`. Fastest complete check of a change, see the note below. |
+| `pnpm dev` | English dev server at `http://localhost:5173/en/`. `pnpm dev de` and so on for other languages. |
+| `pnpm build en` | Build one language into `dist/en/`. Fastest complete check of a change, see the note below. |
 | `pnpm build` | Build all languages. Slow, CI does it on every pipeline. |
 | `pnpm preview` | Serve `dist/` as plain files at `http://localhost:4173/`, without redirects and search. |
 | `pnpm lint`, `pnpm lint:fix` | markdownlint on `src/en/**/*.md` (Docker). |
 | `pnpm vale` | Vale prose linting on `src/en/` (Docker). |
-| `pnpm i18n` | Update `.po4a.conf`, the catalog and the YAML JSON files; generate all languages. |
+| `pnpm i18n` | Update `.po4a.conf`, the catalog, the YAML JSON files and the languages of nginx; generate all languages. |
 | `LOCALE=de pnpm i18n:locale` | Generate the content of one language. |
-| `pnpm check:nginx` | Check the language lists of the nginx configuration against the site's list. |
+| `pnpm check:nginx` | Check the language lists of the nginx configuration against `locales.json`. |
 | `pnpm search:*` | Local Typesense, indexing and checks, see [Search](.claude/agent_docs/search.md#trying-it-locally). |
 | `pnpm screenshots:*` | Zammad stack and screenshots, see [Running it](.claude/agent_docs/screenshots.md#running-it). |
 | `pnpm mcp:install`, `pnpm mcp:dev`, `pnpm mcp:test` | MCP server: gems, local server, RSpec and RuboCop. |
@@ -137,8 +138,8 @@ markdownlint without Docker first and say that Vale did not run.
 
 Before you hand over a change, run what matches it:
 
-- Content: `pnpm lint`, `pnpm vale`, `pnpm i18n`, `pnpm build:en`.
-- Search or `llms.txt` code: `pnpm build:en`, then `pnpm search:dev`, and `pnpm mcp:test`.
+- Content: `pnpm lint`, `pnpm vale`, `pnpm i18n`, `pnpm build en`.
+- Search or `llms.txt` code: `pnpm build en`, then `pnpm search:dev`, and `pnpm mcp:test`.
 - Screenshot specs: `pnpm screenshots:build`, or at least the changed spec, against a fresh stack.
 - MCP server: `pnpm mcp:test`.
 - Languages or nginx: `pnpm check:nginx`.

@@ -19,22 +19,16 @@ dist
 .screenshots/playwright-report
 src/public/screenshots/generated
 
-# Content generated from the PO files by `pnpm i18n` / `pnpm i18n:locale`.
-src/de
-src/it
-src/sr
-src/pt_BR
-src/cs
-.vitepress/config.de.yaml*
-.vitepress/config.it.yaml*
-.vitepress/config.sr.yaml*
-.vitepress/config.pt_BR.yaml*
-.vitepress/config.cs.yaml*
-.vitepress/search.de.yaml*
-.vitepress/search.it.yaml*
-.vitepress/search.sr.yaml*
-.vitepress/search.pt_BR.yaml*
-.vitepress/search.cs.yaml*
+# Content generated from the PO files by `pnpm i18n` / `pnpm i18n:locale`, for
+# every language but English. Patterns of the language codes (`xx`, `xx_YY`,
+# see locales.json) rather than a list, so that a new language needs no entry.
+/src/[a-z][a-z]/
+/src/[a-z][a-z]_[A-Z][A-Z]/
+!/src/en/
+/.vitepress/config.*.yaml*
+/.vitepress/search.*.yaml*
+!/.vitepress/config.en.yaml*
+!/.vitepress/search.en.yaml*
 .po4a.*.conf
 
 # Vale sync cache (created by `vale sync` if packages are added later).

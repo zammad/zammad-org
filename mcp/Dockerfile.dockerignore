@@ -1,6 +1,7 @@
 # Build context is the repository root; only send what the image needs.
 *
 !agent-data
+!locales.json
 !dist
 !mcp
 mcp/spec

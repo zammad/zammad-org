@@ -37,11 +37,11 @@ In production, the `search-init` container does this on every deploy, with the d
 site. The indexer and everything it imports run there with nothing but Node: no npm packages, only TypeScript
 syntax that Node can strip, and imports with their `.mts` extension.
 
-The image holds only `search-index/`, `.vitepress/search/` and `.vitepress/theme/search/typesense.mts`. A file that
-the indexer imports from anywhere else has to be added to both `docker/Dockerfile` and
-`docker/Dockerfile.dockerignore`. Nothing in CI catches a missing one: the search checks run from the checkout, the
-image is built but not run, and the deploy does not wait for `search-init`. The live search would then silently
-stay on its previous index.
+The image holds only `search-index/`, `.vitepress/search/`, `.vitepress/theme/search/typesense.mts` and
+`locales.json` (read by `.vitepress/search/locales.mts`). A file that the indexer imports or reads from anywhere else
+has to be added to both `docker/Dockerfile` and `docker/Dockerfile.dockerignore`. Nothing in CI catches a missing
+one: the search checks run from the checkout, the image is built but not run, and the deploy does not wait for
+`search-init`. The live search would then silently stay on its previous index.
 
 ## Relevance settings
 

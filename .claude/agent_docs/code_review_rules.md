@@ -35,7 +35,7 @@ file it is named with.
 | `src/fixtures/`, `src/public/`, image links | "Links, snippets and images" in `writing_documentation.md` |
 | `.markdownlint*`, `.vale*` | "Linting" in `writing_documentation.md` |
 | `i18n/`, `.po4a.conf`, `.vitepress/*.en.yaml`, front matter keys | `translations.md` |
-| A list of languages, anywhere | "Adding a language" in `translations.md` |
+| `locales.json`, a list of languages anywhere else | "Adding a language" in `translations.md` |
 | `.screenshots/`, links to `/screenshots/generated/` | `screenshots.md`, "Automatic Screenshots" in `README.md` |
 | `.vitepress/search/`, `.vitepress/theme/search/`, `relevance/*.json` | `search.md`, "Search" in `README.md` |
 | `.vitepress/llms/`, the build hooks in `.vitepress/config.mts` | "Build output for agents" in `agent_access.md`, "Agents (`llms.txt`, MCP)" in `README.md` |
@@ -430,11 +430,11 @@ The conventions live in the files routed in Step 1. Read those rather than revie
 Playwright or Rack practice from memory. Beyond them, the recurring concerns worth checking:
 
 - **Places that have to stay in step.** Several values exist more than once, and nothing fails when only one
-  changes. Grep for the others before accepting a change to: a list of languages (see "Adding a language" in
-  `translations.md`), the search request (`typesense.mts` and `QUERY` in `mcp/lib/zammad_docs_mcp/search.rb`), the
-  sections (`searchSections` and `Search::SECTIONS`), the Typesense version (three files), the Ruby version (three
-  files), the rules of `screenshots` and `screenshots:reuse`, and a check that the GitLab pipeline and the GitHub
-  workflow both run.
+  changes. Grep for the others before accepting a change to: a list of languages outside `locales.json` (see
+  "Adding a language" in `translations.md`), the search request (`typesense.mts` and `QUERY` in
+  `mcp/lib/zammad_docs_mcp/search.rb`), the sections (`searchSections` and `Search::SECTIONS`), the Typesense
+  version (three files), the Ruby version (three files), the rules of `screenshots` and `screenshots:reuse`, and a
+  check that the GitLab pipeline and the GitHub workflow both run.
 - **Loud failures.** The build, the indexer and the checks stop on purpose rather than produce less: a page
   without h1, a pin to an unknown URL, a language without search documents, a sidebar entry missing from
   `llms.txt`. Flag a change that turns such a stop into a skip, a default or a warning.

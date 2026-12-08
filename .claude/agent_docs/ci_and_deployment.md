@@ -7,7 +7,8 @@
 - nginx does what the static apps cannot: language detection and redirects, collapsing links that carry a language
   prefix, error pages per language, the search proxy, the proxy to `/mcp`, rate limits and security headers.
 - nginx cannot use a variable in a `location` pattern, so `default.conf` spells the languages out in three places.
-  `pnpm check:nginx` keeps them in step with `.vitepress/search/locales.mts`.
+  `pnpm i18n` writes them from `locales.json` (`docker/nginx_locales.mts`), and `pnpm check:nginx` fails when they
+  are out of date.
 - Every merge to `develop` builds the images and deploys them. The nightly pipeline does not deploy.
 - To test the stack locally, follow "Test Locally" in `docker/README.md`.
 
