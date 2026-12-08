@@ -38,6 +38,21 @@ test.describe('ticket sidebar', () => {
     await expect(replyForm(page)).toBeVisible()
   }
 
+  // The desktop view scrolls the content container, not the window:
+  // window.scrollY stays 0 whether or not the article list is at its top. Walk
+  // up from the first article to the element that scrolls the list.
+  const articleScrollTop = (page) =>
+    page.evaluate(() => {
+      const bubble = document.querySelector('[data-test-id^="article-bubble-container-"]')
+      for (let el = bubble; el && el !== document.body; el = el.parentElement) {
+        const { overflowY } = getComputedStyle(el)
+        if ((overflowY === 'auto' || overflowY === 'scroll') && el.scrollHeight > el.clientHeight) {
+          return Math.round(el.scrollTop)
+        }
+      }
+      return null
+    })
+
   test('ticket sidebar', async ({ page }) => {
     await page.goto('/desktop/tickets/6')
     const sidebar = page.locator('#ticketSidebar')
@@ -122,10 +137,20 @@ test.describe('ticket sidebar', () => {
       'style',
       /height: 460px/,
     )
-    await page.locator('[aria-label="Scroll to start"]').click({ force: true })
-    await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(0)
-    // The floating toolbar has its real buttons, not a skeleton.
-    await expect(page.locator('[aria-label="Scroll to end"]')).toBeVisible()
+    // Pinning removes the sticky toolbar of the unpinned view, so the reply
+    // panel's own toolbar is the one above the article list.
+    const toolbar = page.locator('[role="complementary"] [role="toolbar"]')
+    const scrollToStart = toolbar.locator('button[aria-label="Scroll to start"]')
+    const scrollToEnd = toolbar.locator('button[aria-label="Scroll to end"]')
+    // A click that lands while the panel is still settling does nothing, and
+    // the button it would remove only disappears once the top of the list is
+    // reached (IntersectionObserver, a few hundred milliseconds later). Retry
+    // the click until the toolbar offers the way back down.
+    await expect(async () => {
+      if (await scrollToStart.count()) await scrollToStart.click({ timeout: 2_000 })
+      await expect(scrollToEnd).toBeVisible({ timeout: 2_000 })
+    }).toPass({ timeout: 30_000 })
+    await expect.poll(() => articleScrollTop(page)).toBe(0)
     await expect(page.locator('main [aria-busy="true"]')).toHaveCount(0)
     await highlight(page.locator('button[aria-label="Unpin this panel"]'))
     await screenshot(page, 'article-reply-pinned')
