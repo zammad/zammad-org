@@ -381,7 +381,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/contribute.md:36 src/en/contribute/contribute.md:49
+#: src/en/contribute/contribute.md:36 src/en/contribute/contribute.md:51
 #, markdown-text
 msgid "Don't use it for production!"
 msgstr ""
@@ -405,7 +405,7 @@ msgstr ""
 #. type: Bullet: '- '
 #: src/en/contribute/contribute.md:43
 #, markdown-text
-msgid "This is the current stable release, e.g. Zammad 5.2."
+msgid "This is the current stable release, e.g. Zammad 7.3."
 msgstr ""
 
 #. type: Bullet: '- '
@@ -421,28 +421,38 @@ msgid "`stable-x.y`"
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/contribute.md:49
+#: src/en/contribute/contribute.md:51
 #, markdown-text
 msgid ""
-"These are the branches of old versions of Zammad like `stable-5.1` for "
-"Zammad 5.1."
+"These are the branches of old versions of Zammad like `stable-7.2` for "
+"Zammad 7.2."
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/contribute/contribute.md:49
+#: src/en/contribute/contribute.md:51
 #, markdown-text
-msgid "Bug fixes and security updates are not applied to these branches."
+msgid ""
+"The branch of the previous minor version receives security updates (see "
+"[Security "
+"Policy](https://github.com/zammad/zammad/blob/develop/SECURITY.md){target=_blank} "
+"for more details)."
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/contribute/contribute.md:51
+#, markdown-text
+msgid "Older branches receive neither bug fixes nor security updates."
 msgstr ""
 
 #. type: Yaml Front Matter Hash Value: hero actions text
-#: src/en/contribute/contribute.md:50 src/en/contribute/contribute.md:90
+#: src/en/contribute/contribute.md:52 src/en/contribute/contribute.md:92
 #: src/en/documentation/index.md:1 src/en/index.md:1
 #, markdown-text, no-wrap
 msgid "Documentation"
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:56
+#: src/en/contribute/contribute.md:58
 #, markdown-text
 msgid ""
 "The documentation you are reading is available on zammad.org and "
@@ -453,7 +463,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:60
+#: src/en/contribute/contribute.md:62
 #, markdown-text
 msgid ""
 "Open a new GitHub pull request at <https://github.com/zammad/zammad-org> "
@@ -463,13 +473,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/contribute/contribute.md:61
+#: src/en/contribute/contribute.md:63
 #, markdown-text, no-wrap
 msgid "Translation"
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:68
+#: src/en/contribute/contribute.md:70
 #, markdown-text
 msgid ""
 "If you want to help us with translation and improve the multi-language "
@@ -483,7 +493,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:73
+#: src/en/contribute/contribute.md:75
 #, markdown-text
 msgid ""
 "We will cover some basic steps in the following sections to get you started "
@@ -494,7 +504,7 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/contribute/contribute.md:74 src/en/contribute/style-guide.md:69
+#: src/en/contribute/contribute.md:76 src/en/contribute/style-guide.md:69
 #: src/en/documentation/use/basics/index.md:1
 #: src/en/documentation/use/guides/knowledge-base.md:13
 #: src/en/get-started/installation/package.md:68
@@ -504,7 +514,7 @@ msgid "Basics"
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:78
+#: src/en/contribute/contribute.md:80
 #, markdown-text, no-wrap
 msgid ""
 "The translation of **Zammad** and the translation of the **documentation** "
@@ -514,7 +524,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:80
+#: src/en/contribute/contribute.md:82
 #, markdown-text
 msgid ""
 "![Screenshot showing translation projects in Weblate and "
@@ -522,50 +532,50 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:82
+#: src/en/contribute/contribute.md:84
 #, markdown-text
 msgid "Structure of translation projects in Weblate:"
 msgstr ""
 
 #. type: Bullet: '  - '
-#: src/en/contribute/contribute.md:90
+#: src/en/contribute/contribute.md:92
 #, markdown-text
 msgid "New Documentation at next.zammad.org"
 msgstr ""
 
 #. type: Bullet: '  - '
-#: src/en/contribute/contribute.md:90
+#: src/en/contribute/contribute.md:92
 #, markdown-text
 msgid "New Documentation at zammad.org"
 msgstr ""
 
 #. type: Title ##
-#: src/en/contribute/contribute.md:90
+#: src/en/contribute/contribute.md:92
 #: src/en/reference/environment-variables.md:45
 #, markdown-text, no-wrap
 msgid "Zammad"
 msgstr ""
 
 #. type: Bullet: '  - '
-#: src/en/contribute/contribute.md:90
+#: src/en/contribute/contribute.md:92
 #, markdown-text
 msgid "Zammad (`develop`, development version)"
 msgstr ""
 
 #. type: Bullet: '  - '
-#: src/en/contribute/contribute.md:90
+#: src/en/contribute/contribute.md:92
 #, markdown-text
 msgid "Zammad (`stable` version)"
 msgstr ""
 
 #. type: Bullet: '  - '
-#: src/en/contribute/contribute.md:90
+#: src/en/contribute/contribute.md:92
 #, markdown-text
 msgid "Some more which aren't relevant here"
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:94
+#: src/en/contribute/contribute.md:96
 #, markdown-text
 msgid ""
 "Select a project (documentation or Zammad) and switch to the **Components** "
@@ -575,7 +585,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:96
+#: src/en/contribute/contribute.md:98
 #, markdown-text
 msgid ""
 "![Screenshot showing translation status of different languages for the user "
@@ -583,7 +593,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tip)
-#: src/en/contribute/contribute.md:97
+#: src/en/contribute/contribute.md:99
 #, no-wrap
 msgid ""
 "It should be no big difference which component/branch you choose to "
@@ -594,13 +604,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/contribute/contribute.md:103
+#: src/en/contribute/contribute.md:105
 #, markdown-text, no-wrap
 msgid "Translating"
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:107
+#: src/en/contribute/contribute.md:109
 #, markdown-text
 msgid ""
 "Now check the \"Unfinished\" column of your language and click on the number "
@@ -610,7 +620,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:109
+#: src/en/contribute/contribute.md:111
 #, markdown-text
 msgid ""
 "![Screenshot of Weblate translation user "
@@ -618,13 +628,13 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '1. '
-#: src/en/contribute/contribute.md:122
+#: src/en/contribute/contribute.md:124
 #, markdown-text
 msgid "**Breadcrumbs with path** to the current project, component and language"
 msgstr ""
 
 #. type: Bullet: '2. '
-#: src/en/contribute/contribute.md:122
+#: src/en/contribute/contribute.md:124
 #, markdown-text
 msgid ""
 "**Translation area** itself. You can find the source string at the top and "
@@ -632,7 +642,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '3. '
-#: src/en/contribute/contribute.md:122
+#: src/en/contribute/contribute.md:124
 #, markdown-text
 msgid ""
 "**Glossary**: when a string or parts of it is detected as being present in "
@@ -641,19 +651,19 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '4. '
-#: src/en/contribute/contribute.md:122
+#: src/en/contribute/contribute.md:124
 #, markdown-text
 msgid "**Some useful tabs**:"
 msgstr ""
 
 #. type: Bullet: '    - '
-#: src/en/contribute/contribute.md:122
+#: src/en/contribute/contribute.md:124
 #, markdown-text
 msgid "**Nearby strings**: shows you the context of the word or string"
 msgstr ""
 
 #. type: Bullet: '    - '
-#: src/en/contribute/contribute.md:122
+#: src/en/contribute/contribute.md:124
 #, markdown-text
 msgid ""
 "**Automatic suggestions**: here you can find automatic suggestions from "
@@ -664,7 +674,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '    - '
-#: src/en/contribute/contribute.md:122
+#: src/en/contribute/contribute.md:124
 #, markdown-text
 msgid ""
 "**Other languages**: here you see an list if and how the string is "
@@ -673,13 +683,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ###
-#: src/en/contribute/contribute.md:123
+#: src/en/contribute/contribute.md:125
 #, markdown-text, no-wrap
 msgid "Markup in strings"
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:130
+#: src/en/contribute/contribute.md:132
 #, markdown-text
 msgid ""
 "Find some examples for special source strings below with a badge indicating "
@@ -692,7 +702,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:134
+#: src/en/contribute/contribute.md:136
 #, markdown-text, no-wrap
 msgid ""
 "`%s created ticket |%s|` <Badge type=\"tip\" text=\"Zammad\" />\n"
@@ -702,7 +712,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:138
+#: src/en/contribute/contribute.md:140
 #, markdown-text, no-wrap
 msgid ""
 "`` `example-string` `` <Badge type=\"tip\" text=\"Documentation\" />\n"
@@ -713,7 +723,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:144
+#: src/en/contribute/contribute.md:146
 #, markdown-text, no-wrap
 msgid ""
 "`[example](/en/path/to/document-or-website)` <Badge type=\"tip\" "
@@ -729,7 +739,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:147
+#: src/en/contribute/contribute.md:149
 #, markdown-text, no-wrap
 msgid ""
 "`**example string**` <Badge type=\"tip\" text=\"Documentation\" />\n"
