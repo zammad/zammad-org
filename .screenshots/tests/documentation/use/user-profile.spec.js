@@ -36,6 +36,8 @@ test.describe('user profile screenshot', () => {
       await image.decode()
     })
     await page.waitForTimeout(250) // let the decoded avatar paint
+    // The keyboard shortcuts page also embeds this shot, so keep the
+    // Keyboard shortcuts entry of the menu visible.
     await screenshot(
       page,
       'avatar-menu',

@@ -120,7 +120,7 @@ want to paste the ticket number, use plain pasting via [[ctrl]] [[shift]] [[v]] 
 
 But wait, there is even a keyboard shortcut for that! Simply press [[.]] in the ticket detail view and the ticket number
 is copied to your clipboard. To include the ticket title as well, press [[.]] twice.
-Example: `Ticket#31004: Onboarding new colleague`.
+Example: `Ticket#31004: Onboarding new colleague`. A third press adds a link to the ticket.
 
 ## Simultaneous ticket processing
 

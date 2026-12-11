@@ -23,8 +23,8 @@ The menu contains the following entries:
 - **Link(s) to documentation**: depending on your roles you can see one or more documentation links.
 - **Appearance**: switch between dark, light and automatic mode. The automatic mode displays Zammad according to your
   web browser's current preference.
-- **Keyboard shortcuts**: opens a popup with the available keyboard shortcuts. Alternatively, press [[?]] on your
-  keyboard to show it too.
+- **Keyboard shortcuts**: opens the [keyboard shortcut overview](keyboard-shortcuts) with all shortcuts available to
+  you. Alternatively, press [[?]] on your keyboard.
 - **Personal settings**: opens your personal settings where you can adjust your avatar, password, notification settings
   and much more. See the sections below.
 

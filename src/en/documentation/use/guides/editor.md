@@ -63,9 +63,13 @@ processing tools. Important shortcuts are:
 [[ctrl]] + [[b]]               | **Bold**
 [[ctrl]] + [[i]]               | _Italics_
 [[ctrl]] + [[u]]               | <u>Underline</u>
+[[ctrl]] + [[s]]               | ~~Strikethrough~~
 
-Have a look at the keyboard shortcuts in Zammad where you can find all shortcuts. Open it via the
-[avatar menu](/en/documentation/use/personal-settings#avatar-menu) in the bottom left corner or type [[?]].
+On macOS, use [[cmd]] instead of [[ctrl]].
+
+Have a look at the [keyboard shortcuts](../keyboard-shortcuts) page where you can find all shortcuts, including the ones
+for structure and clean-up. You can also open the overview in Zammad via the
+[avatar menu](/en/documentation/use/personal-settings#avatar-menu) in the bottom left corner or by typing [[?]].
 
 Have a look at the next section to use even more formatting via keyboard. Regardless if you are used to write Markdown
 or not, some of them might still be helpful in your daily work.

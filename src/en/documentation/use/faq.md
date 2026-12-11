@@ -66,7 +66,7 @@ different. If in doubt, you should ask your admin.
 
 Just use them! You can find an overview of the available shortcuts by pressing [[?]] on your keyboard or open the
 overview from the [avatar menu](personal-settings#avatar-menu) (click on your avatar in the bottom left corner and select
-**Keyboard shortcuts**).
+**Keyboard shortcuts**). See [Keyboard shortcuts](keyboard-shortcuts) for the full list.
 
 Some of them depend on the location you are or action you perform (e.g. being in the editor or in the ticket
 detail view).
@@ -75,8 +75,8 @@ detail view).
 
 You can switch between light, dark and automatic mode (tries to adapt to your browser) in the
 [avatar menu](personal-settings#avatar-menu). Open it by clicking your avatar in the bottom left corner and switch the toggle
-to the desired state or use the keyboard shortcut [[d]]. If no input field is activated, it cycles between the
-different modes.
+to the desired state or use the keyboard shortcut [[d]] instead. If no input field is activated, the shortcut switches
+between light and dark mode. Pressing it again returns to the appearance you had before.
 
 ## Personal settings
 

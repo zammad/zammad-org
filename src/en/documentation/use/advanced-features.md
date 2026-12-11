@@ -30,7 +30,8 @@ default is still set, otherwise it is labeled as the other options below). You h
 
 ::: tip
 If your situation differs from ticket to ticket, you can leave **Stay on tab** and use the keyboard shortcut
-[[shift]] [[c]] for changing the ticket state to closed and close the ticket tab.
+[[shift]] [[c]] to set the ticket to closed. With **Stay on tab**, the tab stays open. **Close tab** closes it on
+each update, **Close tab on ticket close** only when the ticket is set to closed.
 :::
 
 ## Text modules
