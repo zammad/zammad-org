@@ -50,11 +50,8 @@ search:
   - { locale: de, query: helm chart, expect: /de/get-started/installation/kubernetes.html, top: 1 }
   - { locale: de, query: reverse proxy, expect: "/de/get-started/installation/package.html#reverse-proxy", top: 1 }
   # German question, English term the German documentation does not use
-  # ("Tastenkombinationen"). The keyboard shortcuts page and the reworded
-  # shortcut sections that came with it are not translated yet, so the German
-  # index answers it from the German page. After the translation this falls
-  # back to /en/documentation/use/keyboard-shortcuts.html.
-  - { locale: de, query: shortcuts, expect: /de/documentation/use/keyboard-shortcuts.html, top: 1 }
+  # ("Tastaturkürzel"): answered from English, marked as such.
+  - { locale: de, query: shortcuts, expect: /en/documentation/use/keyboard-shortcuts.html, top: 1, fallback: true }
 
 pages:
   - { page: "https://next.zammad.org/en/documentation/use/guides/search.html#basic-search", locale: en, starts_with: "## Basic search" }
