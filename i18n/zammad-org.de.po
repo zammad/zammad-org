@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-08 05:41+0000\n"
+"PO-Revision-Date: 2026-12-11 08:05+0000\n"
 "Last-Translator: Ralf Schmid <rsc@zammad.com>\n"
 "Language-Team: German <https://translations.zammad.org/projects/"
 "documentations/zammad-org/de/>\n"
@@ -383,7 +383,7 @@ msgstr ""
 "Hauptversion (dieser wird zum neuen `stable`-Branch)."
 
 #. type: Bullet: '- '
-#: src/en/contribute/contribute.md:36 src/en/contribute/contribute.md:49
+#: src/en/contribute/contribute.md:36 src/en/contribute/contribute.md:51
 msgid "Don't use it for production!"
 msgstr "Verwenden Sie diesen nicht für den Produktiv-Betrieb!"
 
@@ -407,8 +407,8 @@ msgstr "`stable`"
 
 #. type: Bullet: '- '
 #: src/en/contribute/contribute.md:43
-msgid "This is the current stable release, e.g. Zammad 5.2."
-msgstr "Dies ist die aktuelle stabile Version, z.B. Zammad 5.2."
+msgid "This is the current stable release, e.g. Zammad 7.3."
+msgstr "Dies ist die aktuelle stabile Version, z.B. Zammad 7.3."
 
 #. type: Bullet: '- '
 #: src/en/contribute/contribute.md:43
@@ -422,30 +422,41 @@ msgid "`stable-x.y`"
 msgstr "`stable-x.y`"
 
 #. type: Bullet: '- '
-#: src/en/contribute/contribute.md:49
+#: src/en/contribute/contribute.md:51
 msgid ""
-"These are the branches of old versions of Zammad like `stable-5.1` for "
-"Zammad 5.1."
+"These are the branches of old versions of Zammad like `stable-7.2` for "
+"Zammad 7.2."
 msgstr ""
-"Dies sind Branches von alten Versionen von Zammad wie `stable-5.1` für "
-"Zammad 5.1."
+"Dies sind Branches von alten Versionen von Zammad wie `stable-7.2` für "
+"Zammad 7.2."
 
 #. type: Bullet: '- '
-#: src/en/contribute/contribute.md:49
-msgid "Bug fixes and security updates are not applied to these branches."
+#: src/en/contribute/contribute.md:51
+msgid ""
+"The branch of the previous minor version receives security updates (see "
+"[Security Policy](https://github.com/zammad/zammad/blob/develop/SECURITY.md)"
+"{target=_blank} for more details)."
 msgstr ""
-"Fehlerbehebungen und Sicherheitsaktualisierungen werden nicht auf diese "
-"Branches angewendet."
+"Dieser Branch der vorherigen Unterversion erhält Sicherheitsaktualisierungen "
+"(weitere Informationen unter [Security Policy](https://github.com/zammad/"
+"zammad/blob/develop/SECURITY.md){target=_blank})."
+
+#. type: Bullet: '- '
+#: src/en/contribute/contribute.md:51
+msgid "Older branches receive neither bug fixes nor security updates."
+msgstr ""
+"Ältere Branches erhalten weder Fehlerbehebungen noch "
+"Sicherheitsaktualisierungen."
 
 #. type: Yaml Front Matter Hash Value: hero actions text
-#: src/en/contribute/contribute.md:50 src/en/contribute/contribute.md:90
+#: src/en/contribute/contribute.md:52 src/en/contribute/contribute.md:92
 #: src/en/documentation/index.md:1 src/en/index.md:1
 #, no-wrap
 msgid "Documentation"
 msgstr "Dokumentation"
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:56
+#: src/en/contribute/contribute.md:58
 msgid ""
 "The documentation you are reading is available on zammad.org and "
 "next.zammad.org and is built with VitePress. The source files are written in "
@@ -461,7 +472,7 @@ msgstr ""
 "sprachspezifischen Ordnern (außer `/src/en/`)."
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:60
+#: src/en/contribute/contribute.md:62
 msgid ""
 "Open a new GitHub pull request at <https://github.com/zammad/zammad-org> "
 "(targeting the `develop` branch) with your changes and make sure to follow "
@@ -476,13 +487,13 @@ msgstr ""
 "zammad-org?tab=readme-ov-file#zammad-hub){target=_blank} des Repos."
 
 #. type: Title ##
-#: src/en/contribute/contribute.md:61
+#: src/en/contribute/contribute.md:63
 #, no-wrap
 msgid "Translation"
 msgstr "Übersetzung"
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:68
+#: src/en/contribute/contribute.md:70
 msgid ""
 "If you want to help us with translation and improve the multi-language "
 "support of Zammad or the documentation, you are welcome to contribute as "
@@ -502,7 +513,7 @@ msgstr ""
 "Konto anmelden!"
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:73
+#: src/en/contribute/contribute.md:75
 msgid ""
 "We will cover some basic steps in the following sections to get you started "
 "with translating. However, if you want to use some additional features of "
@@ -517,7 +528,7 @@ msgstr ""
 "latest/user/translating.html){target=_blank} ein guter Ausgangspunkt."
 
 #. type: Title ##
-#: src/en/contribute/contribute.md:74 src/en/contribute/style-guide.md:69
+#: src/en/contribute/contribute.md:76 src/en/contribute/style-guide.md:69
 #: src/en/documentation/use/basics/index.md:1
 #: src/en/documentation/use/guides/knowledge-base.md:13
 #: src/en/get-started/installation/package.md:68
@@ -527,7 +538,7 @@ msgid "Basics"
 msgstr "Grundlagen"
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:78
+#: src/en/contribute/contribute.md:80
 #, no-wrap
 msgid ""
 "The translation of **Zammad** and the translation of the **documentation** are split into different projects in Weblate.\n"
@@ -537,7 +548,7 @@ msgstr ""
 "Wenn Sie im oberen Menü auf _Projekte > Alle Projekte durchsuchen_ klicken, finden Sie eine Übersicht der Projekte:\n"
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:80
+#: src/en/contribute/contribute.md:82
 msgid ""
 "![Screenshot showing translation projects in Weblate and menu](/screenshots/"
 "contribute/weblate-overview-docs.png)"
@@ -546,44 +557,44 @@ msgstr ""
 "contribute/weblate-overview-docs.png)"
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:82
+#: src/en/contribute/contribute.md:84
 msgid "Structure of translation projects in Weblate:"
 msgstr "Struktur von Übersetzungsprojekten in Weblate:"
 
 #. type: Bullet: '  - '
-#: src/en/contribute/contribute.md:90
+#: src/en/contribute/contribute.md:92
 msgid "New Documentation at next.zammad.org"
 msgstr "Neue Dokumentation auf next.zammad.org"
 
 #. type: Bullet: '  - '
-#: src/en/contribute/contribute.md:90
+#: src/en/contribute/contribute.md:92
 msgid "New Documentation at zammad.org"
 msgstr "Neue Dokumentation auf zammad.org"
 
 #. type: Title ##
-#: src/en/contribute/contribute.md:90
+#: src/en/contribute/contribute.md:92
 #: src/en/reference/environment-variables.md:45
 #, no-wrap
 msgid "Zammad"
 msgstr "Zammad"
 
 #. type: Bullet: '  - '
-#: src/en/contribute/contribute.md:90
+#: src/en/contribute/contribute.md:92
 msgid "Zammad (`develop`, development version)"
 msgstr "Zammad (`develop`, Entwicklungsversion)"
 
 #. type: Bullet: '  - '
-#: src/en/contribute/contribute.md:90
+#: src/en/contribute/contribute.md:92
 msgid "Zammad (`stable` version)"
 msgstr "Zammad (`stable` Version)"
 
 #. type: Bullet: '  - '
-#: src/en/contribute/contribute.md:90
+#: src/en/contribute/contribute.md:92
 msgid "Some more which aren't relevant here"
 msgstr "Einige weitere, die hier nicht relevant sind"
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:94
+#: src/en/contribute/contribute.md:96
 msgid ""
 "Select a project (documentation or Zammad) and switch to the **Components** "
 "tab. Select the one you want to translate.  After that, you can see the "
@@ -596,7 +607,7 @@ msgstr ""
 "Sprachen sehen, wie zum Beispiel im folgenden Screenshot:"
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:96
+#: src/en/contribute/contribute.md:98
 msgid ""
 "![Screenshot showing translation status of different languages for the user "
 "documentation](/screenshots/contribute/weblate-project-overview.png)"
@@ -605,7 +616,7 @@ msgstr ""
 "Benutzer Dokumentation](/screenshots/contribute/weblate-project-overview.png)"
 
 #. type: Fenced div block (tip)
-#: src/en/contribute/contribute.md:97
+#: src/en/contribute/contribute.md:99
 #, no-wrap
 msgid ""
 "It should be no big difference which component/branch you choose to translate. When Weblate detects the same strings in\n"
@@ -617,13 +628,13 @@ msgstr ""
 "Version.\n"
 
 #. type: Title ###
-#: src/en/contribute/contribute.md:103
+#: src/en/contribute/contribute.md:105
 #, no-wrap
 msgid "Translating"
 msgstr "Übersetzen"
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:107
+#: src/en/contribute/contribute.md:109
 msgid ""
 "Now check the \"Unfinished\" column of your language and click on the number "
 "there. This opens the first untranslated string and, in theory, you can "
@@ -637,7 +648,7 @@ msgstr ""
 "Benutzeroberfläche von Weblate werfen:"
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:109
+#: src/en/contribute/contribute.md:111
 msgid ""
 "![Screenshot of Weblate translation user interface](/screenshots/contribute/"
 "weblate-ui.png)"
@@ -646,7 +657,7 @@ msgstr ""
 "ui.png)"
 
 #. type: Bullet: '1. '
-#: src/en/contribute/contribute.md:122
+#: src/en/contribute/contribute.md:124
 msgid ""
 "**Breadcrumbs with path** to the current project, component and language"
 msgstr ""
@@ -654,7 +665,7 @@ msgstr ""
 "Sprache"
 
 #. type: Bullet: '2. '
-#: src/en/contribute/contribute.md:122
+#: src/en/contribute/contribute.md:124
 msgid ""
 "**Translation area** itself. You can find the source string at the top and "
 "the field for your translation below."
@@ -663,7 +674,7 @@ msgstr ""
 "das Feld für Ihre Übersetzung darunter."
 
 #. type: Bullet: '3. '
-#: src/en/contribute/contribute.md:122
+#: src/en/contribute/contribute.md:124
 msgid ""
 "**Glossary**: when a string or parts of it is detected as being present in "
 "the glossary, you can find additional information there. It is also "
@@ -674,19 +685,19 @@ msgstr ""
 "Entsprechende begriffe werden auch in den Quell-Zeichenketten hervorgehoben."
 
 #. type: Bullet: '4. '
-#: src/en/contribute/contribute.md:122
+#: src/en/contribute/contribute.md:124
 msgid "**Some useful tabs**:"
 msgstr "**Weitere nützliche Tabs**:"
 
 #. type: Bullet: '    - '
-#: src/en/contribute/contribute.md:122
+#: src/en/contribute/contribute.md:124
 msgid "**Nearby strings**: shows you the context of the word or string"
 msgstr ""
 "**Benachbarte Zeichenketten**: zeigt Ihnen den Kontext des Wortes oder der "
 "Zeichenkette an"
 
 #. type: Bullet: '    - '
-#: src/en/contribute/contribute.md:122
+#: src/en/contribute/contribute.md:124
 msgid ""
 "**Automatic suggestions**: here you can find automatic suggestions from "
 "DeepL and suggestions from similar strings, which are already translated. "
@@ -702,7 +713,7 @@ msgstr ""
 "akzeptieren und automatisch zur nächsten Zeichenkette zu wechseln."
 
 #. type: Bullet: '    - '
-#: src/en/contribute/contribute.md:122
+#: src/en/contribute/contribute.md:124
 msgid ""
 "**Other languages**: here you see an list if and how the string is "
 "translated into other languages (could be useful for languages, which are "
@@ -713,13 +724,13 @@ msgstr ""
 "sehen (könnte für Sprachen nützlich sein, die ähnlich sind)."
 
 #. type: Title ###
-#: src/en/contribute/contribute.md:123
+#: src/en/contribute/contribute.md:125
 #, no-wrap
 msgid "Markup in strings"
 msgstr "Zeichenketten mit Auszeichnung"
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:130
+#: src/en/contribute/contribute.md:132
 msgid ""
 "Find some examples for special source strings below with a badge indicating "
 "where such a string can be found. Try to keep the (adjusted) markup and make "
@@ -739,7 +750,7 @@ msgstr ""
 "und die Verwendung der Markdown/VitePress-Funktionen finden."
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:134
+#: src/en/contribute/contribute.md:136
 #, no-wrap
 msgid ""
 "`%s created ticket |%s|` <Badge type=\"tip\" text=\"Zammad\" />\n"
@@ -751,7 +762,7 @@ msgstr ""
 "  Übersetzung enthalten sind. Die Position kann je nach Übersetzung variieren.\n"
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:138
+#: src/en/contribute/contribute.md:140
 #, no-wrap
 msgid ""
 "`` `example-string` `` <Badge type=\"tip\" text=\"Documentation\" />\n"
@@ -763,7 +774,7 @@ msgstr ""
 "  Auf jeden Fall muss ein Backtick (`` ` ``) vor und nach der Zeichenkette in Ihrer Übersetzung vorhanden sein.\n"
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:144
+#: src/en/contribute/contribute.md:146
 #, no-wrap
 msgid ""
 "`[example](/en/path/to/document-or-website)` <Badge type=\"tip\" text=\"Documentation\" />\n"
@@ -779,7 +790,7 @@ msgstr ""
 "  Sprachwechsel-Menü). Andernfalls kontaktieren Sie uns, wenn Sie Ihre Sprache aktivieren lassen wollen.\n"
 
 #. type: Plain text
-#: src/en/contribute/contribute.md:147
+#: src/en/contribute/contribute.md:149
 #, no-wrap
 msgid ""
 "`**example string**` <Badge type=\"tip\" text=\"Documentation\" />\n"
@@ -1079,8 +1090,8 @@ msgid ""
 "If available, use icons for important UI buttons like ::+:: and ::x:: (see "
 "[examples](#text-and-ui) below)."
 msgstr ""
-"Falls vorhanden, verwenden Sie Icons für wichtige UI-Buttons wie ::+:: und "
-"::x:: (siehe [Beispiele](#text-und-ui) unten)."
+"Falls vorhanden, verwenden Sie Icons für wichtige UI-Buttons wie ::+:: "
+"und ::x:: (siehe [Beispiele](#text-und-ui) unten)."
 
 #. type: Bullet: '- '
 #: src/en/contribute/style-guide.md:104
@@ -1890,26 +1901,26 @@ msgstr ""
 
 #. type: Plain text
 #: src/en/documentation/use/advanced-features.md:16
-#: src/en/documentation/use/advanced-features.md:41
-#: src/en/documentation/use/advanced-features.md:62
-#: src/en/documentation/use/advanced-features.md:77
-#: src/en/documentation/use/advanced-features.md:94
-#: src/en/documentation/use/advanced-features.md:109
-#: src/en/documentation/use/advanced-features.md:131
-#: src/en/documentation/use/advanced-features.md:169
-#: src/en/documentation/use/advanced-features.md:181
-#: src/en/documentation/use/advanced-features.md:201
-#: src/en/documentation/use/advanced-features.md:229
-#: src/en/documentation/use/advanced-features.md:293
-#: src/en/documentation/use/advanced-features.md:318
-#: src/en/documentation/use/advanced-features.md:335
-#: src/en/documentation/use/advanced-features.md:354
-#: src/en/documentation/use/advanced-features.md:372
-#: src/en/documentation/use/advanced-features.md:402
-#: src/en/documentation/use/advanced-features.md:422
-#: src/en/documentation/use/advanced-features.md:442
-#: src/en/documentation/use/advanced-features.md:460
-#: src/en/documentation/use/advanced-features.md:489
+#: src/en/documentation/use/advanced-features.md:42
+#: src/en/documentation/use/advanced-features.md:63
+#: src/en/documentation/use/advanced-features.md:78
+#: src/en/documentation/use/advanced-features.md:95
+#: src/en/documentation/use/advanced-features.md:110
+#: src/en/documentation/use/advanced-features.md:132
+#: src/en/documentation/use/advanced-features.md:170
+#: src/en/documentation/use/advanced-features.md:182
+#: src/en/documentation/use/advanced-features.md:202
+#: src/en/documentation/use/advanced-features.md:230
+#: src/en/documentation/use/advanced-features.md:294
+#: src/en/documentation/use/advanced-features.md:319
+#: src/en/documentation/use/advanced-features.md:336
+#: src/en/documentation/use/advanced-features.md:355
+#: src/en/documentation/use/advanced-features.md:373
+#: src/en/documentation/use/advanced-features.md:403
+#: src/en/documentation/use/advanced-features.md:423
+#: src/en/documentation/use/advanced-features.md:443
+#: src/en/documentation/use/advanced-features.md:461
+#: src/en/documentation/use/advanced-features.md:490
 #, no-wrap
 msgid "**Why?**\n"
 msgstr "**Warum?**\n"
@@ -1928,26 +1939,26 @@ msgstr ""
 
 #. type: Plain text
 #: src/en/documentation/use/advanced-features.md:21
-#: src/en/documentation/use/advanced-features.md:50
-#: src/en/documentation/use/advanced-features.md:67
-#: src/en/documentation/use/advanced-features.md:82
-#: src/en/documentation/use/advanced-features.md:99
-#: src/en/documentation/use/advanced-features.md:116
-#: src/en/documentation/use/advanced-features.md:138
-#: src/en/documentation/use/advanced-features.md:174
-#: src/en/documentation/use/advanced-features.md:189
-#: src/en/documentation/use/advanced-features.md:207
-#: src/en/documentation/use/advanced-features.md:233
-#: src/en/documentation/use/advanced-features.md:301
-#: src/en/documentation/use/advanced-features.md:323
-#: src/en/documentation/use/advanced-features.md:340
-#: src/en/documentation/use/advanced-features.md:360
-#: src/en/documentation/use/advanced-features.md:378
-#: src/en/documentation/use/advanced-features.md:407
-#: src/en/documentation/use/advanced-features.md:433
-#: src/en/documentation/use/advanced-features.md:453
-#: src/en/documentation/use/advanced-features.md:466
-#: src/en/documentation/use/advanced-features.md:495
+#: src/en/documentation/use/advanced-features.md:51
+#: src/en/documentation/use/advanced-features.md:68
+#: src/en/documentation/use/advanced-features.md:83
+#: src/en/documentation/use/advanced-features.md:100
+#: src/en/documentation/use/advanced-features.md:117
+#: src/en/documentation/use/advanced-features.md:139
+#: src/en/documentation/use/advanced-features.md:175
+#: src/en/documentation/use/advanced-features.md:190
+#: src/en/documentation/use/advanced-features.md:208
+#: src/en/documentation/use/advanced-features.md:234
+#: src/en/documentation/use/advanced-features.md:302
+#: src/en/documentation/use/advanced-features.md:324
+#: src/en/documentation/use/advanced-features.md:341
+#: src/en/documentation/use/advanced-features.md:361
+#: src/en/documentation/use/advanced-features.md:379
+#: src/en/documentation/use/advanced-features.md:408
+#: src/en/documentation/use/advanced-features.md:434
+#: src/en/documentation/use/advanced-features.md:454
+#: src/en/documentation/use/advanced-features.md:467
+#: src/en/documentation/use/advanced-features.md:496
 #, no-wrap
 msgid "**How?**\n"
 msgstr "**Wie?**\n"
@@ -2001,19 +2012,25 @@ msgstr ""
 #, no-wrap
 msgid ""
 "If your situation differs from ticket to ticket, you can leave **Stay on tab** and use the keyboard shortcut\n"
-"[[shift]] [[c]] for changing the ticket state to closed and close the ticket tab.\n"
+"[[shift]] [[c]] to set the ticket to closed. With **Stay on tab**, the tab stays open. **Close tab** closes it on\n"
+"each update, **Close tab on ticket close** only when the ticket is set to closed.\n"
 msgstr ""
-"Wenn sich Ihre Situation von Ticket zu Ticket unterscheidet, können Sie **Tab beibehalten** lassen und die Tastenkombination\n"
-"[[shift]] [[c]] verwenden, um den Status des Tickets auf geschlossen zu setzen und den Tab des Tickets zu schließen.\n"
+"Wenn sich Ihre Situation von Ticket zu Ticket unterscheidet, können Sie "
+"**Tab beibehalten** ausgewählt lassen und\n"
+"die Tastenkombination [[shift]] [[c]] verwenden, um das Ticket auf "
+"geschlossen zu setzen. Mit **Tab beibehalten**\n"
+"bleibt der Tab geöffnet. **Tab schließen** schließt ihn bei jeder "
+"Aktualisierung, **Tab schließen nach Ticket-Schließung** nur, wenn das "
+"Ticket auf geschlossen gesetzt wird.\n"
 
 #. type: Title ##
-#: src/en/documentation/use/advanced-features.md:36
+#: src/en/documentation/use/advanced-features.md:37
 #, no-wrap
 msgid "Text modules"
 msgstr "Textbausteine"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:39
+#: src/en/documentation/use/advanced-features.md:40
 msgid ""
 "![Screenshot shows text modules feature](/screenshots/generated/"
 "documentation/use/advanced-features/ticket-article-text-template.png)"
@@ -2022,7 +2039,7 @@ msgstr ""
 "documentation/use/advanced-features/ticket-article-text-template.png)"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:45
+#: src/en/documentation/use/advanced-features.md:46
 msgid ""
 "If you have to answer the same question again and again, ask your Zammad "
 "admin to create such a text module for you.  They can even include variables "
@@ -2036,12 +2053,12 @@ msgstr ""
 "Die Verwendung von Textbausteinen hat Vorteile wie:"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:48
+#: src/en/documentation/use/advanced-features.md:49
 msgid "You save time while answering tickets"
 msgstr "Sie sparen Zeit bei der Beantwortung von Tickets"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:48
+#: src/en/documentation/use/advanced-features.md:49
 msgid ""
 "Answers from you and your colleagues are aligned because you use the same "
 "text for answers"
@@ -2050,7 +2067,7 @@ msgstr ""
 "Sie denselben Text für die Antworten verwenden"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:53
+#: src/en/documentation/use/advanced-features.md:54
 msgid ""
 "Use the button in the toolbar of the editor or simply write [[:]][[:]] in "
 "the editor. Both ways let you search for the desired text module by typing "
@@ -2062,7 +2079,7 @@ msgstr ""
 "Wörter des Textes oder Schlüsselwörter des Textbausteins eingeben."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:56
+#: src/en/documentation/use/advanced-features.md:57
 msgid ""
 "You can pick one by clicking on it or by using the up and down arrows "
 "followed by [[enter]] on your keyboard. There are some text modules in "
@@ -2073,13 +2090,13 @@ msgstr ""
 "gibt einige Textbausteine in Zammad, die standardmäßig mitgeliefert werden."
 
 #. type: Title ##
-#: src/en/documentation/use/advanced-features.md:57
+#: src/en/documentation/use/advanced-features.md:58
 #, no-wrap
 msgid "Insert knowledge base article"
 msgstr "Knowledge Base Artikel einfügen"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:60
+#: src/en/documentation/use/advanced-features.md:61
 msgid ""
 "![Screenshot shows inserting knowledge base article](/screenshots/generated/"
 "documentation/use/advanced-features/ticket-article-insert-kba.png)"
@@ -2088,7 +2105,7 @@ msgstr ""
 "generated/documentation/use/advanced-features/ticket-article-insert-kba.png)"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:65
+#: src/en/documentation/use/advanced-features.md:66
 msgid ""
 "If you often have the same or very similar customer requests about an issue "
 "of which a knowledge base article exists.  This saves you time because you "
@@ -2100,7 +2117,7 @@ msgstr ""
 "einfügen müssen."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:71
+#: src/en/documentation/use/advanced-features.md:72
 msgid ""
 "Use the button in the toolbar of the editor or simply write [[?]][[?]] in "
 "the editor. Both ways let you search for the desired knowledge base article "
@@ -2116,13 +2133,13 @@ msgstr ""
 "knowledge-base)."
 
 #. type: Title ##
-#: src/en/documentation/use/advanced-features.md:72
+#: src/en/documentation/use/advanced-features.md:73
 #, no-wrap
 msgid "Mention a user"
 msgstr "Einen Benutzer erwähnen"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:75
+#: src/en/documentation/use/advanced-features.md:76
 msgid ""
 "![Screenshot shows mentioning a user](/screenshots/generated/documentation/"
 "use/advanced-features/ticket-article-mention.png)"
@@ -2131,7 +2148,7 @@ msgstr ""
 "documentation/use/advanced-features/ticket-article-mention.png)"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:80
+#: src/en/documentation/use/advanced-features.md:81
 msgid ""
 "Ask or request information from your colleagues or mention them in important "
 "tickets so they receive notifications for ticket updates and are "
@@ -2142,7 +2159,7 @@ msgstr ""
 "und dieses Ticket abonnieren."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:85
+#: src/en/documentation/use/advanced-features.md:86
 msgid ""
 "While writing a ticket article, use the button in the toolbar of the editor "
 "or simply type [[@]][[@]]. Both ways let you search for the name of the user "
@@ -2154,7 +2171,7 @@ msgstr ""
 "möchten, indem Sie einige Buchstaben oder den vollständigen Namen eingeben."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:88
+#: src/en/documentation/use/advanced-features.md:89
 msgid ""
 "Zammad displays a list with all possible matches where you can pick one by "
 "clicking on it or by using the up and down arrows followed by [[enter]] on "
@@ -2165,13 +2182,13 @@ msgstr ""
 "Pfeiltasten gefolgt von [[enter]] auf Ihrer Tastatur verwenden."
 
 #. type: Title ##
-#: src/en/documentation/use/advanced-features.md:89
+#: src/en/documentation/use/advanced-features.md:90
 #, no-wrap
 msgid "Subscribe to a ticket"
 msgstr "Ein Ticket abonnieren"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:92
+#: src/en/documentation/use/advanced-features.md:93
 msgid ""
 "![Screenshot shows subscribe feature](/screenshots/generated/documentation/"
 "use/advanced-features/ticket-subscribe.png)"
@@ -2180,7 +2197,7 @@ msgstr ""
 "generated/documentation/use/advanced-features/ticket-subscribe.png)"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:97
+#: src/en/documentation/use/advanced-features.md:98
 msgid ""
 "If you are interested in the progress of a ticket, you are not the owner, "
 "you can subscribe to it. This means you will receive notifications for each "
@@ -2191,7 +2208,7 @@ msgstr ""
 "bei jeder Aktualisierung eine Benachrichtigung erhalten."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:103
+#: src/en/documentation/use/advanced-features.md:104
 msgid ""
 "Activate the **Subscribe me** toggle in the ticket sidebar to get "
 "notifications. If you have been mentioned in a ticket, you are automatically "
@@ -2206,14 +2223,14 @@ msgstr ""
 "Ticket abonniert hat und über Aktualisierungen informiert wird."
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:104
+#: src/en/documentation/use/advanced-features.md:105
 #: src/en/reference/rest-api/intro.md:177
 #, no-wrap
 msgid "Macros"
 msgstr "Makros"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:107
+#: src/en/documentation/use/advanced-features.md:108
 msgid ""
 "![Screenshot shows macro action menu](/screenshots/generated/documentation/"
 "use/advanced-features/ticket-macro.png)"
@@ -2222,7 +2239,7 @@ msgstr ""
 "use/advanced-features/ticket-macro.png)"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:114
+#: src/en/documentation/use/advanced-features.md:115
 msgid ""
 "If you have many steps you do over and over again, you should use a macro "
 "for that. In such a macro, your admin can pre-define different ticket "
@@ -2243,7 +2260,7 @@ msgstr ""
 "auszuführen."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:119
+#: src/en/documentation/use/advanced-features.md:120
 msgid ""
 "If your admin already created a macro, you can execute it in the ticket "
 "detail view by clicking the `^` section of the `Update` button in the right "
@@ -2256,13 +2273,13 @@ msgstr ""
 "(siehe Screenshot oben) und das Makro auswählen, das Sie ausführen möchten."
 
 #. type: Fenced div block (warning)
-#: src/en/documentation/use/advanced-features.md:120
+#: src/en/documentation/use/advanced-features.md:121
 #, no-wrap
 msgid "The macro gets executed immediately and without an additional confirmation!\n"
 msgstr "Das Makro wird sofort und ohne zusätzliche Bestätigung ausgeführt!\n"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:125
+#: src/en/documentation/use/advanced-features.md:126
 msgid ""
 "You can also apply a macro to several ticket at once. Have a loot at [bulk "
 "actions](#bulk-actions) how to do that."
@@ -2271,14 +2288,14 @@ msgstr ""
 "sich unter [Mehrfach-Aktionen](#mehrfach-aktionen) an, wie das geht."
 
 #. type: Title ##
-#: src/en/documentation/use/advanced-features.md:126
+#: src/en/documentation/use/advanced-features.md:127
 #: src/en/reference/rest-api/checklist.md:19
 #, no-wrap
 msgid "Checklists"
 msgstr "Checklisten"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:129
+#: src/en/documentation/use/advanced-features.md:130
 msgid ""
 "![Screenshot shows a checklist from checklist sidebar](/screenshots/"
 "generated/documentation/use/advanced-features/ticket-checklist.png)"
@@ -2288,27 +2305,27 @@ msgstr ""
 "checklist.png)"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:136
+#: src/en/documentation/use/advanced-features.md:137
 msgid "To keep track of tasks"
 msgstr "Um den Überblick über Ihre Aufgaben zu behalten"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:136
+#: src/en/documentation/use/advanced-features.md:137
 msgid "To complete tasks in a structured way"
 msgstr "Um Aufgaben auf strukturierte Weise zu erledigen"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:136
+#: src/en/documentation/use/advanced-features.md:137
 msgid "To make sure nothing gets forgotten"
 msgstr "Um sicherzustellen, dass nichts vergessen wird"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:136
+#: src/en/documentation/use/advanced-features.md:137
 msgid "To make the progress of work more visible"
 msgstr "Um den Fortschritt der Arbeiten besser sichtbar machen"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:141
+#: src/en/documentation/use/advanced-features.md:142
 msgid ""
 "Select the **Checklist** tab in the sidebar. If you can't see it, your "
 "Zammad admin disabled it. You can only add or edit a checklist, if you have "
@@ -2320,12 +2337,12 @@ msgstr ""
 "das Ticket zu bearbeiten."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:143
+#: src/en/documentation/use/advanced-features.md:144
 msgid "In the checklist sidebar, you can:"
 msgstr "In der Checklisten-Seitenleiste können Sie:"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:152
+#: src/en/documentation/use/advanced-features.md:153
 msgid ""
 "Add a checklist: either by creating a new one by clicking on `Add Empty "
 "Checklist` or from a template by using `Add From a Template` (if you don't "
@@ -2337,12 +2354,12 @@ msgstr ""
 "die Schaltfläche für die Vorlage nicht sehen, gibt es keine)."
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:152
+#: src/en/documentation/use/advanced-features.md:153
 msgid "Edit the current checklist:"
 msgstr "Bearbeiten Sie die aktuelle Checkliste:"
 
 #. type: Bullet: '  - '
-#: src/en/documentation/use/advanced-features.md:152
+#: src/en/documentation/use/advanced-features.md:153
 msgid ""
 "Rename it by clicking on the title or using the ::a:: menu in the sidebar "
 "header."
@@ -2351,14 +2368,14 @@ msgstr ""
 "Header der Seitenleiste verwenden."
 
 #. type: Bullet: '  - '
-#: src/en/documentation/use/advanced-features.md:152
+#: src/en/documentation/use/advanced-features.md:153
 msgid "Add checklist items by clicking the ::+:: button."
 msgstr ""
 "Fügen Sie Elemente der Checkliste hinzu, indem Sie auf die Schaltfläche ::"
 "+:: klicken."
 
 #. type: Bullet: '  - '
-#: src/en/documentation/use/advanced-features.md:152
+#: src/en/documentation/use/advanced-features.md:153
 msgid ""
 "Change the text of the checklist items, either by just clicking on it or "
 "using the ::a:: menu next to the item."
@@ -2367,14 +2384,14 @@ msgstr ""
 "Anklicken oder über das ::a:: Menü neben dem Element."
 
 #. type: Bullet: '  - '
-#: src/en/documentation/use/advanced-features.md:152
+#: src/en/documentation/use/advanced-features.md:153
 msgid "`Reorder` the items by clicking this button and drag & drop the items."
 msgstr ""
 "Ordnen Sie die Elemente neu an, indem Sie auf die Schaltfläche `Reihenfolge "
 "ändern` klicken und die Elemente per Drag & Drop verschieben."
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:152
+#: src/en/documentation/use/advanced-features.md:153
 msgid ""
 "Delete the complete checklist by using the ::a:: menu in the sidebar header."
 msgstr ""
@@ -2382,12 +2399,12 @@ msgstr ""
 "Seitenleiste."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:154
+#: src/en/documentation/use/advanced-features.md:155
 msgid "There are two features, which are not directly visible:"
 msgstr "Es gibt zwei Funktionen, die nicht direkt sichtbar sind:"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:157
+#: src/en/documentation/use/advanced-features.md:158
 msgid ""
 "You can refer to other tickets as a checklist item by using its hook and "
 "number in the item text (e.g.  `Ticket#123456`). Such items can't be checked "
@@ -2400,7 +2417,7 @@ msgstr ""
 "sie verweisen."
 
 #. type: Fenced div block (tip)
-#: src/en/documentation/use/advanced-features.md:157
+#: src/en/documentation/use/advanced-features.md:158
 #, no-wrap
 msgid ""
 "  Fetch the ticket hook and number by going to the desired ticket and either use the copy button ::c:: in the header or\n"
@@ -2410,7 +2427,7 @@ msgstr ""
 "  das Tastaturkürzel [[.]] verwenden. Dann können Sie den Wert in der Checkliste einfügen, die auf das Ticket verweisen soll.\n"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:165
+#: src/en/documentation/use/advanced-features.md:166
 msgid ""
 "Zammad automatically checks if all checklist items are completed. The check "
 "is performed when you set a ticket to \"closed\". If not all items are "
@@ -2428,13 +2445,13 @@ msgstr ""
 "geschlossen sind (mit einem grünen Kreis)."
 
 #. type: Title ##
-#: src/en/documentation/use/advanced-features.md:166
+#: src/en/documentation/use/advanced-features.md:167
 #, no-wrap
 msgid "Ticket templates"
 msgstr "Ticket-Vorlagen"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:172
+#: src/en/documentation/use/advanced-features.md:173
 msgid ""
 "Quickly create a ticket with pre-defined attributes like title, text, tags "
 "and more saves you time. This requires your admin to create a ticket "
@@ -2445,7 +2462,7 @@ msgstr ""
 "bereits eine Ticket-Vorlage erstellt haben."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:177
+#: src/en/documentation/use/advanced-features.md:178
 msgid ""
 "In the ticket create screen, you can find an `Apply Template ^` button in "
 "the footer bar, if a template is available.  Select the template you want to "
@@ -2457,7 +2474,7 @@ msgstr ""
 "Änderungen vor."
 
 #. type: Title #
-#: src/en/documentation/use/advanced-features.md:178
+#: src/en/documentation/use/advanced-features.md:179
 #: src/en/reference/rest-api/shared-draft.md:1
 #: src/en/reference/rest-api/shared-draft.md:6
 #, no-wrap
@@ -2465,7 +2482,7 @@ msgid "Shared drafts"
 msgstr "Gemeinsame Entwürfe"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:185
+#: src/en/documentation/use/advanced-features.md:186
 msgid ""
 "To share a draft with other agents of your group, e.g. to reflect a QA "
 "process, instead of \"just\" adding an internal article. In such a draft you "
@@ -2479,7 +2496,7 @@ msgstr ""
 "Artikel mit einer Antwort an den Kunden aufnehmen."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:187
+#: src/en/documentation/use/advanced-features.md:188
 msgid ""
 "This is an optional feature. If you can't see it, your admin has turned it "
 "off."
@@ -2488,7 +2505,7 @@ msgstr ""
 "Administrator sie ausgeschaltet."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:191
+#: src/en/documentation/use/advanced-features.md:192
 msgid ""
 "To **save a draft**, use the ::a:: menu in the footer of the ticket details "
 "view and select \"Save as draft\"."
@@ -2497,7 +2514,7 @@ msgstr ""
 "Fußzeile der Ticket-Detailansicht und wählen \"Als Entwurf speichern\"."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:193
+#: src/en/documentation/use/advanced-features.md:194
 msgid ""
 "To **apply an already existing draft**, click on the `Draft Available` "
 "button on the left side of the footer."
@@ -2506,19 +2523,19 @@ msgstr ""
 "Schaltfläche `Entwurf verfügbar` auf der linken Seite der Fußzeile."
 
 #. type: Fenced div block (warning)
-#: src/en/documentation/use/advanced-features.md:194
+#: src/en/documentation/use/advanced-features.md:195
 #, no-wrap
 msgid "Applying a draft overwrites your unsaved changes!\n"
 msgstr "Das Anwenden eines Entwurfs überschreibt Ihre nicht gespeicherten Änderungen!\n"
 
 #. type: Title ##
-#: src/en/documentation/use/advanced-features.md:198
+#: src/en/documentation/use/advanced-features.md:199
 #, no-wrap
 msgid "Monitoring ticket escalations"
 msgstr "Überwachung von Ticket-Eskalationen"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:205
+#: src/en/documentation/use/advanced-features.md:206
 msgid ""
 "Service Level Agreements (SLAs) ensure timely responses to customer "
 "requests. Your administrator sets such goals as responding to all inquiries "
@@ -2532,7 +2549,7 @@ msgstr ""
 "überschritten wird, eskaliert das Ticket."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:212
+#: src/en/documentation/use/advanced-features.md:213
 msgid ""
 "Zammad notifies you by default when tickets approach or exceed their "
 "deadlines. Configure these notifications in your [personal settings](/en/"
@@ -2550,7 +2567,7 @@ msgstr ""
 "Eskalation zu rechnen ist."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:215
+#: src/en/documentation/use/advanced-features.md:216
 msgid ""
 "SLA-relevant tickets display a timestamp in the ticket detail header. Hover "
 "over this timestamp to see all escalation stages and deadlines in a popup. "
@@ -2564,7 +2581,7 @@ msgstr ""
 "Ihrer SLA-Konfiguration an:"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:217
+#: src/en/documentation/use/advanced-features.md:218
 msgid ""
 "![Screenshot shows escalation panel by hovering over escalation timestamp](/"
 "screenshots/generated/documentation/use/advanced-features/escalation-"
@@ -2575,7 +2592,7 @@ msgstr ""
 "use/advanced-features/escalation-panel.png)"
 
 #. type: Fenced div block (info)
-#: src/en/documentation/use/advanced-features.md:218
+#: src/en/documentation/use/advanced-features.md:219
 #, no-wrap
 msgid ""
 "The escalation times are calculated based on your business hours. This means when your business hours start at 9:00, a\n"
@@ -2585,7 +2602,7 @@ msgstr ""
 "ein Ticket um 7:00 Uhr erstellt wird und Sie eine Frist von 1 Stunde haben, eskaliert es um 10:00 Uhr, sofern es nicht früher gelöst wird.\n"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:225
+#: src/en/documentation/use/advanced-features.md:226
 msgid ""
 "The SLA feature requires a configuration from your admin. In case you don’t "
 "see escalation timestamps, either the ticket is not SLA-relevant or the "
@@ -2596,14 +2613,14 @@ msgstr ""
 "nicht SLA-relevant oder die Funktion ist nicht konfiguriert."
 
 #. type: Title ###
-#: src/en/documentation/use/advanced-features.md:226
+#: src/en/documentation/use/advanced-features.md:227
 #: src/en/documentation/use/guides/overviews.md:98
 #, no-wrap
 msgid "Bulk actions"
 msgstr "Mehrfach-Aktionen"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:231
+#: src/en/documentation/use/advanced-features.md:232
 msgid ""
 "If you have to apply the same changes for many ticket, you can save time!"
 msgstr ""
@@ -2611,39 +2628,39 @@ msgstr ""
 "Sie Zeit sparen!"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:235
+#: src/en/documentation/use/advanced-features.md:236
 msgid "There are 2 places where you can apply bulk actions:"
 msgstr "Es gibt 2 Stellen, an denen Sie Mehrfach-Aktionen durchführen können:"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:238
+#: src/en/documentation/use/advanced-features.md:239
 msgid "In the ticket tab in the [detailed search page](guides/search)"
 msgstr "Im Ticket Tab der [erweiterten Suche](guides/search)"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:238
+#: src/en/documentation/use/advanced-features.md:239
 msgid "In [Overviews](guides/overviews)"
 msgstr "In [Übersichten](guides/overviews)"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:240
+#: src/en/documentation/use/advanced-features.md:241
 msgid "In both places, you can apply bulk actions in different ways:"
 msgstr ""
 "An beiden Stellen können Sie Mehrfach-Aktionen auf unterschiedliche Weise "
 "ausführen:"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:243
+#: src/en/documentation/use/advanced-features.md:244
 msgid "By using the flyout"
 msgstr "Durch Verwendung der Seitenleiste"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:243
+#: src/en/documentation/use/advanced-features.md:244
 msgid "By using the drag & drop overlay"
 msgstr "Durch die Verwendung der Drag-and-Drop-Einblendung"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:249
+#: src/en/documentation/use/advanced-features.md:250
 msgid ""
 "To use bulk actions, first select the tickets you want to apply the changes "
 "to. Either select the tickets individually by clicking on the checkbox next "
@@ -2664,7 +2681,7 @@ msgstr ""
 "Mehrfach-Aktion beträgt 2000."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:252
+#: src/en/documentation/use/advanced-features.md:253
 msgid ""
 "To select a section of consecutive tickets, click on the checkbox of the "
 "first ticket, then hold [[shift]] and click on the checkbox of the last "
@@ -2678,7 +2695,7 @@ msgstr ""
 "Aufhebung der Auswahl."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:256
+#: src/en/documentation/use/advanced-features.md:257
 msgid ""
 "Depending on the number of affected tickets, you might see a small "
 "notification after triggering a bulk action, informing you about the "
@@ -2693,13 +2710,13 @@ msgstr ""
 "abgeschlossen ist, können Sie jedoch keine neue Mehrfach-Aktion starten."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:258
+#: src/en/documentation/use/advanced-features.md:259
 #, no-wrap
 msgid "**Flyout:**\n"
 msgstr "**Seitenleiste:**\n"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:260
+#: src/en/documentation/use/advanced-features.md:261
 msgid ""
 "![Screenshot shows the bulk action flyout](/screenshots/generated/"
 "documentation/use/advanced-features/bulk-side-panel-overviews.png)"
@@ -2708,7 +2725,7 @@ msgstr ""
 "generated/documentation/use/advanced-features/bulk-side-panel-overviews.png)"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:263
+#: src/en/documentation/use/advanced-features.md:264
 msgid ""
 "After you selected tickets, click the `Bulk Action` button in the top right "
 "corner and change/add attributes by using the fields in the right flyout. "
@@ -2720,45 +2737,45 @@ msgstr ""
 "die Sie auf Tickets anwenden können, sind:"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:270
-#: src/en/documentation/use/advanced-features.md:284
+#: src/en/documentation/use/advanced-features.md:271
+#: src/en/documentation/use/advanced-features.md:285
 msgid "Set group"
 msgstr "Gruppe festlegen"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:270
-#: src/en/documentation/use/advanced-features.md:284
+#: src/en/documentation/use/advanced-features.md:271
+#: src/en/documentation/use/advanced-features.md:285
 msgid "Set owner"
 msgstr "Besitzer festlegen"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:270
+#: src/en/documentation/use/advanced-features.md:271
 msgid "Set state"
 msgstr "Status festlegen"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:270
+#: src/en/documentation/use/advanced-features.md:271
 msgid "Set priority"
 msgstr "Priorität festlegen"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:270
+#: src/en/documentation/use/advanced-features.md:271
 msgid "Add a note"
 msgstr "Eine Notiz hinzufügen"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:270
+#: src/en/documentation/use/advanced-features.md:271
 msgid "Execute a macro"
 msgstr "Ausführen eines Makros"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:272
+#: src/en/documentation/use/advanced-features.md:273
 #, no-wrap
 msgid "**Drag & drop with bulk overlay:**\n"
 msgstr "**Drag & Drop mit Einblendung der Mehrfach-Aktion:**\n"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:274
+#: src/en/documentation/use/advanced-features.md:275
 msgid ""
 "![Screenshot shows the bulk action via drag and drop](/screenshots/generated/"
 "documentation/use/advanced-features/bulk-action-drag-and-drop.png)"
@@ -2767,7 +2784,7 @@ msgstr ""
 "generated/documentation/use/advanced-features/bulk-action-drag-and-drop.png)"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:278
+#: src/en/documentation/use/advanced-features.md:279
 msgid ""
 "After you selected tickets, drag them by pressing and holding the mouse "
 "button and drop them on the desired action in the bulk action overlay. You "
@@ -2781,22 +2798,22 @@ msgstr ""
 "können, sind:"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:284
+#: src/en/documentation/use/advanced-features.md:285
 msgid "Unassign owner"
 msgstr "Besitzerzuordnung aufheben"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:284
+#: src/en/documentation/use/advanced-features.md:285
 msgid "Unassign owner and set group"
 msgstr "Besitzerzuordnung aufheben und Gruppe festlegen"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:284
+#: src/en/documentation/use/advanced-features.md:285
 msgid "Run macro"
 msgstr "Makro ausführen"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:287
+#: src/en/documentation/use/advanced-features.md:288
 msgid ""
 "Start your drag and drop action from one of the already selected tickets in "
 "case you selected all relevant ones.  To include another unselected ticket, "
@@ -2809,13 +2826,13 @@ msgstr ""
 "berücksichtigt wird."
 
 #. type: Title ##
-#: src/en/documentation/use/advanced-features.md:288
+#: src/en/documentation/use/advanced-features.md:289
 #, no-wrap
 msgid "Merge tickets"
 msgstr "Ticket zusammenfassen"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:291
+#: src/en/documentation/use/advanced-features.md:292
 msgid ""
 "![Screenshot shows the ticket merge flyout](/screenshots/generated/"
 "documentation/use/advanced-features/ticket-merge.png)"
@@ -2824,7 +2841,7 @@ msgstr ""
 "screenshots/generated/documentation/use/advanced-features/ticket-merge.png)"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:297
+#: src/en/documentation/use/advanced-features.md:298
 msgid ""
 "If you have two or more tickets about the same issue, you may want to merge "
 "those tickets into one. This might be the case if a customer sends you a new "
@@ -2840,7 +2857,7 @@ msgstr ""
 "bestehende Kommunikation zu antworten)."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:299
+#: src/en/documentation/use/advanced-features.md:300
 msgid ""
 "Merging a ticket migrates all messages and notes of the ticket from where "
 "you select the merging into the selected one."
@@ -2850,7 +2867,7 @@ msgstr ""
 "Ticket übernommen."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:305
+#: src/en/documentation/use/advanced-features.md:306
 msgid ""
 "Go to the ticket you want to merge into another one. In the ticket sidebar, "
 "use the ::a:: menu and select `Merge`. This opens a flyout in which you can "
@@ -2866,7 +2883,7 @@ msgstr ""
 "`Zusammenfassen` am unteren Rand."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:308
+#: src/en/documentation/use/advanced-features.md:309
 msgid ""
 "As result, the articles are moved into the chosen ticket. The ticket in "
 "which you executed the merge still exists with the following changes:"
@@ -2876,28 +2893,28 @@ msgstr ""
 "weiterhin mit den folgenden Änderungen:"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:312
+#: src/en/documentation/use/advanced-features.md:313
 msgid "The articles have been replaced by a \"merged\" label"
 msgstr "Die Artikel wurden mit dem Text \"zusammengefasst\" ersetzt"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:312
+#: src/en/documentation/use/advanced-features.md:313
 msgid "The state has changed to \"merged\""
 msgstr "Der Status hat sich auf \"zusammengefasst\" geändert"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:312
+#: src/en/documentation/use/advanced-features.md:313
 msgid "The ticket is linked to its \"parent\" ticket"
 msgstr "Das Ticket ist mit seinem \"Eltern\"-Ticket verknüpft"
 
 #. type: Title ##
-#: src/en/documentation/use/advanced-features.md:313
+#: src/en/documentation/use/advanced-features.md:314
 #, no-wrap
 msgid "Split tickets"
 msgstr "Tickets abspalten"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:316
+#: src/en/documentation/use/advanced-features.md:317
 msgid ""
 "![Screenshot shows the article action split menu](/screenshots/generated/"
 "documentation/use/advanced-features/ticket-split.png)"
@@ -2906,7 +2923,7 @@ msgstr ""
 "generated/documentation/use/advanced-features/ticket-split.png)"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:321
+#: src/en/documentation/use/advanced-features.md:322
 msgid ""
 "If you have a ticket which is about more than one issue, you might want to "
 "split it in two or more separate tickets.  For example, this might be the "
@@ -2918,7 +2935,7 @@ msgstr ""
 "eine Bestellung aufgeben möchte."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:325
+#: src/en/documentation/use/advanced-features.md:326
 msgid ""
 "To split an article off, use the ::a:: menu next to an article and select "
 "`Split`."
@@ -2927,7 +2944,7 @@ msgstr ""
 "wählen Sie `Abspalten`."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:328
+#: src/en/documentation/use/advanced-features.md:329
 msgid ""
 "This results in a ticket create screen with the same attributes set as in "
 "the initial ticket. The content of the article is also included. You can "
@@ -2939,7 +2956,7 @@ msgstr ""
 "auf `Erstellen` klicken."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:331
+#: src/en/documentation/use/advanced-features.md:332
 msgid ""
 "The just created ticket is linked in the original one as child. The original "
 "ticket is linked in the split off ticket as parent."
@@ -2949,13 +2966,13 @@ msgstr ""
 "\"Eltern\"-Ticket verknüpft."
 
 #. type: Title ##
-#: src/en/documentation/use/advanced-features.md:332
+#: src/en/documentation/use/advanced-features.md:333
 #, no-wrap
 msgid "Link tickets"
 msgstr "Tickets verknüpfen"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:338
+#: src/en/documentation/use/advanced-features.md:339
 msgid ""
 "When tickets about related issues arise, they can be linked to each other "
 "for easier reference.  [Merged](#merge-tickets) and [split](#split-tickets) "
@@ -2967,7 +2984,7 @@ msgstr ""
 "werden automatisch verknüpft."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:344
+#: src/en/documentation/use/advanced-features.md:345
 msgid ""
 "In the ticket sidebar, add a link to another ticket by clicking the ::+:: "
 "button in the **Related tickets** section.  This opens a flyout in which you "
@@ -2981,12 +2998,12 @@ msgstr ""
 "können. Außerdem können Sie zwischen verschiedenen Link-Typen wählen:"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:348
+#: src/en/documentation/use/advanced-features.md:349
 msgid "**Normal:** for related ticket which have no hierarchy."
 msgstr "**Normal:** für verwandte Tickets, die keine Hierarchie haben."
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:348
+#: src/en/documentation/use/advanced-features.md:349
 msgid ""
 "**Parent/Child**: for related tickets where one is the main issue and the "
 "other is a subtask. This link type is used by default if a tickets gets "
@@ -2997,13 +3014,13 @@ msgstr ""
 "verwendet, wenn ein Ticket geteilt oder zusammengefasst wird."
 
 #. type: Title ##
-#: src/en/documentation/use/advanced-features.md:349
+#: src/en/documentation/use/advanced-features.md:350
 #, no-wrap
 msgid "Duplicate detection"
 msgstr "Duplikaterkennung"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:352
+#: src/en/documentation/use/advanced-features.md:353
 msgid ""
 "![Screenshot shows duplicate ticket warning during ticket creation](/"
 "screenshots/generated/documentation/use/advanced-features/duplicate-"
@@ -3014,7 +3031,7 @@ msgstr ""
 "duplicate-detection.png)"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:358
+#: src/en/documentation/use/advanced-features.md:359
 msgid ""
 "Sometimes, it happens that a customer reaches out to you (or colleagues) "
 "more than once about a single issue. To avoid creating duplicate tickets, "
@@ -3028,7 +3045,7 @@ msgstr ""
 "und konfiguriert werden."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:364
+#: src/en/documentation/use/advanced-features.md:365
 msgid ""
 "Just create a new ticket and provide some information. Your admin can "
 "configure which ticket attributes must match for the warning to show up "
@@ -3043,7 +3060,7 @@ msgstr ""
 "anzupassen."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:368
+#: src/en/documentation/use/advanced-features.md:369
 msgid ""
 "When a duplicate is detected, a warning in the ticket shows up (see the "
 "example in screenshot above). This warning can contain a ticket number. "
@@ -3057,7 +3074,7 @@ msgstr ""
 "einfach und fahren Sie mit der Erstellung des Tickets fort."
 
 #. type: Title #
-#: src/en/documentation/use/advanced-features.md:369
+#: src/en/documentation/use/advanced-features.md:370
 #: src/en/reference/rest-api/time-accounting.md:1
 #: src/en/reference/rest-api/time-accounting.md:6
 #, no-wrap
@@ -3065,7 +3082,7 @@ msgid "Time accounting"
 msgstr "Zeiterfassung"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:376
+#: src/en/documentation/use/advanced-features.md:377
 msgid ""
 "With Zammad's integrated time accounting, you can help to keep track of how "
 "much time you spent on tickets. Based on the accounted times in the ticket, "
@@ -3079,7 +3096,7 @@ msgstr ""
 "Verfolgung von Support-Kontingenten verwendet werden."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:380
+#: src/en/documentation/use/advanced-features.md:381
 msgid ""
 "After updating a ticket, a time accounting dialog will appear. Enter how "
 "much time you spent on the ticket."
@@ -3089,7 +3106,7 @@ msgstr ""
 "Tickets gebraucht haben."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:382
+#: src/en/documentation/use/advanced-features.md:383
 msgid ""
 "![Screenshot shows the time accounting dialog](/screenshots/generated/"
 "documentation/use/advanced-features/time-accounting-dialog.png)"
@@ -3098,7 +3115,7 @@ msgstr ""
 "documentation/use/advanced-features/time-accounting-dialog.png)"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:385
+#: src/en/documentation/use/advanced-features.md:386
 msgid ""
 "The feature is **optional**. If you don't see it whenever you update a "
 "ticket, your administrator hasn't enabled it yet or the rule for tickets to "
@@ -3110,7 +3127,7 @@ msgstr ""
 "nicht."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:388
+#: src/en/documentation/use/advanced-features.md:389
 msgid ""
 "The accounted time is always recorded and stored without a unit. However, "
 "your administrator may decide to show an optional label next to the field to "
@@ -3123,7 +3140,7 @@ msgstr ""
 "in welcher Einheit die Zeit erwartet wird (siehe Screenshot)."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:391
+#: src/en/documentation/use/advanced-features.md:392
 msgid ""
 "Activity types can be used to distinguish between different activities and "
 "for grouping the accounted times. If this optional feature is active, it "
@@ -3136,7 +3153,7 @@ msgstr ""
 "angezeigt, aus der Sie im Erfassungsdialog auswählen können."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:396
+#: src/en/documentation/use/advanced-features.md:397
 msgid ""
 "If a ticket already has accounted time(s), you can see it in the ticket "
 "sidebar on the right side in the ticket detail view at the bottom. You can "
@@ -3152,7 +3169,7 @@ msgstr ""
 "angezeigt, sofern vorhanden."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:398
+#: src/en/documentation/use/advanced-features.md:399
 msgid ""
 "![Screenshot shows the time accounting overview](/screenshots/generated/"
 "documentation/use/advanced-features/time-accounting-overview.png)"
@@ -3161,13 +3178,13 @@ msgstr ""
 "documentation/use/advanced-features/time-accounting-overview.png)"
 
 #. type: Title ##
-#: src/en/documentation/use/advanced-features.md:399
+#: src/en/documentation/use/advanced-features.md:400
 #, no-wrap
 msgid "User detail panel"
 msgstr "Benutzerinfo"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:405
+#: src/en/documentation/use/advanced-features.md:406
 msgid ""
 "Viewing important customer/user information at a glance without leaving your "
 "current view allows you to stay focused on your task."
@@ -3176,7 +3193,7 @@ msgstr ""
 "aktuelle Ansicht zu verlassen und können sich auf Ihre Aufgabe konzentrieren."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:411
+#: src/en/documentation/use/advanced-features.md:412
 msgid ""
 "You might have seen it already: simply hover your mouse over an avatar icon, "
 "no matter if it is in the header, footer, main content or the content "
@@ -3190,7 +3207,7 @@ msgstr ""
 "[Benutzer-Detailseite](#benutzer-detailseite) zu öffnen."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:413
+#: src/en/documentation/use/advanced-features.md:414
 msgid ""
 "![Screenshot shows an avatar with opened user detail panel](/screenshots/"
 "generated/documentation/use/advanced-features/user-detail-panel.png)"
@@ -3199,7 +3216,7 @@ msgstr ""
 "generated/documentation/use/advanced-features/user-detail-panel.png)"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:416
+#: src/en/documentation/use/advanced-features.md:417
 msgid ""
 "By the way, the crown in the screenshot represents the customer's VIP state, "
 "which can be set in the customer detail view and the admin settings."
@@ -3209,13 +3226,13 @@ msgstr ""
 "kann."
 
 #. type: Title ##
-#: src/en/documentation/use/advanced-features.md:417
+#: src/en/documentation/use/advanced-features.md:418
 #, no-wrap
 msgid "User detail page"
 msgstr "Benutzer-Detailseite"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:420
+#: src/en/documentation/use/advanced-features.md:421
 msgid ""
 "![Screenshot shows user detail page](/screenshots/generated/documentation/"
 "use/advanced-features/user-detail-page.png)"
@@ -3224,7 +3241,7 @@ msgstr ""
 "documentation/use/advanced-features/user-detail-page.png)"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:424
+#: src/en/documentation/use/advanced-features.md:425
 msgid ""
 "It allows you to see all relevant user information in one place. Examples "
 "what you can find and do there:"
@@ -3233,39 +3250,39 @@ msgstr ""
 "Beispiele dafür, was Sie dort finden und tun können:"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:431
+#: src/en/documentation/use/advanced-features.md:432
 msgid "See organization membership"
 msgstr "Mitgliedschaft in einer Organisation sehen"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:431
+#: src/en/documentation/use/advanced-features.md:432
 msgid "See a graph of recent tickets"
 msgstr "Diagramm der letzten Tickets sehen"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:431
-#: src/en/documentation/use/advanced-features.md:451
+#: src/en/documentation/use/advanced-features.md:432
+#: src/en/documentation/use/advanced-features.md:452
 msgid "Add or edit a note"
 msgstr "Hinzufügen oder Bearbeiten einer Notiz"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:431
+#: src/en/documentation/use/advanced-features.md:432
 msgid "Edit the customer (via ::a:: menu)"
 msgstr "Kundeninformationen bearbeiten (über das ::a:: Menü)"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:431
-#: src/en/documentation/use/advanced-features.md:451
+#: src/en/documentation/use/advanced-features.md:432
+#: src/en/documentation/use/advanced-features.md:452
 msgid "See a history of changes (via ::a:: menu)"
 msgstr "Historie der Änderungen anzeigen (über das ::a:: Menü)"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:431
+#: src/en/documentation/use/advanced-features.md:432
 msgid "Create a new ticket with this user as customer"
 msgstr "Ein neues Ticket mit diesem Benutzer als Kunden erstellen"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:436
+#: src/en/documentation/use/advanced-features.md:437
 msgid ""
 "Simply click on a user avatar (e.g. in the header of the ticket detail "
 "view). This opens a new tab with the customer detail page. In case you also "
@@ -3278,13 +3295,13 @@ msgstr ""
 "Menü sogar eine Löschaufgabe für diesen Benutzer erstellen."
 
 #. type: Title ##
-#: src/en/documentation/use/advanced-features.md:437
+#: src/en/documentation/use/advanced-features.md:438
 #, no-wrap
 msgid "Organization detail page"
 msgstr "Organisations-Detailseite"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:440
+#: src/en/documentation/use/advanced-features.md:441
 msgid ""
 "![Screenshot shows organization detail page](/screenshots/generated/"
 "documentation/use/advanced-features/organization-detail-page.png)"
@@ -3293,7 +3310,7 @@ msgstr ""
 "documentation/use/advanced-features/organization-detail-page.png)"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:444
+#: src/en/documentation/use/advanced-features.md:445
 msgid ""
 "It allows you to see all relevant organization information in one place. "
 "Examples what you can find and do there:"
@@ -3302,27 +3319,27 @@ msgstr ""
 "einem Ort einsehen. Beispiele dafür, was Sie dort finden und tun können:"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:451
+#: src/en/documentation/use/advanced-features.md:452
 msgid "See the members of the organization"
 msgstr "Mitglieder der Organisation sehen"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:451
+#: src/en/documentation/use/advanced-features.md:452
 msgid "See a graph of the recent tickets of the whole organization"
 msgstr "Ein Diagramm der letzten Tickets der gesamten Organisation sehen"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:451
+#: src/en/documentation/use/advanced-features.md:452
 msgid "Edit the organization (via ::a:: menu)"
 msgstr "Die Organisation bearbeiten (über das ::a:: Menü)"
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/advanced-features.md:451
+#: src/en/documentation/use/advanced-features.md:452
 msgid "Create a new user as a member of this organization"
 msgstr "Einen neuen Benutzer als Mitglied dieser Organisation erstellen"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:456
+#: src/en/documentation/use/advanced-features.md:457
 msgid ""
 "Simply click on an organization avatar (e.g. in the header of the ticket "
 "detail view next to the user avatar). This opens a new tab with the "
@@ -3333,13 +3350,13 @@ msgstr ""
 "Organisations-Detailseite als neuen Tab."
 
 #. type: Title ##
-#: src/en/documentation/use/advanced-features.md:457
+#: src/en/documentation/use/advanced-features.md:458
 #, no-wrap
 msgid "External issues and assets"
 msgstr "Externe Issues und Inventar"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:464
+#: src/en/documentation/use/advanced-features.md:465
 msgid ""
 "If you use i-doit and Zammad for IT support or you deal with GitHub or "
 "GitLab issues, you can link to these external systems to have all relevant "
@@ -3353,7 +3370,7 @@ msgstr ""
 "aktivieren und konfigurieren."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:470
+#: src/en/documentation/use/advanced-features.md:471
 msgid ""
 "If activated, simply open a ticket and choose the right content sidebar tab "
 "with the respective icon. An empty panel shows the `Link issue` button. Once "
@@ -3369,12 +3386,12 @@ msgstr ""
 "URL einfügen oder das Element aus einem Auswahlliste (i-doit) auswählen."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:472
+#: src/en/documentation/use/advanced-features.md:473
 msgid "The screenshot shows a linked issue in the GitLab content sidebar."
 msgstr "Der Screenshot zeigt ein verknüpftes Issue in der GitLab-Seitenleiste."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:474
+#: src/en/documentation/use/advanced-features.md:475
 msgid ""
 "![Screenshot shows GitLab content sidebar with a linked issue](/screenshots/"
 "generated/documentation/use/advanced-features/gitlab-sidebar-linked-"
@@ -3385,7 +3402,7 @@ msgstr ""
 "linked-issue.png)"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:480
+#: src/en/documentation/use/advanced-features.md:481
 msgid ""
 "The linked issue shows its state, number and title, plus **Milestone**, "
 "**Assignees** and **Labels**. GitHub issues also show **Type** when one is "
@@ -3409,7 +3426,7 @@ msgstr ""
 "sich dies im jeweiligen System."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:485
+#: src/en/documentation/use/advanced-features.md:486
 msgid ""
 "Linking fails with an error message when the issue is already linked to the "
 "ticket or when the URL cannot be resolved, usually because the issue doesn't "
@@ -3426,13 +3443,13 @@ msgstr ""
 "wird, bitten Sie Ihren Administrator, das Token zu überprüfen."
 
 #. type: Title ##
-#: src/en/documentation/use/advanced-features.md:486
+#: src/en/documentation/use/advanced-features.md:487
 #, no-wrap
 msgid "Highlight text"
 msgstr "Text hervorheben"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:493
+#: src/en/documentation/use/advanced-features.md:494
 msgid ""
 "It allows you to give your colleagues a hint about important aspects of the "
 "ticket and to make sure important parts aren't getting overlooked. Be aware "
@@ -3446,7 +3463,7 @@ msgstr ""
 "Artikeln für Sie und andere Agenten."
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:497
+#: src/en/documentation/use/advanced-features.md:498
 msgid ""
 "![Screenshot shows highlight menu from ticket detail view](/screenshots/"
 "generated/documentation/use/advanced-features/text-highlighting.png)"
@@ -3456,7 +3473,7 @@ msgstr ""
 "highlighting.png)"
 
 #. type: Plain text
-#: src/en/documentation/use/advanced-features.md:501
+#: src/en/documentation/use/advanced-features.md:502
 msgid ""
 "Use the highlighting tool with the pencil icon in the upper right corner in "
 "the ticket detail view. To highlight text, either select text first and then "
@@ -4779,13 +4796,14 @@ msgid ""
 "But wait, there is even a keyboard shortcut for that! Simply press [[.]] in "
 "the ticket detail view and the ticket number is copied to your clipboard. To "
 "include the ticket title as well, press [[.]] twice.  Example: "
-"`Ticket#31004: Onboarding new colleague`."
+"`Ticket#31004: Onboarding new colleague`. A third press adds a link to the "
+"ticket."
 msgstr ""
 "Aber halt, es gibt sogar ein Tastaturkürzel dafür! Drücken Sie einfach [[.]] "
-"in der Ticket-Detailansicht und die Ticket-Nummer wird in Ihre "
+"in der Ticket-Detailansicht, und die Ticket-Nummer wird in Ihre "
 "Zwischenablage kopiert. Um auch den Titel des Tickets zu übernehmen, drücken "
-"Sie zweimal [[.]].  Beispiel: `Ticket#31004: Einarbeitung eines neuen "
-"Kollegen`."
+"Sie zweimal [[.]]. Beispiel: `Ticket#31004: Einarbeitung eines neuen "
+"Kollegen`. Ein dritter Tastendruck fügt einen Link zum Ticket hinzu."
 
 #. type: Title ##
 #: src/en/documentation/use/basics/work-with-tickets.md:125
@@ -4898,10 +4916,8 @@ msgid ""
 "  See [Merge Tickets](/en/documentation/use/advanced-features#merge-tickets) for details.\n"
 msgstr ""
 "Zusammenfassen\n"
-": Übertragen Sie alle Nachrichten/Notizen in ein anderes Ticket. Nützlich, "
-"wenn Sie mehr als ein Ticket zu einem einzelnen Kundenproblem haben.\n"
-"  Siehe [Tickets zusammenfassen](/de/documentation/use/advanced-"
-"features#ticket-zusammenfassen) für weitere Informationen.\n"
+": Übertragen Sie alle Nachrichten/Notizen in ein anderes Ticket. Nützlich, wenn Sie mehr als ein Ticket zu einem einzelnen Kundenproblem haben.\n"
+"  Siehe [Tickets zusammenfassen](/de/documentation/use/advanced-features#ticket-zusammenfassen) für weitere Informationen.\n"
 
 #. type: Plain text
 #: src/en/documentation/use/basics/work-with-tickets.md:158
@@ -5484,13 +5500,15 @@ msgid ""
 "Just use them! You can find an overview of the available shortcuts by "
 "pressing [[?]] on your keyboard or open the overview from the [avatar menu]"
 "(personal-settings#avatar-menu) (click on your avatar in the bottom left "
-"corner and select **Keyboard shortcuts**)."
+"corner and select **Keyboard shortcuts**). See [Keyboard shortcuts](keyboard-"
+"shortcuts) for the full list."
 msgstr ""
-"Benutzen Sie diese einfach! Sie finden eine Übersicht der verfügbaren "
-"Tastaturkürzel, indem Sie [[?]] auf Ihrer Tastatur drücken oder die "
-"Übersicht über das [Avatar-Menü](personal-settings#avatar-menu) öffnen "
-"(klicken Sie auf Ihren Avatar in der unteren linken Ecke und wählen Sie "
-"**Tastaturkürzel**)."
+"Benutzen Sie sie einfach! Eine Übersicht der verfügbaren Tastaturkürzel "
+"finden Sie, indem Sie [[?]] auf Ihrer Tastatur drücken, oder Sie öffnen die "
+"Übersicht über das [Avatar-Menü](personal-settings#avatar-menu) (klicken Sie "
+"auf Ihren Avatar in der unteren linken Ecke und wählen Sie "
+"**Tastaturkürzel**). Die vollständige Liste finden Sie unter [Tastaturkürzel]"
+"(keyboard-shortcuts)."
 
 #. type: Plain text
 #: src/en/documentation/use/faq.md:73
@@ -5513,15 +5531,18 @@ msgid ""
 "You can switch between light, dark and automatic mode (tries to adapt to "
 "your browser) in the [avatar menu](personal-settings#avatar-menu). Open it "
 "by clicking your avatar in the bottom left corner and switch the toggle to "
-"the desired state or use the keyboard shortcut [[d]]. If no input field is "
-"activated, it cycles between the different modes."
+"the desired state or use the keyboard shortcut [[d]] instead. If no input "
+"field is activated, the shortcut switches between light and dark mode. "
+"Pressing it again returns to the appearance you had before."
 msgstr ""
-"Sie können im [Avatar-Menü](personal-settings#avatar-menu) zwischen hellem, "
-"dunklem und automatischem Modus (versucht, sich an Ihren Browser anzupassen) "
-"umschalten. Öffnen Sie es, indem Sie auf Ihren Avatar in der linken unteren "
-"Ecke klicken und den Schalter auf den gewünschten Modus stellen oder das "
-"Tastaturkürzel [[d]] verwenden. Wenn kein Eingabefeld aktiviert ist, "
-"wechselt es zwischen den verschiedenen Modi."
+"Sie können im [Avatar-Menü](personal-settings#avatar-menu) zwischen dunklem, "
+"hellem und automatischem Modus (versucht, sich an Ihren Browser anzupassen) "
+"umschalten. Öffnen Sie es, indem Sie auf Ihren Avatar in der unteren linken "
+"Ecke klicken, und stellen Sie den Umschalter auf den gewünschten Zustand "
+"oder verwenden Sie stattdessen das Tastaturkürzel [[d]]. Wenn kein "
+"Eingabefeld aktiv ist, wechselt das Tastaturkürzel zwischen hellem und "
+"dunklem Modus. Ein erneuter Tastendruck stellt das Aussehen wieder her, das "
+"Sie zuvor hatten."
 
 #. type: Title #
 #: src/en/documentation/use/faq.md:81
@@ -6241,10 +6262,8 @@ msgid ""
 "website first. With the permission for it, the **Customer Chat** entry appears in the navigation. It stays hidden\n"
 "while the chat feature is switched off.\n"
 msgstr ""
-"Diese Funktion ist optional. Ihr Administrator muss zunächst einen Chat-"
-"Kanal unter _Kanäle > Chat_ einrichten und das Widget\n"
-"in die Website einbetten. Mit der entsprechenden Berechtigung erscheint der "
-"Eintrag **Kunden-Chat** in der Navigation. Er bleibt\n"
+"Diese Funktion ist optional. Ihr Administrator muss zunächst einen Chat-Kanal unter _Kanäle > Chat_ einrichten und das Widget\n"
+"in die Website einbetten. Mit der entsprechenden Berechtigung erscheint der Eintrag **Kunden-Chat** in der Navigation. Er bleibt\n"
 "ausgeblendet, solange die Chat-Funktion ausgeschaltet ist.\n"
 
 #. type: Title ##
@@ -7353,7 +7372,7 @@ msgstr ""
 "Textverarbeitungsprogrammen üblich. Wichtige Tastenkombinationen sind:"
 
 #. type: Plain text
-#: src/en/documentation/use/guides/editor.md:66
+#: src/en/documentation/use/guides/editor.md:67
 #, no-wrap
 msgid ""
 " Shortcut/command              | Formatting\n"
@@ -7361,27 +7380,37 @@ msgid ""
 "[[ctrl]] + [[b]]               | **Bold**\n"
 "[[ctrl]] + [[i]]               | _Italics_\n"
 "[[ctrl]] + [[u]]               | <u>Underline</u>\n"
+"[[ctrl]] + [[s]]               | ~~Strikethrough~~\n"
 msgstr ""
 " Kürzel/Befehl          | Formatierung\n"
 "------------------------|----------------------\n"
 "[[ctrl]] + [[b]]        | **Fett**\n"
 "[[ctrl]] + [[i]]        | _Kursiv_\n"
 "[[ctrl]] + [[u]]        | <u>Unterstrichen</u>\n"
+"[[ctrl]] + [[s]]        | ~~Durchgestrichen~~\n"
 
 #. type: Plain text
 #: src/en/documentation/use/guides/editor.md:69
-msgid ""
-"Have a look at the keyboard shortcuts in Zammad where you can find all "
-"shortcuts. Open it via the [avatar menu](/en/documentation/use/personal-"
-"settings#avatar-menu) in the bottom left corner or type [[?]]."
-msgstr ""
-"Werfen Sie einen Blick auf die Tastaturkürzel-Übersicht in Zammad, wo Sie "
-"alle Tastenkürzel finden können. Öffnen Sie diese über das [Avatar-Menü](/de/"
-"documentation/use/personal-settings#avatar-menu) in der unteren linken Ecke "
-"oder drücken Sie [[?]]."
+msgid "On macOS, use [[cmd]] instead of [[ctrl]]."
+msgstr "Unter macOS verwenden Sie [[cmd]] statt [[ctrl]]."
 
 #. type: Plain text
-#: src/en/documentation/use/guides/editor.md:72
+#: src/en/documentation/use/guides/editor.md:73
+msgid ""
+"Have a look at the [keyboard shortcuts](../keyboard-shortcuts) page where "
+"you can find all shortcuts, including the ones for structure and clean-up. "
+"You can also open the overview in Zammad via the [avatar menu](/en/"
+"documentation/use/personal-settings#avatar-menu) in the bottom left corner "
+"or by typing [[?]]."
+msgstr ""
+"Werfen Sie einen Blick auf die Seite [Tastaturkürzel](../keyboard-shortcuts)"
+", auf der Sie alle Tastaturkürzel finden, einschließlich der für Struktur "
+"und Aufräumen. Sie können die Übersicht in Zammad auch über das [Avatar-Menü]"
+"(/de/documentation/use/personal-settings#avatar-menu) in der unteren linken "
+"Ecke oder durch Eingabe von [[?]] öffnen."
+
+#. type: Plain text
+#: src/en/documentation/use/guides/editor.md:76
 msgid ""
 "Have a look at the next section to use even more formatting via keyboard. "
 "Regardless if you are used to write Markdown or not, some of them might "
@@ -7393,13 +7422,13 @@ msgstr ""
 "Ihre tägliche Arbeit hilfreich sein."
 
 #. type: Title ###
-#: src/en/documentation/use/guides/editor.md:73
+#: src/en/documentation/use/guides/editor.md:77
 #, no-wrap
 msgid "Markdown usage"
 msgstr "Markdown-Verwendung"
 
 #. type: Plain text
-#: src/en/documentation/use/guides/editor.md:79
+#: src/en/documentation/use/guides/editor.md:83
 msgid ""
 "For users familiar with Markdown syntax, the editor provides basic support "
 "for formatting content with Markdown. When using Markdown syntax, it gets "
@@ -7415,7 +7444,7 @@ msgstr ""
 "drücken Sie [[enter]], je nach Option."
 
 #. type: Plain text
-#: src/en/documentation/use/guides/editor.md:83
+#: src/en/documentation/use/guides/editor.md:87
 msgid ""
 "It is not intended to support all Markdown features, but to help users "
 "getting things done more easily. Therefore, the most important things are "
@@ -7429,7 +7458,7 @@ msgstr ""
 "Formatierungsbeispielen unten."
 
 #. type: Plain text
-#: src/en/documentation/use/guides/editor.md:92
+#: src/en/documentation/use/guides/editor.md:96
 #, no-wrap
 msgid ""
 "Markdown Syntax                | Formatting\n"
@@ -7581,20 +7610,12 @@ msgid ""
 "| ![Pencil](/assets/kb-visibility-draft.svg)         | Gray  | Draft      | Editors only                                          |\n"
 "| ![Archive box](/assets/kb-visibility-archived.svg) | Gray  | Archived   | Editors only                                          |\n"
 msgstr ""
-"| Symbol                                              | Farbe | Sichtbarkeit"
-"     | Wer kann es sehen                                     |\n"
-"|-----------------------------------------------------|-------"
-"|------------------|-------------------------------------------------------"
-"|\n"
-"| ![Geöffnetes Schloss](/assets/kb-visibility-published.svg) | Grün | "
-"Veröffentlicht | Alle, einschließlich Kunden auf der öffentlichen Hilfe-"
-"Website |\n"
-"| ![Geschlossenes Schloss](/assets/kb-visibility-internal.svg) | Blau | "
-"Intern | Agenten mit Leseberechtigung für die Knowledge Base |\n"
-"| ![Stift](/assets/kb-visibility-draft.svg) | Grau | Entwurf | Nur "
-"Bearbeiter |\n"
-"| ![Archivbox](/assets/kb-visibility-archived.svg) | Grau | Archiviert | Nur "
-"Bearbeiter |\n"
+"| Symbol                                              | Farbe | Sichtbarkeit     | Wer kann es sehen                                     |\n"
+"|-----------------------------------------------------|-------|------------------|-------------------------------------------------------|\n"
+"| ![Geöffnetes Schloss](/assets/kb-visibility-published.svg) | Grün | Veröffentlicht | Alle, einschließlich Kunden auf der öffentlichen Hilfe-Website |\n"
+"| ![Geschlossenes Schloss](/assets/kb-visibility-internal.svg) | Blau | Intern | Agenten mit Leseberechtigung für die Knowledge Base |\n"
+"| ![Stift](/assets/kb-visibility-draft.svg) | Grau | Entwurf | Nur Bearbeiter |\n"
+"| ![Archivbox](/assets/kb-visibility-archived.svg) | Grau | Archiviert | Nur Bearbeiter |\n"
 
 #. type: Plain text
 #: src/en/documentation/use/guides/knowledge-base.md:45
@@ -8486,10 +8507,8 @@ msgid ""
 "The token works like your password. Do not put it in a configuration file that others can read or that ends up in a\n"
 "repository. Keep the file private, or use the reference to a stored secret where your client supports one.\n"
 msgstr ""
-"Das Token funktioniert wie Ihr Passwort. Speichern Sie es nicht in einer "
-"Konfigurationsdatei, die andere lesen\n"
-"können oder die in einem Repository landen könnte. Bewahren Sie die Datei "
-"vertraulich auf oder verweisen Sie\n"
+"Das Token funktioniert wie Ihr Passwort. Speichern Sie es nicht in einer Konfigurationsdatei, die andere lesen\n"
+"können oder die in einem Repository landen könnte. Bewahren Sie die Datei vertraulich auf oder verweisen Sie\n"
 "auf ein gespeichertes Secret, sofern Ihr Client dies unterstützt.\n"
 
 #. type: Plain text
@@ -10909,6 +10928,490 @@ msgstr ""
 msgid "Use Zammad"
 msgstr "Zammad verwenden"
 
+#. type: Title #
+#: src/en/documentation/use/keyboard-shortcuts.md:1
+#: src/en/documentation/use/keyboard-shortcuts.md:6
+#, no-wrap
+msgid "Keyboard shortcuts"
+msgstr "Tastaturkürzel"
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:10
+msgid ""
+"The desktop view of Zammad supports keyboard shortcuts for experienced "
+"users. They save you the detour to the mouse, e.g. when you want to jump to "
+"the search, open a new article or format a text."
+msgstr ""
+"Die Desktop-Ansicht von Zammad unterstützt Tastaturkürzel für erfahrene "
+"Benutzer. Sie ersparen Ihnen den Umweg über die Maus, z.B. wenn Sie zur "
+"Suche springen, einen neuen Artikel öffnen oder einen Text formatieren "
+"möchten."
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:13
+msgid ""
+"Some shortcuts work anywhere in Zammad, others only in a specific place, "
+"e.g. in a list, in the ticket detail view or while you are composing a text."
+msgstr ""
+"Einige Tastaturkürzel funktionieren überall in Zammad, andere nur an einer "
+"bestimmten Stelle, z.B. in einer Liste, in der Ticket-Detailansicht oder "
+"während Sie einen Text verfassen."
+
+#. type: Title ##
+#: src/en/documentation/use/keyboard-shortcuts.md:14
+#, no-wrap
+msgid "Open the shortcut overview"
+msgstr "Übersicht der Tastaturkürzel öffnen"
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:18
+msgid ""
+"Press [[?]] to open an overview of all shortcuts available to you. You can "
+"also open it from the [avatar menu](personal-settings#avatar-menu) in the "
+"bottom left corner by selecting **Keyboard shortcuts**."
+msgstr ""
+"Drücken Sie [[?]], um eine Übersicht aller für Sie verfügbaren "
+"Tastaturkürzel zu öffnen. Sie können sie auch über das [Avatar-Menü]"
+"(personal-settings#avatar-menu) in der unteren linken Ecke öffnen, indem Sie "
+"**Tastaturkürzel** auswählen."
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:20
+msgid ""
+"![Screenshot shows the avatar menu in the bottom left corner with the entry "
+"Keyboard shortcuts](/screenshots/generated/documentation/use/user-profile/"
+"avatar-menu.png)"
+msgstr ""
+"![Screenshot zeigt das Avatar-Menü in der unteren linken Ecke mit dem "
+"Eintrag Tastaturkürzel](/screenshots/generated/documentation/use/user-"
+"profile/avatar-menu.png)"
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:23
+msgid ""
+"The overview hides a shortcut if it requires a permission you don't have or "
+"if the feature it belongs to is turned off, e.g. the dashboard. While the "
+"shortcuts are switched off, the list stays visible, greyed out."
+msgstr ""
+"Die Übersicht blendet ein Tastaturkürzel aus, wenn es eine Berechtigung "
+"erfordert, die Sie nicht haben, oder wenn die zugehörige Funktion "
+"deaktiviert ist, z.B. das Dashboard. Solange die Tastaturkürzel deaktiviert "
+"sind, bleibt die Liste sichtbar, aber ausgegraut."
+
+#. type: Title ##
+#: src/en/documentation/use/keyboard-shortcuts.md:24
+#, no-wrap
+msgid "Settings"
+msgstr "Einstellungen"
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:27
+msgid "You can find two toggles at the top of the overview:"
+msgstr "Oben in der Übersicht finden Sie zwei Umschalter:"
+
+#. type: Bullet: '- '
+#: src/en/documentation/use/keyboard-shortcuts.md:33
+msgid ""
+"**Enable keyboard shortcuts**: turns the shortcuts off, e.g. if they "
+"interfere with another tool. The keys of the editor and of the lists keep "
+"working, because the editor and the lists handle them themselves. The option "
+"is turned on by default."
+msgstr ""
+"**Tastaturkürzel aktivieren**: schaltet die Tastaturkürzel aus, z.B. wenn "
+"sie mit einem anderen Werkzeug kollidieren. Die Tasten des Editors und der "
+"Listen funktionieren weiterhin, weil der Editor und die Listen sie selbst "
+"verarbeiten. Die Option ist standardmäßig eingeschaltet."
+
+#. type: Bullet: '- '
+#: src/en/documentation/use/keyboard-shortcuts.md:33
+msgid ""
+"**Show shortcut hints when possible**: shows the keys next to the matching "
+"entry in tooltips and menus, e.g. in the notifications tooltip or in the "
+"avatar menu. It is turned off by default."
+msgstr ""
+"**Kurzhinweise für Tastaturkürzel anzeigen, wenn möglich**: zeigt die Tasten "
+"neben dem passenden Eintrag in Tooltips und Menüs an, z.B. im Tooltip der "
+"Benachrichtigungen oder im Avatar-Menü. Die Option ist standardmäßig "
+"ausgeschaltet."
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:36
+msgid ""
+"Both settings are stored in your browser, not in your user profile. They "
+"apply to every account you use in this browser and get lost when you clear "
+"your browser data."
+msgstr ""
+"Beide Einstellungen werden in Ihrem Browser gespeichert, nicht in Ihrem "
+"Benutzerprofil. Sie gelten für jedes Konto, das Sie in diesem Browser "
+"verwenden, und gehen verloren, wenn Sie Ihre Browserdaten löschen."
+
+#. type: Title ##
+#: src/en/documentation/use/keyboard-shortcuts.md:37
+#, no-wrap
+msgid "Navigation"
+msgstr "Navigation"
+
+#. type: Title ###
+#: src/en/documentation/use/keyboard-shortcuts.md:39
+#, no-wrap
+msgid "Used anywhere"
+msgstr "Überall verwendbar"
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:55
+#, no-wrap
+msgid ""
+"| Shortcut              | Function                                                    |\n"
+"|-----------------------|-------------------------------------------------------------|\n"
+"| [[h]]                 | Open the dashboard (only if it is enabled)                  |\n"
+"| [[o]]                 | Open the overviews                                          |\n"
+"| [[s]]                 | Jump to the search                                          |\n"
+"| [[a]]                 | Open the notifications                                      |\n"
+"| [[n]]                 | Create a new ticket                                         |\n"
+"| [[u]]                 | Open the avatar menu                                        |\n"
+"| [[?]]                 | Open the shortcut overview                                  |\n"
+"| [[shift]] [[l]]       | Log out                                                     |\n"
+"| [[shift]] [[w]]       | Close the current tab in the taskbar                        |\n"
+"| [[shift]] [[→]]       | Switch to the next tab in the taskbar                       |\n"
+"| [[shift]] [[←]]       | Switch to the previous tab in the taskbar                   |\n"
+"| [[ctrl]] [[enter]]    | Confirm or submit a dialog (on macOS also [[cmd]] [[enter]]) |\n"
+msgstr ""
+"| Kürzel                | Funktion"
+"                                                     |\n"
+"|-----------------------"
+"|--------------------------------------------------------------|\n"
+"| [[h]]                 | Dashboard öffnen (nur wenn es aktiviert ist)"
+"                 |\n"
+"| [[o]]                 | Übersichten öffnen"
+"                                           |\n"
+"| [[s]]                 | Zur Suche springen"
+"                                           |\n"
+"| [[a]]                 | Benachrichtigungen öffnen"
+"                                    |\n"
+"| [[n]]                 | Neues Ticket erstellen"
+"                                       |\n"
+"| [[u]]                 | Avatar-Menü öffnen"
+"                                           |\n"
+"| [[?]]                 | Übersicht der Tastaturkürzel öffnen"
+"                          |\n"
+"| [[shift]] [[l]]       | Abmelden"
+"                                                     |\n"
+"| [[shift]] [[w]]       | Den aktuellen Tab in der Taskleiste schließen"
+"                |\n"
+"| [[shift]] [[→]]       | Zum nächsten Tab in der Taskleiste wechseln"
+"                  |\n"
+"| [[shift]] [[←]]       | Zum vorherigen Tab in der Taskleiste wechseln"
+"                |\n"
+"| [[ctrl]] [[enter]]    | Einen Dialog bestätigen oder übermitteln (unter "
+"macOS auch [[cmd]] [[enter]]) |\n"
+
+#. type: Title ###
+#: src/en/documentation/use/keyboard-shortcuts.md:56
+#, no-wrap
+msgid "Used in lists (views and results)"
+msgstr "In Listen verwendbar (Ansichten und Ergebnisse)"
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:59
+msgid ""
+"The lists are the ticket overviews, the search results, the chat results and "
+"the answers of a knowledge base."
+msgstr ""
+"Die Listen sind die Ticket-Übersichten, die Suchergebnisse, die Chat-"
+"Ergebnisse und die Antworten einer Knowledge Base."
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:63
+msgid ""
+"The arrow keys work once an entry of the list has the focus. In the ticket "
+"overviews and the search results they also reach the list while nothing else "
+"has the focus. Outside a list, [[↑]] and [[↓]] scroll the page as usual, and "
+"in a ticket [[←]] and [[→]] move through the articles."
+msgstr ""
+"Die Pfeiltasten funktionieren, sobald ein Eintrag der Liste den Fokus hat. "
+"In den Ticket-Übersichten und den Suchergebnissen erreichen sie die Liste "
+"auch dann, wenn nichts anderes den Fokus hat. Außerhalb einer Liste scrollen "
+"[[↑]] und [[↓]] wie gewohnt die Seite, und in einem Ticket bewegen Sie sich "
+"mit [[←]] und [[→]] durch die Artikel."
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:69
+#, no-wrap
+msgid ""
+"| Shortcut      | Function                                                                        |\n"
+"|---------------|---------------------------------------------------------------------------------|\n"
+"| [[↑]] / [[↓]] | Switch to the previous/next entry                                               |\n"
+"| [[←]] / [[→]] | Switch between the overview list and the tickets (only in the ticket overviews) |\n"
+"| [[enter]]     | Open the entry                                                                  |\n"
+msgstr ""
+"| Kürzel        | Funktion"
+"                                                                      |\n"
+"|---------------"
+"|-------------------------------------------------------------------------------"
+"|\n"
+"| [[↑]] / [[↓]] | Zum vorherigen/nächsten Eintrag wechseln"
+"                                      |\n"
+"| [[←]] / [[→]] | Zwischen Übersichtsliste und Tickets wechseln (nur in den "
+"Ticket-Übersichten) |\n"
+"| [[enter]]     | Den Eintrag öffnen"
+"                                                            |\n"
+
+#. type: Title ###
+#: src/en/documentation/use/keyboard-shortcuts.md:70
+#, no-wrap
+msgid "Used in object views"
+msgstr "In Objektansichten verwendbar"
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:75
+msgid ""
+"The object views are the ticket detail view, a user and organization detail "
+"page, and a knowledge base answer. The number of a ticket is for example "
+"`Ticket#50071`. Press the key several times in a row to copy more of the "
+"object. The other objects have no number, so their first press copies "
+"nothing."
+msgstr ""
+"Die Objektansichten sind die Ticket-Detailansicht, eine Detailseite für "
+"Benutzer und Organisationen sowie eine Knowledge Base-Antwort. Die Nummer "
+"eines Tickets ist zum Beispiel `Ticket#50071`. Drücken Sie die Taste "
+"mehrmals hintereinander, um mehr vom Objekt zu kopieren. Die anderen Objekte "
+"haben keine Nummer, daher kopiert der erste Tastendruck nichts."
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:81
+#, no-wrap
+msgid ""
+"| Shortcut          | Function                                                          |\n"
+"|-------------------|-------------------------------------------------------------------|\n"
+"| [[.]]             | Copy the number of the current object to the clipboard            |\n"
+"| [[.]] [[.]]       | Copy the number and the title                                     |\n"
+"| [[.]] [[.]] [[.]] | Copy the number and the title with the URL of the object          |\n"
+msgstr ""
+"| Kürzel            | Funktion"
+"                                                        |\n"
+"|-------------------"
+"|-----------------------------------------------------------------|\n"
+"| [[.]]             | Die Nummer des aktuellen Objekts in die Zwischenablage "
+"kopieren |\n"
+"| [[.]] [[.]]       | Die Nummer und den Titel kopieren"
+"                               |\n"
+"| [[.]] [[.]] [[.]] | Die Nummer und den Titel mit der URL des Objekts "
+"kopieren       |\n"
+
+#. type: Title ##
+#: src/en/documentation/use/keyboard-shortcuts.md:82
+#: src/en/documentation/use/personal-settings.md:31
+#, no-wrap
+msgid "Appearance"
+msgstr "Aussehen"
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:86
+msgid ""
+"Press [[d]] to switch between light and dark mode. Pressing it again returns "
+"to the appearance you had before, e.g.  the automatic mode which follows "
+"your operating system."
+msgstr ""
+"Drücken Sie [[d]], um zwischen hellem und dunklem Modus zu wechseln. Ein "
+"erneuter Tastendruck stellt das Aussehen wieder her, das Sie zuvor hatten, "
+"z.B. den automatischen Modus, der Ihrem Betriebssystem folgt."
+
+#. type: Title ##
+#: src/en/documentation/use/keyboard-shortcuts.md:87
+#, no-wrap
+msgid "Tickets"
+msgstr "Tickets"
+
+#. type: Title ###
+#: src/en/documentation/use/keyboard-shortcuts.md:89
+#, no-wrap
+msgid "Used when viewing a ticket"
+msgstr "Verwendbar beim Anzeigen eines Tickets"
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:92
+msgid ""
+"The following shortcuts only work as long as no input field has the focus."
+msgstr ""
+"Die folgenden Tastaturkürzel funktionieren nur, solange kein Eingabefeld den "
+"Fokus hat."
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:100
+#, no-wrap
+msgid ""
+"| Shortcut        | Function                                                                                         |\n"
+"|-----------------|--------------------------------------------------------------------------------------------------|\n"
+"| [[x]]           | Open the editor for a note                                                                       |\n"
+"| [[r]]           | Reply to the last communication article (a follow-up if an agent wrote it)                       |\n"
+"| [[i]]           | Switch the article you are composing between internal and public visibility                      |\n"
+"| [[shift]] [[c]] | Update the ticket as closed (the tab closes or stays open as set in your ticket update behavior) |\n"
+"| [[←]] / [[→]]   | Navigate through the articles                                                                    |\n"
+msgstr ""
+"| Kürzel          | Funktion"
+"                                                                                          "
+"|\n"
+"|-----------------"
+"|---------------------------------------------------------------------------------------------------"
+"|\n"
+"| [[x]]           | Den Editor für eine Notiz öffnen"
+"                                                                  |\n"
+"| [[r]]           | Auf den letzten Kommunikationsartikel antworten (eine "
+"Folgenachricht, wenn ein Agent ihn verfasst hat) |\n"
+"| [[i]]           | Den Artikel, den Sie verfassen, zwischen interner und "
+"öffentlicher Sichtbarkeit umschalten        |\n"
+"| [[shift]] [[c]] | Das Ticket als geschlossen aktualisieren (der Tab wird "
+"geschlossen oder bleibt offen, je nach Ihrem Aktualisierungsverhalten) |\n"
+"| [[←]] / [[→]]   | Durch die Artikel navigieren"
+"                                                                      |\n"
+
+#. type: Title ###
+#: src/en/documentation/use/keyboard-shortcuts.md:101
+#, no-wrap
+msgid "Used when composing a ticket article"
+msgstr "Verwendbar beim Verfassen eines Ticket-Artikels"
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:105
+msgid ""
+"Type the characters shown below in the editor. They open a list to search "
+"for the text module, the knowledge base answer or the user:"
+msgstr ""
+"Geben Sie die unten gezeigten Zeichen im Editor ein. Sie öffnen eine Liste "
+"zur Suche nach dem Textbaustein, der Knowledge Base-Antwort oder dem "
+"Benutzer:"
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:111
+#, no-wrap
+msgid ""
+"| Shortcut        | Function                                |\n"
+"|-----------------|-----------------------------------------|\n"
+"| [[:]][[:]]      | Insert a text module                    |\n"
+"| [[?]][[?]]      | Insert a knowledge base answer          |\n"
+"| [[@]][[@]]      | Mention a user                          |\n"
+msgstr ""
+"| Kürzel          | Funktion                             |\n"
+"|-----------------|--------------------------------------|\n"
+"| [[:]][[:]]      | Einen Textbaustein einfügen          |\n"
+"| [[?]][[?]]      | Eine Knowledge Base-Antwort einfügen |\n"
+"| [[@]][[@]]      | Einen Benutzer erwähnen              |\n"
+
+#. type: Title ##
+#: src/en/documentation/use/keyboard-shortcuts.md:112
+#, no-wrap
+msgid "Text editing"
+msgstr "Textbearbeitung"
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:116
+msgid ""
+"The editor supports the shortcuts of common text tools. The formatting "
+"shortcuts format the selected text or, if nothing is selected, the text you "
+"type afterwards. Press the same shortcut again to return to plain text."
+msgstr ""
+"Der Editor unterstützt die Tastaturkürzel gängiger Textwerkzeuge. Die "
+"Formatierungskürzel formatieren den ausgewählten Text oder, wenn nichts "
+"ausgewählt ist, den Text, den Sie anschließend eingeben. Drücken Sie "
+"dasselbe Tastaturkürzel erneut, um wieder zu reinem Text zurückzukehren."
+
+#. type: Title ###
+#: src/en/documentation/use/keyboard-shortcuts.md:117
+#, no-wrap
+msgid "Formatting and clipboard"
+msgstr "Formatierung und Zwischenablage"
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:127
+#, no-wrap
+msgid ""
+"| Shortcut                | Function                                    |\n"
+"|-------------------------|---------------------------------------------|\n"
+"| [[ctrl]] [[u]]          | Format as <u>underlined</u>                 |\n"
+"| [[ctrl]] [[b]]          | Format as **bold**                          |\n"
+"| [[ctrl]] [[i]]          | Format as _italic_                          |\n"
+"| [[ctrl]] [[s]]          | Format as ~~strikethrough~~                 |\n"
+"| [[ctrl]] [[v]]          | Paste from the clipboard                    |\n"
+"| [[ctrl]] [[shift]] [[v]] | Paste from the clipboard as plain text     |\n"
+msgstr ""
+"| Kürzel                   | Funktion                                        "
+"|\n"
+"|--------------------------|-------------------------------------------------"
+"|\n"
+"| [[ctrl]] [[u]]           | Als <u>unterstrichen</u> formatieren            "
+"|\n"
+"| [[ctrl]] [[b]]           | Als **fett** formatieren                        "
+"|\n"
+"| [[ctrl]] [[i]]           | Als _kursiv_ formatieren                        "
+"|\n"
+"| [[ctrl]] [[s]]           | Als ~~durchgestrichen~~ formatieren             "
+"|\n"
+"| [[ctrl]] [[v]]           | Aus der Zwischenablage einfügen                 "
+"|\n"
+"| [[ctrl]] [[shift]] [[v]] | Aus der Zwischenablage als reinen Text einfügen "
+"|\n"
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:129
+msgid "On macOS, use [[cmd]] instead of [[ctrl]], e.g. [[cmd]] [[b]] for bold."
+msgstr ""
+"Unter macOS verwenden Sie [[cmd]] statt [[ctrl]], z.B. [[cmd]] [[b]] für "
+"Fett."
+
+#. type: Title ###
+#: src/en/documentation/use/keyboard-shortcuts.md:130
+#, no-wrap
+msgid "Structure and clean-up"
+msgstr "Struktur und Aufräumen"
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:143
+#, no-wrap
+msgid ""
+"| Shortcut                  | Function                                |\n"
+"|---------------------------|-----------------------------------------|\n"
+"| [[ctrl]] [[shift]] [[f]]  | Remove the formatting of the selection  |\n"
+"| [[ctrl]] [[shift]] [[y]]  | Remove the formatting of the whole text |\n"
+"| [[ctrl]] [[shift]] [[x]]  | Remove a hyperlink                      |\n"
+"| [[ctrl]] [[shift]] [[z]]  | Insert a horizontal rule                |\n"
+"| [[ctrl]] [[shift]] [[l]]  | Format as unordered list                |\n"
+"| [[ctrl]] [[shift]] [[k]]  | Format as ordered list                  |\n"
+"| [[ctrl]] [[shift]] [[1]]  | Format as H1 heading                    |\n"
+"| [[ctrl]] [[shift]] [[2]]  | Format as H2 heading                    |\n"
+"| [[ctrl]] [[shift]] [[3]]  | Format as H3 heading                    |\n"
+msgstr ""
+"| Kürzel                    | Funktion                                       "
+"|\n"
+"|---------------------------|------------------------------------------------"
+"|\n"
+"| [[ctrl]] [[shift]] [[f]]  | Die Formatierung der Auswahl entfernen         "
+"|\n"
+"| [[ctrl]] [[shift]] [[y]]  | Die Formatierung des gesamten Textes entfernen "
+"|\n"
+"| [[ctrl]] [[shift]] [[x]]  | Einen Hyperlink entfernen                      "
+"|\n"
+"| [[ctrl]] [[shift]] [[z]]  | Eine horizontale Linie einfügen                "
+"|\n"
+"| [[ctrl]] [[shift]] [[l]]  | Als ungeordnete Liste formatieren              "
+"|\n"
+"| [[ctrl]] [[shift]] [[k]]  | Als geordnete Liste formatieren                "
+"|\n"
+"| [[ctrl]] [[shift]] [[1]]  | Als H1-Überschrift formatieren                 "
+"|\n"
+"| [[ctrl]] [[shift]] [[2]]  | Als H2-Überschrift formatieren                 "
+"|\n"
+"| [[ctrl]] [[shift]] [[3]]  | Als H3-Überschrift formatieren                 "
+"|\n"
+
+#. type: Plain text
+#: src/en/documentation/use/keyboard-shortcuts.md:144
+msgid ""
+"On macOS, use [[ctrl]] [[option]] instead of [[ctrl]] [[shift]], e.g. "
+"[[ctrl]] [[option]] [[f]]."
+msgstr ""
+"Unter macOS verwenden Sie [[ctrl]] [[option]] statt [[ctrl]] [[shift]], z.B. "
+"[[ctrl]] [[option]] [[f]]."
+
 #. type: Plain text
 #: src/en/documentation/use/personal-settings.md:11
 msgid ""
@@ -10985,12 +11488,13 @@ msgstr ""
 #. type: Bullet: '- '
 #: src/en/documentation/use/personal-settings.md:30
 msgid ""
-"**Keyboard shortcuts**: opens a popup with the available keyboard shortcuts. "
-"Alternatively, press [[?]] on your keyboard to show it too."
+"**Keyboard shortcuts**: opens the [keyboard shortcut overview](keyboard-"
+"shortcuts) with all shortcuts available to you. Alternatively, press [[?]] "
+"on your keyboard."
 msgstr ""
-"**Tastaturkürzel**: öffnet ein Popup mit den verfügbaren Tastaturkürzeln. "
-"Alternativ können Sie auch [[?]] auf Ihrer Tastatur drücken, um es ebenfalls "
-"anzuzeigen."
+"**Tastaturkürzel**: öffnet die [Übersicht der Tastaturkürzel](keyboard-"
+"shortcuts) mit allen für Sie verfügbaren Tastaturkürzeln. Alternativ können "
+"Sie [[?]] auf Ihrer Tastatur drücken."
 
 #. type: Bullet: '- '
 #: src/en/documentation/use/personal-settings.md:30
@@ -11003,12 +11507,6 @@ msgstr ""
 "Ihren Benutzer, wo Sie Ihren Avatar, Ihr Passwort, Ihre "
 "Benachrichtigungseinstellungen und vieles mehr anpassen können, siehe "
 "Abschnitt unten."
-
-#. type: Title ##
-#: src/en/documentation/use/personal-settings.md:31
-#, no-wrap
-msgid "Appearance"
-msgstr "Aussehen"
 
 #. type: Plain text
 #: src/en/documentation/use/personal-settings.md:34
@@ -16496,11 +16994,8 @@ msgid ""
 "  The same list decides which address Zammad treats as the client's, and single sign-on checks that address against\n"
 "  the **Allowed SSO IP addresses** setting, see [Single sign-on with Kerberos](/en/tutorials/sso-kerberos).\n"
 msgstr ""
-"  Anhand derselben Liste wird festgelegt, welche Adresse Zammad als die des "
-"Clients behandelt, und beim\n"
-"  Single Sign-On wird diese Adresse mit der Einstellung **Erlaubte SSO-IP-"
-"Adressen** abgeglichen, siehe [Single Sign-On mit Kerberos](/de/tutorials/"
-"sso-kerberos).\n"
+"  Anhand derselben Liste wird festgelegt, welche Adresse Zammad als die des Clients behandelt, und beim\n"
+"  Single Sign-On wird diese Adresse mit der Einstellung **Erlaubte SSO-IP-Adressen** abgeglichen, siehe [Single Sign-On mit Kerberos](/de/tutorials/sso-kerberos).\n"
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:84
@@ -22333,68 +22828,33 @@ msgid ""
 msgstr ""
 "| Werkzeug | Zugriff | Funktion |\n"
 "| --- | --- | --- |\n"
-"| `add_internal_note` | write | Fügt einem Ticket eine interne Notiz hinzu. "
-"Der Kunde sieht sie nie. |\n"
-"| `create_article` | write | Fügt einem Ticket einen Artikel hinzu oder "
-"sendet dem Kunden eine Antwort. |\n"
-"| `create_ticket` | write | Erstellt ein Ticket mit einer ersten Nachricht "
-"aus einem Telefonat oder einer E-Mail, oder als interne Notiz. |\n"
-"| `get_current_user` | read | Liest den Benutzer, mit dem die Verbindung "
-"arbeitet, mit seinen Gruppen und seinem Knowledge-Base-Zugriff. |\n"
-"| `get_knowledge_base_answer` | read | Liest eine Antwort der Knowledge Base "
-"in der angefragten Sprache, oder in der eigenen Sprache des Agenten oder der "
-"primären Sprache der Knowledge Base, wenn diese die angefragte nicht hat. "
-"Hat die Antwort in dieser Sprache keinen Text, wird ihre primäre oder eine "
-"andere verfügbare Übersetzung gelesen. `detailed` liefert den Text bis zu "
-"8.000 Zeichen und markiert einen längeren als abgeschnitten, `concise` nur "
-"seinen Anfang und die Anzahlen. |\n"
-"| `get_organization` | read | Liest eine Organisation mit ihrer Domain, dem "
-"VIP-Kennzeichen, der Notiz, den benutzerdefinierten Feldern und den "
-"Mitgliedern. |\n"
-"| `get_overview_tickets` | read | Liest die Tickets einer Übersicht, etwa "
-"\"Meine zugewiesenen Tickets\". |\n"
-"| `get_shared_draft` | read | Liest den für ein Ticket gespeicherten "
-"gemeinsamen Entwurf. |\n"
-"| `get_ticket` | read | Liest ein Ticket mit seinem Kunden, seiner "
-"Organisation, seinem Besitzer, seinen Verknüpfungen und seinen Nachrichten. "
-"|\n"
-"| `get_ticket_articles` | read | Liest die Nachrichten eines Tickets: eine "
-"Liste, eine Suche darin oder ausgewählte mit ihrem Text. |\n"
-"| `get_ticket_fields` | read | Listet die Felder eines Tickets mit den "
-"Werten zur Auswahl auf. |\n"
-"| `get_ticket_history` | read | Liest, was sich an einem Ticket geändert "
-"hat, wann und durch wen oder welche Automatisierung. |\n"
-"| `get_user` | read | Liest einen Benutzer mit E-Mail, Telefon, "
-"Mobiltelefon, Organisationen und benutzerdefinierten Feldern. |\n"
-"| `link_knowledge_base_answer` | write | Verknüpft eine Antwort der "
-"Knowledge Base mit einem Ticket. |\n"
+"| `add_internal_note` | write | Fügt einem Ticket eine interne Notiz hinzu. Der Kunde sieht sie nie. |\n"
+"| `create_article` | write | Fügt einem Ticket einen Artikel hinzu oder sendet dem Kunden eine Antwort. |\n"
+"| `create_ticket` | write | Erstellt ein Ticket mit einer ersten Nachricht aus einem Telefonat oder einer E-Mail, oder als interne Notiz. |\n"
+"| `get_current_user` | read | Liest den Benutzer, mit dem die Verbindung arbeitet, mit seinen Gruppen und seinem Knowledge-Base-Zugriff. |\n"
+"| `get_knowledge_base_answer` | read | Liest eine Antwort der Knowledge Base in der angefragten Sprache, oder in der eigenen Sprache des Agenten oder der primären Sprache der Knowledge Base, wenn diese die angefragte nicht hat. Hat die Antwort in dieser Sprache keinen Text, wird ihre primäre oder eine andere verfügbare Übersetzung gelesen. `detailed` liefert den Text bis zu 8.000 Zeichen und markiert einen längeren als abgeschnitten, `concise` nur seinen Anfang und die Anzahlen. |\n"
+"| `get_organization` | read | Liest eine Organisation mit ihrer Domain, dem VIP-Kennzeichen, der Notiz, den benutzerdefinierten Feldern und den Mitgliedern. |\n"
+"| `get_overview_tickets` | read | Liest die Tickets einer Übersicht, etwa \"Meine zugewiesenen Tickets\". |\n"
+"| `get_shared_draft` | read | Liest den für ein Ticket gespeicherten gemeinsamen Entwurf. |\n"
+"| `get_ticket` | read | Liest ein Ticket mit seinem Kunden, seiner Organisation, seinem Besitzer, seinen Verknüpfungen und seinen Nachrichten. |\n"
+"| `get_ticket_articles` | read | Liest die Nachrichten eines Tickets: eine Liste, eine Suche darin oder ausgewählte mit ihrem Text. |\n"
+"| `get_ticket_fields` | read | Listet die Felder eines Tickets mit den Werten zur Auswahl auf. |\n"
+"| `get_ticket_history` | read | Liest, was sich an einem Ticket geändert hat, wann und durch wen oder welche Automatisierung. |\n"
+"| `get_user` | read | Liest einen Benutzer mit E-Mail, Telefon, Mobiltelefon, Organisationen und benutzerdefinierten Feldern. |\n"
+"| `link_knowledge_base_answer` | write | Verknüpft eine Antwort der Knowledge Base mit einem Ticket. |\n"
 "| `link_tickets` | write | Verknüpft zwei Tickets. |\n"
-"| `list_overviews` | read | Listet die Übersichten mit ihrer Anzahl an "
-"Tickets auf. |\n"
-"| `list_tags` | read | Listet die vorhandenen Tags auf, die meistgenutzten "
-"zuerst. |\n"
-"| `read_attachment` | read | Liest den Text einer an eine Ticket-Nachricht "
-"angehängten Datei. Welche Dateien gelesen werden, steht unter "
-"[Einschränkungen](#einschrankungen). |\n"
-"| `save_shared_draft` | write | Speichert eine Antwort als gemeinsamen "
-"Entwurf eines Tickets. Es wird nichts versendet. |\n"
-"| `search_knowledge_base` | read | Durchsucht die Knowledge Base nach "
-"Wörtern oder nach Bedeutung. |\n"
-"| `search_organizations` | read | Findet Organisationen anhand ihres Namens "
-"oder ihrer Domain. |\n"
-"| `search_tickets` | read | Durchsucht Tickets anhand einer Abfrage, anhand "
-"von Filtern oder beidem. |\n"
-"| `search_users` | read | Findet Benutzer anhand von Name, E-Mail, Login "
-"oder Telefonnummer. |\n"
-"| `send_shared_draft` | write | Sendet den gemeinsamen Entwurf eines Tickets "
-"so, wie er gespeichert ist. |\n"
-"| `set_ticket_references` | write | Verknüpft ein Ticket mit GitHub-Issues, "
-"GitLab-Issues oder i-doit-Objekten und entfernt solche Verknüpfungen. Es "
-"können nur eingeschaltete Integrationen verwendet werden. |\n"
-"| `set_ticket_tags` | write | Fügt einem Ticket Tags hinzu und entfernt Tags "
-"daraus. |\n"
-"| `update_ticket` | write | Ändert Titel, Status, Priorität, Gruppe, "
-"Besitzer, Wartezeit oder benutzerdefinierte Felder eines Tickets. |\n"
+"| `list_overviews` | read | Listet die Übersichten mit ihrer Anzahl an Tickets auf. |\n"
+"| `list_tags` | read | Listet die vorhandenen Tags auf, die meistgenutzten zuerst. |\n"
+"| `read_attachment` | read | Liest den Text einer an eine Ticket-Nachricht angehängten Datei. Welche Dateien gelesen werden, steht unter [Einschränkungen](#einschrankungen). |\n"
+"| `save_shared_draft` | write | Speichert eine Antwort als gemeinsamen Entwurf eines Tickets. Es wird nichts versendet. |\n"
+"| `search_knowledge_base` | read | Durchsucht die Knowledge Base nach Wörtern oder nach Bedeutung. |\n"
+"| `search_organizations` | read | Findet Organisationen anhand ihres Namens oder ihrer Domain. |\n"
+"| `search_tickets` | read | Durchsucht Tickets anhand einer Abfrage, anhand von Filtern oder beidem. |\n"
+"| `search_users` | read | Findet Benutzer anhand von Name, E-Mail, Login oder Telefonnummer. |\n"
+"| `send_shared_draft` | write | Sendet den gemeinsamen Entwurf eines Tickets so, wie er gespeichert ist. |\n"
+"| `set_ticket_references` | write | Verknüpft ein Ticket mit GitHub-Issues, GitLab-Issues oder i-doit-Objekten und entfernt solche Verknüpfungen. Es können nur eingeschaltete Integrationen verwendet werden. |\n"
+"| `set_ticket_tags` | write | Fügt einem Ticket Tags hinzu und entfernt Tags daraus. |\n"
+"| `update_ticket` | write | Ändert Titel, Status, Priorität, Gruppe, Besitzer, Wartezeit oder benutzerdefinierte Felder eines Tickets. |\n"
 
 #. type: Plain text
 #: src/en/reference/mcp-tools.md:70
@@ -22828,17 +23288,13 @@ msgid ""
 "under _System > Data privacy_, where it is visible and\n"
 "reviewable. For users, only the data privacy task is offered.\n"
 msgstr ""
-"Um sie automatisch zu löschen, legen Sie eine Aufgabe unter _Verwalten > "
-"Automatisierung_ an.\n"
+"Um sie automatisch zu löschen, legen Sie eine Aufgabe unter _Verwalten > Automatisierung_ an.\n"
 "Wählen Sie **Ticket** oder **Benutzer** als Objekt, fügen Sie Bedingungen\n"
-"hinzu, die die zu löschenden Datensätze auswählen (z.B. einen Status und ein "
-"Alter), und wählen Sie eine\n"
-"Aktion: **Sofort löschen** entfernt Tickets ohne Spuren, während "
-"**Datenschutz-Löschaufgabe hinzufügen**\n"
+"hinzu, die die zu löschenden Datensätze auswählen (z.B. einen Status und ein Alter), und wählen Sie eine\n"
+"Aktion: **Sofort löschen** entfernt Tickets ohne Spuren, während **Datenschutz-Löschaufgabe hinzufügen**\n"
 "die Löschung über den Datenschutz-Bereich\n"
 "unter _System > Datenschutz_ laufen lässt, wo sie sichtbar und\n"
-"nachvollziehbar ist. Für Benutzer wird nur die Datenschutzaufgabe "
-"angeboten.\n"
+"nachvollziehbar ist. Für Benutzer wird nur die Datenschutzaufgabe angeboten.\n"
 
 #. type: Plain text
 #: src/en/reference/privacy.md:104
@@ -36871,18 +37327,12 @@ msgid ""
 "   Run the command in a one-off container instead. From the Docker Compose CLI, in the stack's repository folder,\n"
 "   with the project name from the volume in step 1:\n"
 msgstr ""
-"   Öffnen Sie in einer grafischen Docker-Oberfläche stattdessen dort das Log "
-"des filebrowser-Containers.\n"
+"   Öffnen Sie in einer grafischen Docker-Oberfläche stattdessen dort das Log des filebrowser-Containers.\n"
 "4. Sie sollten nun mindestens 2 .gz-Dateien mit Zeitstempel sehen.\n"
-"5. Die Sicherungsdateien werden vom root-Benutzer des Dienstes `zammad-"
-"backup` geschrieben, filebrowser kann\n"
-"   im Volume also noch keine Ordner anlegen. Geben Sie dem Benutzer, unter "
-"dem filebrowser läuft (Benutzer-ID\n"
-"   `1000`), Schreibzugriff auf das Wurzelverzeichnis des Volumes. Während "
-"Sie die Wiederherstellung vorbereiten, ist der Stack gestoppt, seine "
-"Container können also nicht über eine Konsole betreten werden.\n"
-"   Führen Sie den Befehl stattdessen in einem Einmal-Container aus. Über die "
-"Docker-Compose-CLI im Repository-Ordner des Stacks,\n"
+"5. Die Sicherungsdateien werden vom root-Benutzer des Dienstes `zammad-backup` geschrieben, filebrowser kann\n"
+"   im Volume also noch keine Ordner anlegen. Geben Sie dem Benutzer, unter dem filebrowser läuft (Benutzer-ID\n"
+"   `1000`), Schreibzugriff auf das Wurzelverzeichnis des Volumes. Während Sie die Wiederherstellung vorbereiten, ist der Stack gestoppt, seine Container können also nicht über eine Konsole betreten werden.\n"
+"   Führen Sie den Befehl stattdessen in einem Einmal-Container aus. Über die Docker-Compose-CLI im Repository-Ordner des Stacks,\n"
 "   mit dem Projektnamen aus dem Volume in Schritt 1:\n"
 
 #. type: Fenced code block (sh)
@@ -37814,8 +38264,7 @@ msgid ""
 "received an attachment dump!\n"
 msgstr ""
 "Migration von Zammad SaaS? Springen Sie zu\n"
-"[Schritt 7](#schritt-7-transfer-der-sicherungsdateien). Zur "
-"Wiederherstellung haben Sie\n"
+"[Schritt 7](#schritt-7-transfer-der-sicherungsdateien). Zur Wiederherstellung haben Sie\n"
 "einen Anhangs-Dump erhalten!\n"
 
 #. type: Title ##
@@ -42070,14 +42519,10 @@ msgid ""
 "check relies on along with it. Keep `zammad-railsserver` reachable only from the stack's own containers and the SSO\n"
 "container, and set the allowed IP addresses before you enable SSO.\n"
 msgstr ""
-"Die Einstellung sichert nur den Weg über den Reverse Proxy ab. Innerhalb des "
-"Netzwerks des Stacks akzeptiert\n"
-"`zammad-railsserver` einen `X-Forwarded-User`-Header von jedem Container, "
-"und ein Container kann den\n"
-"`X-Forwarded-For`-Header, auf dem die Prüfung beruht, gleich mit senden. "
-"Halten Sie `zammad-railsserver` nur aus den\n"
-"eigenen Containern des Stacks und dem SSO-Container erreichbar und legen Sie "
-"die erlaubten IP-Adressen fest, bevor Sie SSO aktivieren.\n"
+"Die Einstellung sichert nur den Weg über den Reverse Proxy ab. Innerhalb des Netzwerks des Stacks akzeptiert\n"
+"`zammad-railsserver` einen `X-Forwarded-User`-Header von jedem Container, und ein Container kann den\n"
+"`X-Forwarded-For`-Header, auf dem die Prüfung beruht, gleich mit senden. Halten Sie `zammad-railsserver` nur aus den\n"
+"eigenen Containern des Stacks und dem SSO-Container erreichbar und legen Sie die erlaubten IP-Adressen fest, bevor Sie SSO aktivieren.\n"
 
 #. type: Title ####
 #: src/en/tutorials/sso-kerberos.md:801
@@ -42241,10 +42686,8 @@ msgid ""
 "_Settings > Security > Third-party Applications_. The section holds two more settings, which you save together with\n"
 "`Submit`:\n"
 msgstr ""
-"Als Nächstes aktivieren Sie \"Anmeldung über SSO\" in der "
-"Verwaltungsoberfläche von Zammad unter\n"
-"_Einstellungen > Sicherheit > Anwendungen von Drittanbietern_. Der Abschnitt "
-"enthält zwei weitere Einstellungen, die\n"
+"Als Nächstes aktivieren Sie \"Anmeldung über SSO\" in der Verwaltungsoberfläche von Zammad unter\n"
+"_Einstellungen > Sicherheit > Anwendungen von Drittanbietern_. Der Abschnitt enthält zwei weitere Einstellungen, die\n"
 "Sie zusammen mit `Übermitteln` speichern:\n"
 
 #. type: Plain text
@@ -42259,17 +42702,11 @@ msgid ""
 "  [Trusted proxies](#trusted-proxies) explains which proxy has to be trusted and which addresses belong in the list.\n"
 msgstr ""
 "Erlaubte SSO-IP-Adressen\n"
-": Die IP-Adressen oder CIDR-Bereiche, von denen aus die Anmeldung per SSO "
-"erlaubt ist, in der Regel Ihr Intranet.\n"
-"  Zammad gleicht sie mit der Client-Adresse ab, die es für die Anfrage "
-"ermittelt: der Adresse des Browsers der\n"
-"  Benutzer, sofern jeder Proxy vor dem authentifizierenden Webserver ein "
-"vertrauenswürdiger Proxy ist, andernfalls der\n"
-"  Adresse des nicht vertrauenswürdigen Proxy, der Zammad am nächsten liegt. "
-"In der Paketinstallation verbinden sich\n"
-"  Browser direkt mit Apache. Beim Docker-Stack erklärt [Vertrauenswürdige "
-"Proxies](#vertrauenswurdige-proxies), welchem Proxy vertraut werden muss und "
-"welche Adressen in die Liste gehören.\n"
+": Die IP-Adressen oder CIDR-Bereiche, von denen aus die Anmeldung per SSO erlaubt ist, in der Regel Ihr Intranet.\n"
+"  Zammad gleicht sie mit der Client-Adresse ab, die es für die Anfrage ermittelt: der Adresse des Browsers der\n"
+"  Benutzer, sofern jeder Proxy vor dem authentifizierenden Webserver ein vertrauenswürdiger Proxy ist, andernfalls der\n"
+"  Adresse des nicht vertrauenswürdigen Proxy, der Zammad am nächsten liegt. In der Paketinstallation verbinden sich\n"
+"  Browser direkt mit Apache. Beim Docker-Stack erklärt [Vertrauenswürdige Proxies](#vertrauenswurdige-proxies), welchem Proxy vertraut werden muss und welche Adressen in die Liste gehören.\n"
 
 #. type: Plain text
 #: src/en/tutorials/sso-kerberos.md:871
@@ -42279,12 +42716,9 @@ msgid ""
 "  any other way. By default, the list is empty and Zammad accepts SSO logins from any address. Fill it in before you\n"
 "  enable SSO, otherwise the section shows a warning.\n"
 msgstr ""
-"  Die Liste gilt nur für Anfragen, die den authentifizierenden Webserver "
-"passieren; stellen Sie daher sicher, dass\n"
-"  `/auth/sso` auf keinem anderen Weg erreichbar ist. Standardmäßig ist die "
-"Liste leer und Zammad akzeptiert\n"
-"  SSO-Anmeldungen von jeder Adresse. Füllen Sie sie aus, bevor Sie SSO "
-"aktivieren, andernfalls zeigt der Abschnitt eine Warnung an.\n"
+"  Die Liste gilt nur für Anfragen, die den authentifizierenden Webserver passieren; stellen Sie daher sicher, dass\n"
+"  `/auth/sso` auf keinem anderen Weg erreichbar ist. Standardmäßig ist die Liste leer und Zammad akzeptiert\n"
+"  SSO-Anmeldungen von jeder Adresse. Füllen Sie sie aus, bevor Sie SSO aktivieren, andernfalls zeigt der Abschnitt eine Warnung an.\n"
 
 #. type: Plain text
 #: src/en/tutorials/sso-kerberos.md:877
@@ -42297,14 +42731,10 @@ msgid ""
 "  so select `X-Forwarded-User header`.\n"
 msgstr ""
 "SSO-Anmeldequelle\n"
-": Die Quelle, aus der Zammad den Benutzernamen liest, siehe [Wie "
-"funktioniert das?](#wie-funktioniert-das). Zammad\n"
-"  ignoriert alle anderen Quellen. Der Standardwert `Any (REMOTE_USER, Remote-"
-"User, X-Forwarded-User)` prüft alle in der\n"
-"  dort genannten Reihenfolge und lehnt die Anmeldung ab, wenn sie "
-"unterschiedliche Benutzernamen enthalten. Beide\n"
-"  Setups in dieser Anleitung setzen `X-Forwarded-User`, wählen Sie daher `X-"
-"Forwarded-User-Header`.\n"
+": Die Quelle, aus der Zammad den Benutzernamen liest, siehe [Wie funktioniert das?](#wie-funktioniert-das). Zammad\n"
+"  ignoriert alle anderen Quellen. Der Standardwert `Any (REMOTE_USER, Remote-User, X-Forwarded-User)` prüft alle in der\n"
+"  dort genannten Reihenfolge und lehnt die Anmeldung ab, wenn sie unterschiedliche Benutzernamen enthalten. Beide\n"
+"  Setups in dieser Anleitung setzen `X-Forwarded-User`, wählen Sie daher `X-Forwarded-User-Header`.\n"
 
 #. type: Fenced div block (tip)
 #: src/en/tutorials/sso-kerberos.md:878
@@ -43552,6 +43982,11 @@ msgstr ""
 "(_Einstellungen > System > Basis_). Zammad erlaubt Live-Aktualisierungen\n"
 "nur von dieser Quelle. Passen Sie `server_name` (Nginx) oder `ServerName`\n"
 "(Apache 2) an, damit die Einstellung übereinstimmt.\n"
+
+#~ msgid "Bug fixes and security updates are not applied to these branches."
+#~ msgstr ""
+#~ "Fehlerbehebungen und Sicherheitsaktualisierungen werden nicht auf diese "
+#~ "Branches angewendet."
 
 #, no-wrap
 #~ msgid ""
@@ -45167,10 +45602,6 @@ msgstr ""
 #~ ": Auf der rechten Seite der (rechten) Seitenleiste finden Sie kleine Icons, mit denen Sie zwischen\n"
 #~ "  den verschiedenen Tabs wechseln können. Die Verfügbarkeit dieser Tabs hängt von Ihrer System-Konfiguration,\n"
 #~ "  Ihren Berechtigungen und den Ticket-Attributen ab (z.B. ob der Kunde des Tickets einer Organisation angehört).\n"
-
-#, no-wrap
-#~ msgid "Navigation Sidebar"
-#~ msgstr "Navigations-Seitenleiste"
 
 #~ msgid ""
 #~ "The sidebar on the right side displays all ticket relevant information "
@@ -47243,10 +47674,6 @@ msgstr ""
 #~ "Zusammenfassung zu erhalten, müssen Sie die Anfrage mit einer kleinen "
 #~ "Verzögerung erneut senden, um der KI-Aufgabe einige Sekunden für die "
 #~ "Erstellung zu geben."
-
-#, no-wrap
-#~ msgid "Keyboard Shortcuts"
-#~ msgstr "Tastaturkürzel"
 
 #~ msgid "TODO"
 #~ msgstr "TODO"
@@ -49886,10 +50313,6 @@ msgstr ""
 
 #~ msgid "https://user-docs.zammad.org"
 #~ msgstr "https://user-docs.zammad.org"
-
-#, no-wrap
-#~ msgid "ReStructuredText markup"
-#~ msgstr "ReStructuredText-Markup"
 
 #~ msgid ""
 #~ "If you like to edit the docs, use the ReStructuredText markup language.  "
