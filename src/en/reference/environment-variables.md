@@ -267,9 +267,13 @@ Below settings may consume all available database connections. Please consider t
 [Configure Database Server](config-db-server) for more information.
 
 `ZAMMAD_WEB_CONCURRENCY`
-: Allows spawning `n` workers to allow more simultaneous connections for Zammad's web UI. In case you applied
-  [Docker hardware resource limits](docker-compose-scenarios#limit-resources), the zammad-railsserver's CPU setting
-  should match the value from this variable.
+: Allows spawning `n` workers to allow more simultaneous connections for Zammad's web UI. The value `auto` (lowercase)
+  spawns one worker process per available processor, with fractional CPU limits rounded down. If the available
+  processor count is below one, Puma runs in single mode with no worker process. Set an explicit worker count if you
+  need worker processes. In case you applied
+  [Docker hardware resource limits](docker-compose-scenarios#limit-resources), set the zammad-railsserver's CPU limit
+  to a numeric value: for `auto`, choose the CPU limit matching the number of worker processes you want; for an
+  explicit worker count, match the CPU limit to that count.
 
 `ZAMMAD_PROCESS_SESSION_JOBS_WORKERS`
 : How many processes of the session worker to run at a time. Increasing this value can speed up background jobs (like

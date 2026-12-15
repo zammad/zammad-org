@@ -14546,20 +14546,27 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:273
+#: src/en/reference/environment-variables.md:277
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_WEB_CONCURRENCY`\n"
 ": Allows spawning `n` workers to allow more simultaneous connections for "
-"Zammad's web UI. In case you applied\n"
+"Zammad's web UI. The value `auto` (lowercase)\n"
+"  spawns one worker process per available processor, with fractional CPU "
+"limits rounded down. If the available\n"
+"  processor count is below one, Puma runs in single mode with no worker "
+"process. Set an explicit worker count if you\n"
+"  need worker processes. In case you applied\n"
 "  [Docker hardware resource "
-"limits](docker-compose-scenarios#limit-resources), the zammad-railsserver's "
-"CPU setting\n"
-"  should match the value from this variable.\n"
+"limits](docker-compose-scenarios#limit-resources), set the "
+"zammad-railsserver's CPU limit\n"
+"  to a numeric value: for `auto`, choose the CPU limit matching the number "
+"of worker processes you want; for an\n"
+"  explicit worker count, match the CPU limit to that count.\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:278
+#: src/en/reference/environment-variables.md:282
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_PROCESS_SESSION_JOBS_WORKERS`\n"
@@ -14572,9 +14579,9 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:281
-#: src/en/reference/environment-variables.md:288
-#: src/en/reference/environment-variables.md:295
+#: src/en/reference/environment-variables.md:285
+#: src/en/reference/environment-variables.md:292
+#: src/en/reference/environment-variables.md:299
 #, markdown-text, no-wrap
 msgid ""
 "  In case you applied [Docker hardware resource "
@@ -14583,7 +14590,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:285
+#: src/en/reference/environment-variables.md:289
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_PROCESS_SCHEDULED_JOBS_WORKERS`\n"
@@ -14593,7 +14600,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:292
+#: src/en/reference/environment-variables.md:296
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_PROCESS_DELAYED_JOBS_WORKERS`\n"
@@ -14604,7 +14611,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:299
+#: src/en/reference/environment-variables.md:303
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_PROCESS_DELAYED_JOBS_WORKER_THREADS`\n"
@@ -14614,13 +14621,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/reference/environment-variables.md:300
+#: src/en/reference/environment-variables.md:304
 #, markdown-text, no-wrap
 msgid "HTTP client settings"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:304
+#: src/en/reference/environment-variables.md:308
 #, markdown-text
 msgid ""
 "Global HTTP timeout settings. These variables control the default timeout "
@@ -14629,7 +14636,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:308
+#: src/en/reference/environment-variables.md:312
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_HTTP_OPEN_TIMEOUT` <Badge type=\"tip\" text=\"30\" />\n"
@@ -14638,7 +14645,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:312
+#: src/en/reference/environment-variables.md:316
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_HTTP_READ_TIMEOUT` <Badge type=\"tip\" text=\"60\" />\n"
@@ -14648,7 +14655,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:317
+#: src/en/reference/environment-variables.md:321
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_HTTP_TOTAL_TIMEOUT` <Badge type=\"tip\" text=\"60\" />\n"
@@ -14660,13 +14667,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/reference/environment-variables.md:318
+#: src/en/reference/environment-variables.md:322
 #, markdown-text, no-wrap
 msgid "How to set environment variables"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:323
+#: src/en/reference/environment-variables.md:327
 #, markdown-text
 msgid ""
 "It depends on how you installed Zammad (package, Docker). Either set it via "
@@ -14677,55 +14684,55 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:325
+#: src/en/reference/environment-variables.md:329
 #, markdown-text
 msgid "Examples for package installations:"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:327
+#: src/en/reference/environment-variables.md:331
 #, markdown-text
 msgid "Set OPTION to \"value\":"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/reference/environment-variables.md:328
+#: src/en/reference/environment-variables.md:332
 #, no-wrap
 msgid "zammad config:set OPTION=value\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:333
+#: src/en/reference/environment-variables.md:337
 #, markdown-text
 msgid "Get OPTION:"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/reference/environment-variables.md:334
+#: src/en/reference/environment-variables.md:338
 #, no-wrap
 msgid "zammad config:get OPTION\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:339
+#: src/en/reference/environment-variables.md:343
 #, markdown-text
 msgid "Unset OPTION:"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/reference/environment-variables.md:340
+#: src/en/reference/environment-variables.md:344
 #, no-wrap
 msgid "zammad config:unset OPTION\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:345
+#: src/en/reference/environment-variables.md:349
 #, markdown-text
 msgid "Restart Zammad after changing settings:"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/reference/environment-variables.md:346
+#: src/en/reference/environment-variables.md:350
 #: src/en/reference/memory-allocator.md:39
 #, no-wrap
 msgid "sudo systemctl restart zammad\n"
