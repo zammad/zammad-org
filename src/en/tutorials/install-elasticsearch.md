@@ -99,14 +99,6 @@ sudo zypper modifyrepo --enable elasticsearch && sudo zypper install elasticsear
 
 === CentOS/RHEL
 
-RHEL 7 or earlier:
-
-```sh
-sudo yum install --enablerepo=elasticsearch elasticsearch
-```
-
-CentOS and RHEL 8 and later:
-
 ```sh
 sudo dnf install --enablerepo=elasticsearch elasticsearch
 ```

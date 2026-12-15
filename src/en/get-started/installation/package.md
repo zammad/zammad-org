@@ -401,7 +401,7 @@ to connect Zammad to an already existing Elasticsearch instance, make sure to
 use a supported version and have a look at our
 [config example](/en/tutorials/connect-config-elasticsearch).
 
-Supported Elasticsearch versions are `8.11` - `9.x`.
+Supported Elasticsearch versions are `8.15` - `9.x`.
 
 Elasticsearch version history for Zammad:
 

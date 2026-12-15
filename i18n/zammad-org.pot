@@ -11014,7 +11014,7 @@ msgstr ""
 #. type: Bullet: '- '
 #: src/en/get-started/installation/agentic-installation.md:43
 #, markdown-text
-msgid "Host operating system: Ubuntu (22.04 or 24.04) or Debian (12 or 13)."
+msgid "Host operating system: Ubuntu (22.04, 24.04 or 26.04) or Debian (12 or 13)."
 msgstr ""
 
 #. type: Bullet: '- '
@@ -11798,7 +11798,7 @@ msgstr ""
 #. type: Title ##
 #: src/en/get-started/installation/package.md:333
 #: src/en/tutorials/first-steps.md:57
-#: src/en/tutorials/install-elasticsearch.md:142
+#: src/en/tutorials/install-elasticsearch.md:134
 #, markdown-text, no-wrap
 msgid "Next steps"
 msgstr ""
@@ -11993,7 +11993,7 @@ msgstr ""
 #. type: Plain text
 #: src/en/get-started/installation/package.md:405
 #, markdown-text
-msgid "Supported Elasticsearch versions are `8.11` - `9.x`."
+msgid "Supported Elasticsearch versions are `8.15` - `9.x`."
 msgstr ""
 
 #. type: Plain text
@@ -32336,14 +32336,6 @@ msgid ""
 "\n"
 "=== CentOS/RHEL\n"
 "\n"
-"RHEL 7 or earlier:\n"
-"\n"
-"```sh\n"
-"sudo yum install --enablerepo=elasticsearch elasticsearch\n"
-"```\n"
-"\n"
-"CentOS and RHEL 8 and later:\n"
-"\n"
 "```sh\n"
 "sudo dnf install --enablerepo=elasticsearch elasticsearch\n"
 "```\n"
@@ -32351,7 +32343,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tip)
-#: src/en/tutorials/install-elasticsearch.md:116
+#: src/en/tutorials/install-elasticsearch.md:108
 #, no-wrap
 msgid ""
 "Make sure to check the output and to copy the password of the built-in "
@@ -32361,13 +32353,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/tutorials/install-elasticsearch.md:121
+#: src/en/tutorials/install-elasticsearch.md:113
 #, markdown-text, no-wrap
 msgid "Configuration"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/install-elasticsearch.md:125
+#: src/en/tutorials/install-elasticsearch.md:117
 #, markdown-text
 msgid ""
 "Optionally, check and configure Elasticsearch’s configuration file which you "
@@ -32375,7 +32367,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/install-elasticsearch.md:128
+#: src/en/tutorials/install-elasticsearch.md:120
 #, markdown-text
 msgid ""
 "We recommend to adjust the maximum context size which should get indexed by "
@@ -32383,13 +32375,13 @@ msgid ""
 msgstr ""
 
 #. type: Fenced code block (yml)
-#: src/en/tutorials/install-elasticsearch.md:129
+#: src/en/tutorials/install-elasticsearch.md:121
 #, no-wrap
 msgid "http.max_content_length: 400mb\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/install-elasticsearch.md:135
+#: src/en/tutorials/install-elasticsearch.md:127
 #, markdown-text
 msgid ""
 "Additional configuration is out of scope of this documentation. In case your "
@@ -32399,19 +32391,19 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/tutorials/install-elasticsearch.md:136
+#: src/en/tutorials/install-elasticsearch.md:128
 #, markdown-text, no-wrap
 msgid "Start and enable Elasticsearch"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/tutorials/install-elasticsearch.md:138
+#: src/en/tutorials/install-elasticsearch.md:130
 #, no-wrap
 msgid "sudo systemctl enable elasticsearch.service --now\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/tutorials/install-elasticsearch.md:146
+#: src/en/tutorials/install-elasticsearch.md:138
 #, markdown-text
 msgid ""
 "Go on with the [installation of "

@@ -37,7 +37,7 @@ This file covers an installation via package manager, including Elasticsearch.
 
 Prerequisites:
 
-- Host operating system: Ubuntu (22.04 or 24.04) or Debian (12 or 13).
+- Host operating system: Ubuntu (22.04, 24.04 or 26.04) or Debian (12 or 13).
 - Installed `curl`, `apt-transport-https` and `gnupg`.
 - A locale with UTF-8 support.
 
