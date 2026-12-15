@@ -80,7 +80,7 @@ to `.env`. That way it will be picked up by Docker Compose automatically and not
 
 `ZAMMAD_MANAGE_SESSIONS_JOBS_WORKERS` <Badge type="tip" text="0" />
 : Allows to fork the job that dispatches the session jobs to their workers to a child process. Allowed value to enable
-  it: `1`.
+  it: `1`. Enabling this adds a database-connected worker process, see [Performance tuning](#performance-tuning).
 
 `ZAMMAD_PROCESS_DELAYED_AI_JOBS_WORKERS` <Badge type="tip" text="0" />
 : Such a worker handles Zammad’s AI requests and fetches the responses from the configured AI provider. This variable
@@ -89,7 +89,8 @@ to `.env`. That way it will be picked up by Docker Compose automatically and not
   `ZAMMAD_PROCESS_DELAYED_AI_JOBS_WORKERS_THREADS`.
 
   Self hosted AI users should be careful in increasing it, your AI service might collapse. For AI cloud service users
-  with a big Zammad instance, it could make sense to increase it to have some kind of parallelization.
+  with a big Zammad instance, it could make sense to increase it to have some kind of parallelization. Each spawned
+  worker process requires additional PostgreSQL connections, see [Performance tuning](#performance-tuning).
 
 `ZAMMAD_PROCESS_DELAYED_AI_JOBS_WORKERS_THREADS` <Badge type="tip" text="5" />
 : How many threads should be processed by a **single** AI worker (if you run more than one worker process, it gets
@@ -99,7 +100,8 @@ to `.env`. That way it will be picked up by Docker Compose automatically and not
 `ZAMMAD_PROCESS_DELAYED_COMMUNICATION_INBOUND_JOBS_WORKERS` <Badge type="tip" text="0" />
 : Allows concurrent fetching of inbound communication channels. Useful if you have many channels and/or mailboxes added.
   `0` means a thread in the main process is used, `1` means a separate worker gets spawned, etc. The maximum number of
-  workers is `16`.
+  workers is `16`. Each spawned worker process requires additional PostgreSQL connections, see
+  [Performance tuning](#performance-tuning).
 
 `ZAMMAD_PROCESS_DELAYED_COMMUNICATION_INBOUND_JOBS_WORKER_THREADS` <Badge type="tip" text="1" />
 : Threads used for fetching inbound communication channels. How many threads should be processed by a **single** inbound
@@ -204,6 +206,18 @@ the right one. The both variables at the end of the list are valid for both inst
 :
   Zammad's database to use.
 
+`POSTGRES_MAX_CONNECTIONS` ::d:: <Badge type="tip" text="200" />
+: Maximum number of concurrent client connections allowed by the bundled PostgreSQL service (passed via
+  `-c max_connections`). An unmodified Zammad stack needs `150` connections for its three long-lived Rails processes,
+  which exceeds PostgreSQL's upstream default of `100`. Setting `200` by default leaves `47` usable slots above the
+  `150` the stack needs (PostgreSQL keeps `3` of the `200` for superusers, leaving `197` usable) for transient tasks
+  such as `zammad-init` and `zammad-backup`.
+
+  Because this value is passed on the command line, it overrides any `max_connections` setting tuned inside the
+  PostgreSQL data volume, so manual changes in `postgresql.conf` stop applying once the updated stack starts. See
+  [PostgreSQL connections](/en/get-started/installation/docker#postgresql-connections) for how to calculate, change
+  and verify this limit.
+
 `POSTGRESQL_OPTIONS` <Badge type="tip" text="?pool=50" />
 :
   Additional PostgreSQL params to be appended to the database URI.
@@ -263,19 +277,55 @@ depends on your system's resources and typical application load.
 Proceed with caution; when adjusting any of these settings, there is a point at which performance will begin to degrade
 rather than improve, or other problems will begin to emerge.
 
-Below settings may consume all available database connections. Please consider the
-[Configure Database Server](config-db-server) for more information.
+Below settings spawn additional Zammad processes and can consume all available PostgreSQL connections if you do
+not raise the database limit at the same time. By default, each physical Zammad Rails process uses a connection pool of
+`50` connections (set via `POSTGRESQL_OPTIONS`):
+
+```text
+max_connections = connection_pool_size * total_zammad_processes
+                  + superuser_reserved_connections
+                  + reserved_connections
+```
+
+`superuser_reserved_connections` and `reserved_connections` are PostgreSQL's settings of the same name (default `3`
+and `0`). The Zammad role cannot use `reserved_connections` slots unless it is granted
+`pg_use_reserved_connections`. The result is a minimum: leave additional headroom for transient processes such as
+`zammad-init` and `zammad-backup`, which open a connection pool of their own while running.
+
+Count `total_zammad_processes` as:
+
+- **Web server processes:** number of `zammad-railsserver` instances multiplied by `ZAMMAD_WEB_CONCURRENCY` (minimum
+  `1`, `auto` starts one process per available CPU, at least `1`).
+- **Background worker processes:** `1` main process plus the sum of `ZAMMAD_MANAGE_SESSIONS_JOBS_WORKERS`,
+  `ZAMMAD_PROCESS_SESSIONS_JOBS_WORKERS`, `ZAMMAD_PROCESS_SCHEDULED_JOBS_WORKERS`,
+  `ZAMMAD_PROCESS_DELAYED_JOBS_WORKERS`, `ZAMMAD_PROCESS_DELAYED_AI_JOBS_WORKERS` and
+  `ZAMMAD_PROCESS_DELAYED_COMMUNICATION_INBOUND_JOBS_WORKERS`.
+- **WebSocket server:** `1` process.
+- **Other concurrent processes:** any scheduled cronjobs or manual `rails` commands running at the same time.
+
+With the default pool size of `50`, each additional web worker or background worker process adds up to `50` potential
+PostgreSQL connections. For example, setting `ZAMMAD_WEB_CONCURRENCY=2` and `ZAMMAD_PROCESS_DELAYED_JOBS_WORKERS=1`
+adds `2` processes (`100` extra connections) on top of the unmodified baseline. Thread settings such as
+`ZAMMAD_PROCESS_DELAYED_JOBS_WORKER_THREADS` do not add extra processes.
+
+After changing any worker or web concurrency setting, calculate the Zammad process requirement with
+`bundle exec rake zammad:db:max_connections`, add the reserved slots and headroom, and update PostgreSQL accordingly:
+
+- For Docker Compose deployments, set `POSTGRES_MAX_CONNECTIONS` as explained in
+  [PostgreSQL connections](/en/get-started/installation/docker#postgresql-connections).
+- For package or source installations, see [Configure database server](config-db-server).
 
 `ZAMMAD_WEB_CONCURRENCY`
 : Allows spawning `n` workers to allow more simultaneous connections for Zammad's web UI. The value `auto` (lowercase)
   spawns one worker process per available processor, with fractional CPU limits rounded down. If the available
   processor count is below one, Puma runs in single mode with no worker process. Set an explicit worker count if you
-  need worker processes. In case you applied
+  need worker processes. Setting this to `2` or higher, or to `auto` with more than one available processor, increases
+  required PostgreSQL connections, see the calculation above. In case you applied
   [Docker hardware resource limits](docker-compose-scenarios#limit-resources), set the zammad-railsserver's CPU limit
   to a numeric value: for `auto`, choose the CPU limit matching the number of worker processes you want; for an
   explicit worker count, match the CPU limit to that count.
 
-`ZAMMAD_PROCESS_SESSION_JOBS_WORKERS`
+`ZAMMAD_PROCESS_SESSIONS_JOBS_WORKERS`
 : How many processes of the session worker to run at a time. Increasing this value can speed up background jobs (like
   the scheduler) when many users are on Zammad at once. However, it is not useful to adjust this setting if you have
   less than 40 active users at a time. Increasing the amount of these processes can consume a lot of resources!

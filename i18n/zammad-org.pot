@@ -11295,18 +11295,21 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:102
+#: src/en/get-started/installation/docker.md:104
 #, markdown-text
 msgid ""
 "See the [Docker Compose scenarios "
 "page](/en/reference/docker-compose-scenarios) for supported use cases and "
 "detailed instructions on loading scenario files. To change individual "
 "settings, use [Docker specific environment "
-"variables](/en/reference/environment-variables)."
+"variables](/en/reference/environment-variables). If you increase web "
+"concurrency or add background workers, also check [PostgreSQL "
+"connections](#postgresql-connections) to ensure PostgreSQL allows enough "
+"connections."
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:106
+#: src/en/get-started/installation/docker.md:108
 #, markdown-text
 msgid ""
 "If you deployed the stack with Docker Compose by cloning the repository, use "
@@ -11317,13 +11320,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/get-started/installation/docker.md:107
+#: src/en/get-started/installation/docker.md:109
 #, markdown-text, no-wrap
 msgid "How to run commands in the stack"
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:111
+#: src/en/get-started/installation/docker.md:113
 #, markdown-text
 msgid ""
 "Execute commands in your Docker stack by calling `rails` or `rake` via one "
@@ -11331,13 +11334,13 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:113
+#: src/en/get-started/installation/docker.md:115
 #, markdown-text
 msgid "Directly execute a specific command:"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/get-started/installation/docker.md:114
+#: src/en/get-started/installation/docker.md:116
 #, no-wrap
 msgid ""
 "docker compose run --rm zammad-railsserver bundle exec rails r '...your "
@@ -11345,25 +11348,25 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:119
+#: src/en/get-started/installation/docker.md:121
 #, markdown-text
 msgid "Run the interactive Rails console to manually enter Rails commands:"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/get-started/installation/docker.md:120
+#: src/en/get-started/installation/docker.md:122
 #, no-wrap
 msgid "docker compose run --rm zammad-railsserver bundle exec rails c\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:125
+#: src/en/get-started/installation/docker.md:127
 #, markdown-text
 msgid "Via `docker compose exec`:"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/get-started/installation/docker.md:126
+#: src/en/get-started/installation/docker.md:128
 #, no-wrap
 msgid ""
 "docker compose exec zammad-railsserver bundle exec rails r '...your rails "
@@ -11371,7 +11374,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tip)
-#: src/en/get-started/installation/docker.md:130
+#: src/en/get-started/installation/docker.md:132
 #, no-wrap
 msgid ""
 "If you need to retrieve information from the Rails server, you can, for "
@@ -11381,7 +11384,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:138
+#: src/en/get-started/installation/docker.md:140
 #: src/en/get-started/update.md:265
 #: src/en/tutorials/backup-restore-docker.md:73
 #, markdown-text
@@ -11391,8 +11394,169 @@ msgid ""
 "`bundle exec` commands there."
 msgstr ""
 
+#. type: Title ##
+#: src/en/get-started/installation/docker.md:141
+#, markdown-text, no-wrap
+msgid "PostgreSQL connections"
+msgstr ""
+
+#. type: Plain text
+#: src/en/get-started/installation/docker.md:149
+#, markdown-text
+msgid ""
+"An unmodified Zammad Docker Compose stack runs three long-lived Rails "
+"processes (web server, background worker and websocket server), requiring "
+"`150` PostgreSQL connections at the default pool size of `50`. Because that "
+"already exceeds PostgreSQL's upstream default of `100`, `zammad-postgresql` "
+"starts with `-c max_connections=${POSTGRES_MAX_CONNECTIONS:-200}`. That "
+"leaves `47` usable slots above the `150` the stack needs (PostgreSQL "
+"reserves `3` of the `200` for superusers, leaving `197` usable) for "
+"transient Rails processes such as `zammad-init` or the readiness check in "
+"`zammad-backup`."
+msgstr ""
+
+#. type: Fenced div block (info)
+#: src/en/get-started/installation/docker.md:150
+#, no-wrap
+msgid ""
+"Because `max_connections` is passed unconditionally on the PostgreSQL "
+"command line, it overrides any `max_connections`\n"
+"value configured inside the PostgreSQL data volume (for example in "
+"`postgresql.conf`). On existing installations, a\n"
+"value previously tuned inside the data volume stops applying after updating "
+"to a compose stack that passes this flag.\n"
+"Set `POSTGRES_MAX_CONNECTIONS` to preserve or raise your limit instead of "
+"editing files inside the database volume.\n"
+msgstr ""
+
+#. type: Title ###
+#: src/en/get-started/installation/docker.md:157
+#, markdown-text, no-wrap
+msgid "Calculate required connections"
+msgstr ""
+
+#. type: Plain text
+#: src/en/get-started/installation/docker.md:163
+#, markdown-text
+msgid ""
+"When you change web concurrency or add background worker processes (see "
+"[Performance "
+"tuning](/en/reference/environment-variables#performance-tuning)), each extra "
+"process opens its own connection pool (`50` connections by "
+"default). Calculate the requirement for your current configuration by "
+"running Zammad's Rake task in a new `zammad-railsserver` container, which "
+"uses your current `.env` settings:"
+msgstr ""
+
+#. type: Fenced code block (sh)
+#: src/en/get-started/installation/docker.md:164
+#, no-wrap
+msgid ""
+"docker compose run --rm zammad-railsserver bundle exec rake "
+"zammad:db:max_connections\n"
+msgstr ""
+
+#. type: Plain text
+#: src/en/get-started/installation/docker.md:169
+#, markdown-text
+msgid ""
+"Alternatively, recreate `zammad-railsserver` and run the same command in the "
+"running container:"
+msgstr ""
+
+#. type: Fenced code block (sh)
+#: src/en/get-started/installation/docker.md:170
+#, no-wrap
+msgid ""
+"docker compose exec zammad-railsserver bundle exec rake "
+"zammad:db:max_connections\n"
+msgstr ""
+
+#. type: Plain text
+#: src/en/get-started/installation/docker.md:178
+#, markdown-text
+msgid ""
+"`docker compose exec` uses the environment of the existing container, so it "
+"only counts worker settings changed in `.env` after the container was "
+"recreated. Run this task on `zammad-railsserver` so that "
+"`WEB_CONCURRENCY=auto` uses the CPU count available to that "
+"container. Answer the prompts for any concurrent cronjobs or manual `rails` "
+"commands you run alongside the stack."
+msgstr ""
+
+#. type: Title ###
+#: src/en/get-started/installation/docker.md:179
+#, markdown-text, no-wrap
+msgid "Change and verify the connection limit"
+msgstr ""
+
+#. type: Bullet: '1. '
+#: src/en/get-started/installation/docker.md:184
+#, markdown-text
+msgid ""
+"Set `POSTGRES_MAX_CONNECTIONS` in your `.env` file (or in your graphical "
+"Docker front end's stack environment) to at least the calculated floor plus "
+"the configured `superuser_reserved_connections` (`3` by default) and "
+"`reserved_connections` (`0` by default) values, and leave additional room "
+"for transient processes, for example:"
+msgstr ""
+
+#. type: Fenced code block (sh)
+#: src/en/get-started/installation/docker.md:185
+#, no-wrap
+msgid "   POSTGRES_MAX_CONNECTIONS=300\n"
+msgstr ""
+
+#. type: Plain text
+#: src/en/get-started/installation/docker.md:192
+#, markdown-text, no-wrap
+msgid ""
+"   The Rake task output is only a floor because it adds no headroom for "
+"these reserved connections or transient\n"
+"   processes that the prompts do not already cover, such as `zammad-init` "
+"and `zammad-backup`, each of which opens its\n"
+"   own connection pool while running.\n"
+msgstr ""
+
+#. type: Bullet: '2. '
+#: src/en/get-started/installation/docker.md:194
+#, markdown-text
+msgid ""
+"Recreate the `zammad-postgresql` container so it picks up the updated "
+"`max_connections` flag on the command line:"
+msgstr ""
+
+#. type: Fenced code block (sh)
+#: src/en/get-started/installation/docker.md:195
+#, no-wrap
+msgid "   docker compose up -d zammad-postgresql\n"
+msgstr ""
+
+#. type: Bullet: '3. '
+#: src/en/get-started/installation/docker.md:200
+#, markdown-text
+msgid "Verify that the running PostgreSQL instance applied the new limit:"
+msgstr ""
+
+#. type: Fenced code block (sh)
+#: src/en/get-started/installation/docker.md:201
+#, no-wrap
+msgid ""
+"   docker compose exec zammad-postgresql sh -c 'psql -U \"$POSTGRES_USER\" "
+"-d \"$ZAMMAD_DB\" -c \"SHOW max_connections;\"'\n"
+msgstr ""
+
+#. type: Plain text
+#: src/en/get-started/installation/docker.md:207
+#, markdown-text, no-wrap
+msgid ""
+"   If you use a graphical Docker front end, open a shell inside the running "
+"`zammad-postgresql` container and run the\n"
+"   same `psql` command to confirm the active `max_connections` value.\n"
+msgstr ""
+
 #. type: Title #
-#: src/en/get-started/installation/docker.md:139
+#: src/en/get-started/installation/docker.md:208
 #: src/en/reference/software-bill-of-materials.md:1
 #: src/en/reference/software-bill-of-materials.md:6
 #, markdown-text, no-wrap
@@ -11400,7 +11564,7 @@ msgid "Software bill of materials"
 msgstr ""
 
 #. type: Plain text
-#: src/en/get-started/installation/docker.md:142
+#: src/en/get-started/installation/docker.md:211
 #, markdown-text
 msgid ""
 "The Zammad image from 7.4 on carries a [software bill of "
@@ -11862,7 +12026,7 @@ msgstr ""
 
 #. type: Title ##
 #: src/en/get-started/installation/package.md:354
-#: src/en/reference/environment-variables.md:160
+#: src/en/reference/environment-variables.md:162
 #, markdown-text, no-wrap
 msgid "PostgreSQL"
 msgstr ""
@@ -11870,7 +12034,7 @@ msgstr ""
 #. type: Title ##
 #: src/en/get-started/installation/package.md:354
 #: src/en/get-started/installation/package.md:375
-#: src/en/reference/environment-variables.md:215
+#: src/en/reference/environment-variables.md:229
 #, markdown-text, no-wrap
 msgid "Nginx"
 msgstr ""
@@ -14095,7 +14259,8 @@ msgid ""
 "`ZAMMAD_MANAGE_SESSIONS_JOBS_WORKERS` <Badge type=\"tip\" text=\"0\" />\n"
 ": Allows to fork the job that dispatches the session jobs to their workers "
 "to a child process. Allowed value to enable\n"
-"  it: `1`.\n"
+"  it: `1`. Enabling this adds a database-connected worker process, see "
+"[Performance tuning](#performance-tuning).\n"
 msgstr ""
 
 #. type: Plain text
@@ -14113,17 +14278,19 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:93
+#: src/en/reference/environment-variables.md:94
 #, markdown-text, no-wrap
 msgid ""
 "  Self hosted AI users should be careful in increasing it, your AI service "
 "might collapse. For AI cloud service users\n"
 "  with a big Zammad instance, it could make sense to increase it to have "
-"some kind of parallelization.\n"
+"some kind of parallelization. Each spawned\n"
+"  worker process requires additional PostgreSQL connections, see "
+"[Performance tuning](#performance-tuning).\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:98
+#: src/en/reference/environment-variables.md:99
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_PROCESS_DELAYED_AI_JOBS_WORKERS_THREADS` <Badge type=\"tip\" "
@@ -14136,7 +14303,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:103
+#: src/en/reference/environment-variables.md:105
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_PROCESS_DELAYED_COMMUNICATION_INBOUND_JOBS_WORKERS` <Badge "
@@ -14145,11 +14312,13 @@ msgid ""
 "you have many channels and/or mailboxes added.\n"
 "  `0` means a thread in the main process is used, `1` means a separate "
 "worker gets spawned, etc. The maximum number of\n"
-"  workers is `16`.\n"
+"  workers is `16`. Each spawned worker process requires additional "
+"PostgreSQL connections, see\n"
+"  [Performance tuning](#performance-tuning).\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:107
+#: src/en/reference/environment-variables.md:109
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_PROCESS_DELAYED_COMMUNICATION_INBOUND_JOBS_WORKER_THREADS` <Badge "
@@ -14161,7 +14330,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:111
+#: src/en/reference/environment-variables.md:113
 #, markdown-text, no-wrap
 msgid ""
 "`MEMCACHE_SERVERS` <Badge type=\"tip\" text=\"Docker: "
@@ -14172,7 +14341,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:115
+#: src/en/reference/environment-variables.md:117
 #, markdown-text, no-wrap
 msgid ""
 "`REDIS_URL` <Badge type=\"tip\" text=\"Docker: redis://zammad-redis:6379\" "
@@ -14184,7 +14353,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:120
+#: src/en/reference/environment-variables.md:122
 #, markdown-text, no-wrap
 msgid ""
 "`LD_PRELOAD` <Badge type=\"tip\" text=\"libjemalloc.so.2\" /> ::p::\n"
@@ -14197,7 +14366,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:125
+#: src/en/reference/environment-variables.md:127
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_USE_JEMALLOC` ::p::\n"
@@ -14209,13 +14378,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/reference/environment-variables.md:126
+#: src/en/reference/environment-variables.md:128
 #, markdown-text, no-wrap
 msgid "Elasticsearch"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:131
+#: src/en/reference/environment-variables.md:133
 #, markdown-text, no-wrap
 msgid ""
 "`ELASTICSEARCH_ENABLED` ::d:: <Badge type=\"tip\" text=\"true\" />\n"
@@ -14225,7 +14394,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:135
+#: src/en/reference/environment-variables.md:137
 #, markdown-text, no-wrap
 msgid ""
 "`ELASTICSEARCH_HOST` ::d:: <Badge type=\"tip\" text=\"zammad-elasticsearch\" "
@@ -14235,7 +14404,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:139
+#: src/en/reference/environment-variables.md:141
 #, markdown-text, no-wrap
 msgid ""
 "`ELASTICSEARCH_PORT` ::d:: <Badge type=\"tip\" text=\"9200\" />\n"
@@ -14244,7 +14413,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:143
+#: src/en/reference/environment-variables.md:145
 #, markdown-text, no-wrap
 msgid ""
 "`ELASTICSEARCH_SCHEMA` ::d:: <Badge type=\"tip\" text=\"http\" />\n"
@@ -14254,7 +14423,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:147
+#: src/en/reference/environment-variables.md:149
 #, markdown-text, no-wrap
 msgid ""
 "`ELASTICSEARCH_NAMESPACE` ::d:: <Badge type=\"tip\" text=\"zammad\" />\n"
@@ -14264,7 +14433,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:151
+#: src/en/reference/environment-variables.md:153
 #, markdown-text, no-wrap
 msgid ""
 "`ELASTICSEARCH_REINDEX` ::d::\n"
@@ -14275,7 +14444,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:155
+#: src/en/reference/environment-variables.md:157
 #, markdown-text, no-wrap
 msgid ""
 "`ELASTICSEARCH_SSL_VERIFY` ::d:: <Badge type=\"tip\" text=\"true\" />\n"
@@ -14285,7 +14454,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:159
+#: src/en/reference/environment-variables.md:161
 #, markdown-text, no-wrap
 msgid ""
 "`ELASTICSEARCH_HEAP_SIZE` ::d:: <Badge type=\"tip\" text=\"1G\" />\n"
@@ -14295,7 +14464,7 @@ msgid ""
 msgstr ""
 
 #. type: Fenced div block (tip)
-#: src/en/reference/environment-variables.md:162
+#: src/en/reference/environment-variables.md:164
 #, no-wrap
 msgid ""
 "Variables for Docker and package installation are partially different. Check "
@@ -14305,7 +14474,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:170
+#: src/en/reference/environment-variables.md:172
 #, markdown-text, no-wrap
 msgid ""
 "`POSTGRESQL_HOST` ::p:: <Badge type=\"tip\" text=\"zammad-postgresql\" />\n"
@@ -14315,7 +14484,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:174
+#: src/en/reference/environment-variables.md:176
 #, markdown-text, no-wrap
 msgid ""
 "`POSTGRESQL_PORT` ::p:: <Badge type=\"tip\" text=\"5432\" />\n"
@@ -14324,7 +14493,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:178
+#: src/en/reference/environment-variables.md:180
 #, markdown-text, no-wrap
 msgid ""
 "`POSTGRESQL_USER` ::p:: <Badge type=\"tip\" text=\"zammad\" />\n"
@@ -14333,7 +14502,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:182
+#: src/en/reference/environment-variables.md:184
 #, markdown-text, no-wrap
 msgid ""
 "`POSTGRESQL_PASS` ::p:: <Badge type=\"tip\" text=\"zammad\" />\n"
@@ -14342,7 +14511,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:186
+#: src/en/reference/environment-variables.md:188
 #, markdown-text, no-wrap
 msgid ""
 "`POSTGRESQL_DB` ::p:: <Badge type=\"tip\" text=\"zammad_production\" />\n"
@@ -14351,7 +14520,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:190
+#: src/en/reference/environment-variables.md:192
 #, markdown-text, no-wrap
 msgid ""
 "`POSTGRES_HOST` ::d:: <Badge type=\"tip\" text=\"zammad-postgresql\" />\n"
@@ -14361,7 +14530,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:194
+#: src/en/reference/environment-variables.md:196
 #, markdown-text, no-wrap
 msgid ""
 "`POSTGRES_PORT` ::d:: <Badge type=\"tip\" text=\"5432\" />\n"
@@ -14370,7 +14539,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:198
+#: src/en/reference/environment-variables.md:200
 #, markdown-text, no-wrap
 msgid ""
 "`POSTGRES_USER` ::d:: <Badge type=\"tip\" text=\"zammad\" />\n"
@@ -14379,7 +14548,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:202
+#: src/en/reference/environment-variables.md:204
 #, markdown-text, no-wrap
 msgid ""
 "`POSTGRES_PASS` ::d:: <Badge type=\"tip\" text=\"zammad\" />\n"
@@ -14388,7 +14557,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:206
+#: src/en/reference/environment-variables.md:208
 #, markdown-text, no-wrap
 msgid ""
 "`POSTGRES_DB` ::d:: <Badge type=\"tip\" text=\"zammad_production\" />\n"
@@ -14397,7 +14566,37 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:210
+#: src/en/reference/environment-variables.md:215
+#, markdown-text, no-wrap
+msgid ""
+"`POSTGRES_MAX_CONNECTIONS` ::d:: <Badge type=\"tip\" text=\"200\" />\n"
+": Maximum number of concurrent client connections allowed by the bundled "
+"PostgreSQL service (passed via\n"
+"  `-c max_connections`). An unmodified Zammad stack needs `150` connections "
+"for its three long-lived Rails processes,\n"
+"  which exceeds PostgreSQL's upstream default of `100`. Setting `200` by "
+"default leaves `47` usable slots above the\n"
+"  `150` the stack needs (PostgreSQL keeps `3` of the `200` for superusers, "
+"leaving `197` usable) for transient tasks\n"
+"  such as `zammad-init` and `zammad-backup`.\n"
+msgstr ""
+
+#. type: Plain text
+#: src/en/reference/environment-variables.md:220
+#, markdown-text, no-wrap
+msgid ""
+"  Because this value is passed on the command line, it overrides any "
+"`max_connections` setting tuned inside the\n"
+"  PostgreSQL data volume, so manual changes in `postgresql.conf` stop "
+"applying once the updated stack starts. See\n"
+"  [PostgreSQL "
+"connections](/en/get-started/installation/docker#postgresql-connections) for "
+"how to calculate, change\n"
+"  and verify this limit.\n"
+msgstr ""
+
+#. type: Plain text
+#: src/en/reference/environment-variables.md:224
 #, markdown-text, no-wrap
 msgid ""
 "`POSTGRESQL_OPTIONS` <Badge type=\"tip\" text=\"?pool=50\" />\n"
@@ -14406,7 +14605,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:214
+#: src/en/reference/environment-variables.md:228
 #, markdown-text, no-wrap
 msgid ""
 "`POSTGRESQL_DB_CREATE` <Badge type=\"tip\" text=\"true\" />\n"
@@ -14416,7 +14615,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:220
+#: src/en/reference/environment-variables.md:234
 #, markdown-text, no-wrap
 msgid ""
 "`NGINX_EXPOSE_PORT` ::d:: <Badge type=\"tip\" text=\"8080\" />\n"
@@ -14426,7 +14625,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:224
+#: src/en/reference/environment-variables.md:238
 #, markdown-text, no-wrap
 msgid ""
 "`NGINX_PORT` ::d:: <Badge type=\"tip\" text=\"8080\" />\n"
@@ -14435,7 +14634,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:228
+#: src/en/reference/environment-variables.md:242
 #, markdown-text, no-wrap
 msgid ""
 "`NGINX_SERVER_NAME` ::d:: <Badge type=\"tip\" text=\"_\" />\n"
@@ -14445,7 +14644,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:233
+#: src/en/reference/environment-variables.md:247
 #, markdown-text, no-wrap
 msgid ""
 "`NGINX_SERVER_SCHEME` ::d:: <Badge type=\"tip\" text=\"$scheme\" />\n"
@@ -14457,7 +14656,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:237
+#: src/en/reference/environment-variables.md:251
 #, markdown-text, no-wrap
 msgid ""
 "`NGINX_CLIENT_MAX_BODY_SIZE` ::d::\n"
@@ -14466,7 +14665,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:241
+#: src/en/reference/environment-variables.md:255
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_RAILSSERVER_HOST` ::d:: <Badge type=\"tip\" "
@@ -14476,7 +14675,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:245
+#: src/en/reference/environment-variables.md:259
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_RAILSSERVER_PORT` ::d:: <Badge type=\"tip\" text=\"3000\" />\n"
@@ -14485,7 +14684,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:249
+#: src/en/reference/environment-variables.md:263
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_RAILS_PORT` ::p:: <Badge type=\"tip\" text=\"3000\" />\n"
@@ -14494,7 +14693,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:253
+#: src/en/reference/environment-variables.md:267
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_WEBSOCKET_HOST` ::d:: <Badge type=\"tip\" text=\"zammad-websocket\" "
@@ -14504,7 +14703,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:257
+#: src/en/reference/environment-variables.md:271
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_WEBSOCKET_PORT` ::d:: <Badge type=\"tip\" text=\"6042\" />\n"
@@ -14513,13 +14712,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/reference/environment-variables.md:258
+#: src/en/reference/environment-variables.md:272
 #, markdown-text, no-wrap
 msgid "Performance tuning"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:262
+#: src/en/reference/environment-variables.md:276
 #, markdown-text
 msgid ""
 "Each of below settings comes with its own tradeoffs. There are no "
@@ -14528,7 +14727,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:265
+#: src/en/reference/environment-variables.md:279
 #, markdown-text
 msgid ""
 "Proceed with caution; when adjusting any of these settings, there is a point "
@@ -14537,16 +14736,118 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:268
+#: src/en/reference/environment-variables.md:283
 #, markdown-text
 msgid ""
-"Below settings may consume all available database connections. Please "
-"consider the [Configure Database Server](config-db-server) for more "
-"information."
+"Below settings spawn additional Zammad processes and can consume all "
+"available PostgreSQL connections if you do not raise the database limit at "
+"the same time. By default, each physical Zammad Rails process uses a "
+"connection pool of `50` connections (set via `POSTGRESQL_OPTIONS`):"
+msgstr ""
+
+#. type: Fenced code block (text)
+#: src/en/reference/environment-variables.md:284
+#, no-wrap
+msgid ""
+"max_connections = connection_pool_size * total_zammad_processes\n"
+"                  + superuser_reserved_connections\n"
+"                  + reserved_connections\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:277
+#: src/en/reference/environment-variables.md:294
+#, markdown-text
+msgid ""
+"`superuser_reserved_connections` and `reserved_connections` are PostgreSQL's "
+"settings of the same name (default `3` and `0`). The Zammad role cannot use "
+"`reserved_connections` slots unless it is granted "
+"`pg_use_reserved_connections`. The result is a minimum: leave additional "
+"headroom for transient processes such as `zammad-init` and `zammad-backup`, "
+"which open a connection pool of their own while running."
+msgstr ""
+
+#. type: Plain text
+#: src/en/reference/environment-variables.md:296
+#, markdown-text
+msgid "Count `total_zammad_processes` as:"
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/reference/environment-variables.md:305
+#, markdown-text
+msgid ""
+"**Web server processes:** number of `zammad-railsserver` instances "
+"multiplied by `ZAMMAD_WEB_CONCURRENCY` (minimum `1`, `auto` starts one "
+"process per available CPU, at least `1`)."
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/reference/environment-variables.md:305
+#, markdown-text
+msgid ""
+"**Background worker processes:** `1` main process plus the sum of "
+"`ZAMMAD_MANAGE_SESSIONS_JOBS_WORKERS`, "
+"`ZAMMAD_PROCESS_SESSIONS_JOBS_WORKERS`, "
+"`ZAMMAD_PROCESS_SCHEDULED_JOBS_WORKERS`, "
+"`ZAMMAD_PROCESS_DELAYED_JOBS_WORKERS`, "
+"`ZAMMAD_PROCESS_DELAYED_AI_JOBS_WORKERS` and "
+"`ZAMMAD_PROCESS_DELAYED_COMMUNICATION_INBOUND_JOBS_WORKERS`."
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/reference/environment-variables.md:305
+#, markdown-text
+msgid "**WebSocket server:** `1` process."
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/reference/environment-variables.md:305
+#, markdown-text
+msgid ""
+"**Other concurrent processes:** any scheduled cronjobs or manual `rails` "
+"commands running at the same time."
+msgstr ""
+
+#. type: Plain text
+#: src/en/reference/environment-variables.md:310
+#, markdown-text
+msgid ""
+"With the default pool size of `50`, each additional web worker or background "
+"worker process adds up to `50` potential PostgreSQL connections. For "
+"example, setting `ZAMMAD_WEB_CONCURRENCY=2` and "
+"`ZAMMAD_PROCESS_DELAYED_JOBS_WORKERS=1` adds `2` processes (`100` extra "
+"connections) on top of the unmodified baseline. Thread settings such as "
+"`ZAMMAD_PROCESS_DELAYED_JOBS_WORKER_THREADS` do not add extra processes."
+msgstr ""
+
+#. type: Plain text
+#: src/en/reference/environment-variables.md:313
+#, markdown-text
+msgid ""
+"After changing any worker or web concurrency setting, calculate the Zammad "
+"process requirement with `bundle exec rake zammad:db:max_connections`, add "
+"the reserved slots and headroom, and update PostgreSQL accordingly:"
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/reference/environment-variables.md:317
+#, markdown-text
+msgid ""
+"For Docker Compose deployments, set `POSTGRES_MAX_CONNECTIONS` as explained "
+"in [PostgreSQL "
+"connections](/en/get-started/installation/docker#postgresql-connections)."
+msgstr ""
+
+#. type: Bullet: '- '
+#: src/en/reference/environment-variables.md:317
+#, markdown-text
+msgid ""
+"For package or source installations, see [Configure database "
+"server](config-db-server)."
+msgstr ""
+
+#. type: Plain text
+#: src/en/reference/environment-variables.md:327
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_WEB_CONCURRENCY`\n"
@@ -14556,7 +14857,10 @@ msgid ""
 "limits rounded down. If the available\n"
 "  processor count is below one, Puma runs in single mode with no worker "
 "process. Set an explicit worker count if you\n"
-"  need worker processes. In case you applied\n"
+"  need worker processes. Setting this to `2` or higher, or to `auto` with "
+"more than one available processor, increases\n"
+"  required PostgreSQL connections, see the calculation above. In case you "
+"applied\n"
 "  [Docker hardware resource "
 "limits](docker-compose-scenarios#limit-resources), set the "
 "zammad-railsserver's CPU limit\n"
@@ -14566,10 +14870,10 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:282
+#: src/en/reference/environment-variables.md:332
 #, markdown-text, no-wrap
 msgid ""
-"`ZAMMAD_PROCESS_SESSION_JOBS_WORKERS`\n"
+"`ZAMMAD_PROCESS_SESSIONS_JOBS_WORKERS`\n"
 ": How many processes of the session worker to run at a time. Increasing this "
 "value can speed up background jobs (like\n"
 "  the scheduler) when many users are on Zammad at once. However, it is not "
@@ -14579,9 +14883,9 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:285
-#: src/en/reference/environment-variables.md:292
-#: src/en/reference/environment-variables.md:299
+#: src/en/reference/environment-variables.md:335
+#: src/en/reference/environment-variables.md:342
+#: src/en/reference/environment-variables.md:349
 #, markdown-text, no-wrap
 msgid ""
 "  In case you applied [Docker hardware resource "
@@ -14590,7 +14894,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:289
+#: src/en/reference/environment-variables.md:339
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_PROCESS_SCHEDULED_JOBS_WORKERS`\n"
@@ -14600,7 +14904,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:296
+#: src/en/reference/environment-variables.md:346
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_PROCESS_DELAYED_JOBS_WORKERS`\n"
@@ -14611,7 +14915,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:303
+#: src/en/reference/environment-variables.md:353
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_PROCESS_DELAYED_JOBS_WORKER_THREADS`\n"
@@ -14621,13 +14925,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/reference/environment-variables.md:304
+#: src/en/reference/environment-variables.md:354
 #, markdown-text, no-wrap
 msgid "HTTP client settings"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:308
+#: src/en/reference/environment-variables.md:358
 #, markdown-text
 msgid ""
 "Global HTTP timeout settings. These variables control the default timeout "
@@ -14636,7 +14940,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:312
+#: src/en/reference/environment-variables.md:362
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_HTTP_OPEN_TIMEOUT` <Badge type=\"tip\" text=\"30\" />\n"
@@ -14645,7 +14949,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:316
+#: src/en/reference/environment-variables.md:366
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_HTTP_READ_TIMEOUT` <Badge type=\"tip\" text=\"60\" />\n"
@@ -14655,7 +14959,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:321
+#: src/en/reference/environment-variables.md:371
 #, markdown-text, no-wrap
 msgid ""
 "`ZAMMAD_HTTP_TOTAL_TIMEOUT` <Badge type=\"tip\" text=\"60\" />\n"
@@ -14667,13 +14971,13 @@ msgid ""
 msgstr ""
 
 #. type: Title ##
-#: src/en/reference/environment-variables.md:322
+#: src/en/reference/environment-variables.md:372
 #, markdown-text, no-wrap
 msgid "How to set environment variables"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:327
+#: src/en/reference/environment-variables.md:377
 #, markdown-text
 msgid ""
 "It depends on how you installed Zammad (package, Docker). Either set it via "
@@ -14684,55 +14988,55 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:329
+#: src/en/reference/environment-variables.md:379
 #, markdown-text
 msgid "Examples for package installations:"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:331
+#: src/en/reference/environment-variables.md:381
 #, markdown-text
 msgid "Set OPTION to \"value\":"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/reference/environment-variables.md:332
+#: src/en/reference/environment-variables.md:382
 #, no-wrap
 msgid "zammad config:set OPTION=value\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:337
+#: src/en/reference/environment-variables.md:387
 #, markdown-text
 msgid "Get OPTION:"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/reference/environment-variables.md:338
+#: src/en/reference/environment-variables.md:388
 #, no-wrap
 msgid "zammad config:get OPTION\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:343
+#: src/en/reference/environment-variables.md:393
 #, markdown-text
 msgid "Unset OPTION:"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/reference/environment-variables.md:344
+#: src/en/reference/environment-variables.md:394
 #, no-wrap
 msgid "zammad config:unset OPTION\n"
 msgstr ""
 
 #. type: Plain text
-#: src/en/reference/environment-variables.md:349
+#: src/en/reference/environment-variables.md:399
 #, markdown-text
 msgid "Restart Zammad after changing settings:"
 msgstr ""
 
 #. type: Fenced code block (sh)
-#: src/en/reference/environment-variables.md:350
+#: src/en/reference/environment-variables.md:400
 #: src/en/reference/memory-allocator.md:39
 #, no-wrap
 msgid "sudo systemctl restart zammad\n"

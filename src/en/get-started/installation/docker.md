@@ -98,7 +98,9 @@ loading predefined scenario files, adjusting environment variables and adding fi
 
 See the [Docker Compose scenarios page](/en/reference/docker-compose-scenarios) for supported use cases and detailed
 instructions on loading scenario files. To change individual settings, use
-[Docker specific environment variables](/en/reference/environment-variables).
+[Docker specific environment variables](/en/reference/environment-variables). If you increase web concurrency or add
+background workers, also check [PostgreSQL connections](#postgresql-connections) to ensure PostgreSQL allows enough
+connections.
 
 If you deployed the stack with Docker Compose by cloning the repository, use its `local/` directory for files that
 belong only to your instance. See the
@@ -135,6 +137,73 @@ output in your terminal.
 
 If you don't use the Docker Compose CLI, open a console on the running `zammad-railsserver` container in your Docker
 front end and run the same `bundle exec` commands there.
+
+## PostgreSQL connections
+
+An unmodified Zammad Docker Compose stack runs three long-lived Rails processes (web server, background worker and
+websocket server), requiring `150` PostgreSQL connections at the default pool size of `50`. Because that already
+exceeds PostgreSQL's upstream default of `100`, `zammad-postgresql` starts with
+`-c max_connections=${POSTGRES_MAX_CONNECTIONS:-200}`. That leaves `47` usable slots above the `150` the stack needs
+(PostgreSQL reserves `3` of the `200` for superusers, leaving `197` usable) for transient Rails processes such as
+`zammad-init` or the readiness check in `zammad-backup`.
+
+::: info
+Because `max_connections` is passed unconditionally on the PostgreSQL command line, it overrides any `max_connections`
+value configured inside the PostgreSQL data volume (for example in `postgresql.conf`). On existing installations, a
+value previously tuned inside the data volume stops applying after updating to a compose stack that passes this flag.
+Set `POSTGRES_MAX_CONNECTIONS` to preserve or raise your limit instead of editing files inside the database volume.
+:::
+
+### Calculate required connections
+
+When you change web concurrency or add background worker processes (see
+[Performance tuning](/en/reference/environment-variables#performance-tuning)), each extra process opens its own
+connection pool (`50` connections by default). Calculate the requirement for your current configuration by running
+Zammad's Rake task in a new `zammad-railsserver` container, which uses your current `.env` settings:
+
+```sh
+docker compose run --rm zammad-railsserver bundle exec rake zammad:db:max_connections
+```
+
+Alternatively, recreate `zammad-railsserver` and run the same command in the running container:
+
+```sh
+docker compose exec zammad-railsserver bundle exec rake zammad:db:max_connections
+```
+
+`docker compose exec` uses the environment of the existing container, so it only counts worker settings changed in
+`.env` after the container was recreated. Run this task on `zammad-railsserver` so that `WEB_CONCURRENCY=auto` uses the
+CPU count available to that container. Answer the prompts for any concurrent cronjobs or manual `rails` commands you
+run alongside the stack.
+
+### Change and verify the connection limit
+
+1. Set `POSTGRES_MAX_CONNECTIONS` in your `.env` file (or in your graphical Docker front end's stack environment) to at
+   least the calculated floor plus the configured `superuser_reserved_connections` (`3` by default) and
+   `reserved_connections` (`0` by default) values, and leave additional room for transient processes, for example:
+
+   ```sh
+   POSTGRES_MAX_CONNECTIONS=300
+   ```
+
+   The Rake task output is only a floor because it adds no headroom for these reserved connections or transient
+   processes that the prompts do not already cover, such as `zammad-init` and `zammad-backup`, each of which opens its
+   own connection pool while running.
+
+2. Recreate the `zammad-postgresql` container so it picks up the updated `max_connections` flag on the command line:
+
+   ```sh
+   docker compose up -d zammad-postgresql
+   ```
+
+3. Verify that the running PostgreSQL instance applied the new limit:
+
+   ```sh
+   docker compose exec zammad-postgresql sh -c 'psql -U "$POSTGRES_USER" -d "$ZAMMAD_DB" -c "SHOW max_connections;"'
+   ```
+
+   If you use a graphical Docker front end, open a shell inside the running `zammad-postgresql` container and run the
+   same `psql` command to confirm the active `max_connections` value.
 
 ## Software bill of materials
 
