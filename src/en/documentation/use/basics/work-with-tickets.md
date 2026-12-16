@@ -154,7 +154,9 @@ Merge
 
 Change customer
 :
-  Reassign the ticket to another customer.
+  Reassign the ticket to another customer. You can also create a new customer directly from this flyout by clicking
+  `Create new customer`. Fill in the form and click `Create`. The new customer is then selected in the **Customer**
+  field; click `Update` to apply it to the ticket.
 
 ## Unprocessable email tickets
 

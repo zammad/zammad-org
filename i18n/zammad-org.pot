@@ -4199,22 +4199,26 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/documentation/use/basics/work-with-tickets.md:158
+#: src/en/documentation/use/basics/work-with-tickets.md:160
 #, markdown-text, no-wrap
 msgid ""
 "Change customer\n"
 ":\n"
-"  Reassign the ticket to another customer.\n"
+"  Reassign the ticket to another customer. You can also create a new "
+"customer directly from this flyout by clicking\n"
+"  `Create new customer`. Fill in the form and click `Create`. The new "
+"customer is then selected in the **Customer**\n"
+"  field; click `Update` to apply it to the ticket.\n"
 msgstr ""
 
 #. type: Title ##
-#: src/en/documentation/use/basics/work-with-tickets.md:159
+#: src/en/documentation/use/basics/work-with-tickets.md:161
 #, markdown-text, no-wrap
 msgid "Unprocessable email tickets"
 msgstr ""
 
 #. type: Plain text
-#: src/en/documentation/use/basics/work-with-tickets.md:164
+#: src/en/documentation/use/basics/work-with-tickets.md:166
 #, markdown-text
 msgid ""
 "Zammad turns incoming emails into tickets. When an email could not be "
@@ -4224,13 +4228,13 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/basics/work-with-tickets.md:167
+#: src/en/documentation/use/basics/work-with-tickets.md:169
 #, markdown-text
 msgid "`Download raw email`: the email as the sender sent it."
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/basics/work-with-tickets.md:167
+#: src/en/documentation/use/basics/work-with-tickets.md:169
 #, markdown-text
 msgid ""
 "`Download processing log`: the technical details Zammad logged when "
@@ -4238,7 +4242,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/documentation/use/basics/work-with-tickets.md:170
+#: src/en/documentation/use/basics/work-with-tickets.md:172
 #, markdown-text
 msgid ""
 "The ticket may show no customer at all or a customer without an email "
@@ -4247,7 +4251,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/basics/work-with-tickets.md:177
+#: src/en/documentation/use/basics/work-with-tickets.md:179
 #, markdown-text
 msgid ""
 "**Broken sender address**: the raw email shows who wrote. Correct the "
@@ -4256,7 +4260,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/basics/work-with-tickets.md:177
+#: src/en/documentation/use/basics/work-with-tickets.md:179
 #, markdown-text
 msgid ""
 "**No sender at all**: the ticket has no customer. Look up who wrote in the "
@@ -4264,7 +4268,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#: src/en/documentation/use/basics/work-with-tickets.md:177
+#: src/en/documentation/use/basics/work-with-tickets.md:179
 #, markdown-text
 msgid ""
 "**Nothing readable**: check the processing log, close the ticket and hand "
@@ -4272,7 +4276,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: src/en/documentation/use/basics/work-with-tickets.md:182
+#: src/en/documentation/use/basics/work-with-tickets.md:184
 #, markdown-text
 msgid ""
 "You now know the basics and how to work with tickets in general. However, "
