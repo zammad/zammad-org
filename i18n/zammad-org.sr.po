@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-11 14:37+0000\n"
+"PO-Revision-Date: 2026-12-17 12:48+0000\n"
 "Last-Translator: Dusan Vuckovic <dv@zammad.com>\n"
 "Language-Team: Serbian <https://translations.zammad.org/projects/"
 "documentations/zammad-org/sr/>\n"
@@ -2729,17 +2729,17 @@ msgstr ""
 #. type: Bullet: '- '
 #: src/en/documentation/use/advanced-features.md:285
 msgid "Unassign owner"
-msgstr "Скидање доделе власника"
+msgstr "Скини доделу власника"
 
 #. type: Bullet: '- '
 #: src/en/documentation/use/advanced-features.md:285
 msgid "Unassign owner and set group"
-msgstr "Скидање доделе власника и пребацивање у групу"
+msgstr "Скини доделу власника и пребаци у групу"
 
 #. type: Bullet: '- '
 #: src/en/documentation/use/advanced-features.md:285
 msgid "Run macro"
-msgstr "Покретање макроа"
+msgstr "Покрени макро"
 
 #. type: Plain text
 #: src/en/documentation/use/advanced-features.md:288
@@ -4032,8 +4032,8 @@ msgid ""
 "![Screenshot shows different color-coded states](/screenshots/documentation/"
 "use/overviews/states.png)"
 msgstr ""
-"![Пример снимка екрана (пуна страна)](/screenshots/documentation/use/"
-"overviews/states.png)"
+"![Снимак екрана приказује различита стања означена бојама](/screenshots/"
+"documentation/use/overviews/states.png)"
 
 #. type: Title ###
 #: src/en/documentation/use/basics/ticket-basics.md:84
@@ -4082,8 +4082,8 @@ msgid ""
 "![Screenshot shows different color-coded priorities](/screenshots/"
 "documentation/use/overviews/priorities.png)"
 msgstr ""
-"![Пример снимка екрана (пуна страна)](/screenshots/documentation/use/"
-"overviews/priorities.png)"
+"![Снимак екрана приказује различите приоритете означене бојама](/screenshots/"
+"documentation/use/overviews/priorities.png)"
 
 #. type: Plain text
 #: src/en/documentation/use/basics/ticket-basics.md:100
@@ -4760,6 +4760,13 @@ msgid ""
 "  `Create new customer`. Fill in the form and click `Create`. The new customer is then selected in the **Customer**\n"
 "  field; click `Update` to apply it to the ticket.\n"
 msgstr ""
+"Промени клијента\n"
+":\n"
+"  Доделите тикет другом клијенту. Новог клијента можете да додате и директно "
+"из овог бочног панела кликом на\n"
+"  `Додај новог клијента`. Попуните форму и кликните на `Додај`. Нови клијент "
+"је тада изабран у пољу **Клијент**;\n"
+"  кликните на `Освежи` да га примените на тикет.\n"
 
 #. type: Title ##
 #: src/en/documentation/use/basics/work-with-tickets.md:161
@@ -4886,8 +4893,8 @@ msgid ""
 "![Screenshot shows the ticket detail view](/screenshots/generated/"
 "documentation/use/basics-zammad-ui/zammad-ui-full.png)"
 msgstr ""
-"![Пример снимка екрана (пуна страна)](/screenshots/generated/documentation/"
-"use/basics-zammad-ui/zammad-ui-full.png)"
+"![Снимак екрана приказује приказ детаља тикета](/screenshots/generated/"
+"documentation/use/basics-zammad-ui/zammad-ui-full.png)"
 
 #. type: Title ##
 #: src/en/documentation/use/basics/zammad-ui.md:18
@@ -5363,7 +5370,7 @@ msgstr ""
 #: src/en/documentation/use/personal-settings.md:6
 #, no-wrap
 msgid "Personal settings"
-msgstr "Подешавање профила"
+msgstr "Лична подешавања"
 
 #. type: Title ###
 #: src/en/documentation/use/faq.md:83
@@ -5660,7 +5667,7 @@ msgstr "Расположење клијента (опционо)"
 #: src/en/documentation/use/guides/ai.md:37
 #, no-wrap
 msgid "Writing assistant tools"
-msgstr "Алатке помоћника писања"
+msgstr "Алатке помоћника за писање"
 
 #. type: Plain text
 #: src/en/documentation/use/guides/ai.md:44
@@ -5685,8 +5692,8 @@ msgid ""
 "![Screenshot shows Zammad's smart editor menu](/screenshots/generated/"
 "documentation/use/guide-ai/ai-writing-assistant-tools.png)"
 msgstr ""
-"![Снимак екрана који приказује мени радњи макроа](/screenshots/generated/"
-"documentation/use/guide-ai/ai-writing-assistant-tools.png)"
+"![Снимак екрана који приказује мени паметног уредника Zammad-а](/screenshots/"
+"generated/documentation/use/guide-ai/ai-writing-assistant-tools.png)"
 
 #. type: Fenced div block (warning)
 #: src/en/documentation/use/guides/ai.md:47
@@ -5956,14 +5963,14 @@ msgid ""
 "![Screenshot shows AI agent ticket history entry](/screenshots/documentation/"
 "use/ai/ai-agent-ticket-history.png)"
 msgstr ""
-"![Пример снимка екрана (пуна страна)](/screenshots/documentation/use/ai/ai-"
-"agent-ticket-history.png)"
+"![Снимак екрана приказује унос AI агента у историјату тикета](/screenshots/"
+"documentation/use/ai/ai-agent-ticket-history.png)"
 
 #. type: Title ###
 #: src/en/documentation/use/guides/ai.md:119
 #, no-wrap
 msgid "Simultaneous work detection"
-msgstr "Откривање истовремене обраде"
+msgstr "Откривање истовременог рада"
 
 #. type: Plain text
 #: src/en/documentation/use/guides/ai.md:124
@@ -5989,8 +5996,8 @@ msgid ""
 "![Screenshot shows avatar of an AI agent](/screenshots/documentation/use/ai/"
 "ai-live-user.png)"
 msgstr ""
-"![Пример снимка екрана (пуна страна)](/screenshots/documentation/use/ai/ai-"
-"live-user.png)"
+"![Снимак екрана приказује аватар AI агента](/screenshots/documentation/use/"
+"ai/ai-live-user.png)"
 
 #. type: Title ###
 #: src/en/documentation/use/guides/ai.md:129
@@ -6519,7 +6526,7 @@ msgstr ""
 #: src/en/documentation/use/guides/cti.md:16
 #, no-wrap
 msgid "Call notifications"
-msgstr "Online обавештење"
+msgstr "Обавештења о позивима"
 
 #. type: Plain text
 #: src/en/documentation/use/guides/cti.md:20
@@ -6586,7 +6593,7 @@ msgstr "јављање на позив не отвара приказ клије
 #. type: Bullet: '- '
 #: src/en/documentation/use/guides/cti.md:35
 msgid "no browser notifications appear"
-msgstr "Online обавештење"
+msgstr "не појављују се обавештења у претраживачу"
 
 #. type: Plain text
 #: src/en/documentation/use/guides/cti.md:39
@@ -6969,7 +6976,7 @@ msgstr ""
 #. type: Bullet: '- '
 #: src/en/documentation/use/guides/editor.md:23
 msgid "[AI assistant text tools](ai#writing-assistant-tools )"
-msgstr "[Текстуални алати AI асистента](ai#writing-assistant-tools )"
+msgstr "[Текстуалне алатке AI помоћника](ai#алатке-помоћника-за-писање )"
 
 #. type: Bullet: '- '
 #: src/en/documentation/use/guides/editor.md:23
@@ -7580,7 +7587,7 @@ msgstr ""
 #: src/en/documentation/use/guides/knowledge-base.md:112
 #, no-wrap
 msgid "Category permissions"
-msgstr "Rails команде"
+msgstr "Дозволе категорије"
 
 #. type: Plain text
 #: src/en/documentation/use/guides/knowledge-base.md:119
@@ -7792,10 +7799,10 @@ msgid ""
 "home sorts its top-level categories."
 msgstr ""
 "Категорије и одговори се могу сортирати по категоријама. Отворите мени ::a:: "
-"на горњој траци и изаберите **Сортирај садржај**. Трака за сортирање се "
-"појављује на дну екрана. Унутар категорије, прелазите између језичака "
-"**Категорије** и **Одговори** да засебно уредите редослед обе листе; на "
-"почетној страни базе знања сортирају се категорије највишег нивоа."
+"на горњој траци и изаберите **Промени редослед садржаја**. Трака за "
+"сортирање се појављује на дну екрана. Унутар категорије, прелазите између "
+"језичака **Категорије** и **Одговори** да засебно уредите редослед обе "
+"листе; на почетној страни базе знања сортирају се категорије највишег нивоа."
 
 #. type: Plain text
 #: src/en/documentation/use/guides/knowledge-base.md:177
@@ -8541,7 +8548,7 @@ msgstr "Пратите време на чланцима тикета"
 #: src/en/documentation/use/guides/mobile-view.md:63
 #, no-wrap
 msgid "Push notifications"
-msgstr "Online обавештење"
+msgstr "Пуш обавештења"
 
 #. type: Plain text
 #: src/en/documentation/use/guides/mobile-view.md:68
@@ -8911,7 +8918,7 @@ msgid ""
 "![Screenshot shows ticket states](/screenshots/documentation/use/overviews/"
 "states.png)"
 msgstr ""
-"![Пример снимка екрана (пуна страна)](/screenshots/documentation/use/"
+"![Снимак екрана приказује стања тикета](/screenshots/documentation/use/"
 "overviews/states.png)"
 
 #. type: Bullet: '- '
@@ -8957,7 +8964,7 @@ msgid ""
 "![Screenshot shows ticket priorities](/screenshots/documentation/use/"
 "overviews/priorities.png)"
 msgstr ""
-"![Пример снимка екрана (пуна страна)](/screenshots/documentation/use/"
+"![Снимак екрана приказује приоритете тикета](/screenshots/documentation/use/"
 "overviews/priorities.png)"
 
 #. type: Bullet: '- '
@@ -9265,8 +9272,8 @@ msgid ""
 "![Screenshot shows detailed search](/screenshots/generated/documentation/use/"
 "guide-search/search-detail.png)"
 msgstr ""
-"![Пример снимка екрана (пуна страна)](/screenshots/generated/documentation/"
-"use/guide-search/search-detail.png)"
+"![Снимак екрана приказује детаљну претрагу](/screenshots/generated/"
+"documentation/use/guide-search/search-detail.png)"
 
 #. type: Title ###
 #: src/en/documentation/use/guides/search.md:47
@@ -9685,8 +9692,9 @@ msgid ""
 "(/screenshots/generated/documentation/use/guide-secure-email/secure-email-"
 "signing-only.png)"
 msgstr ""
-"![Пример снимка екрана (пуна страна)](/screenshots/generated/documentation/"
-"use/guide-secure-email/secure-email-signing-only.png)"
+"![Снимак екрана приказује одлазну имејл поруку која је само потписана, а не "
+"и шифрована](/screenshots/generated/documentation/use/guide-secure-email/"
+"secure-email-signing-only.png)"
 
 #. type: Title ##
 #: src/en/documentation/use/guides/secure-email.md:30
@@ -10021,8 +10029,8 @@ msgid ""
 "![Screenshot shows 2FA methods in personal settings](/screenshots/generated/"
 "documentation/use/guide-2fa/2fa-methods-profile-setup.png)"
 msgstr ""
-"![Пример снимка екрана (пуна страна)](/screenshots/generated/documentation/"
-"use/guide-2fa/2fa-methods-profile-setup.png)"
+"![Снимак екрана приказује 2FA методе у личним подешавањима](/screenshots/"
+"generated/documentation/use/guide-2fa/2fa-methods-profile-setup.png)"
 
 #. type: Plain text
 #: src/en/documentation/use/guides/two-factor-auth.md:28
@@ -10066,8 +10074,8 @@ msgid ""
 "![Screenshot shows app authentication configuration](/screenshots/"
 "documentation/use/two-factor-auth-usage/2fa-app-setup.png)"
 msgstr ""
-"![Пример снимка екрана (пуна страна)](/screenshots/documentation/use/two-"
-"factor-auth-usage/2fa-app-setup.png)"
+"![Снимак екрана приказује подешавање аутентификације преко апликације](/"
+"screenshots/documentation/use/two-factor-auth-usage/2fa-app-setup.png)"
 
 #. type: Plain text
 #: src/en/documentation/use/guides/two-factor-auth.md:41
@@ -10185,8 +10193,9 @@ msgid ""
 "![Screenshot shows security key authentication configuration](/screenshots/"
 "documentation/use/two-factor-auth-usage/2fa-security-key-panel.png)"
 msgstr ""
-"![Пример снимка екрана (пуна страна)](/screenshots/documentation/use/two-"
-"factor-auth-usage/2fa-security-key-panel.png)"
+"![Снимак екрана приказује подешавање аутентификације безбедносним кључем](/"
+"screenshots/documentation/use/two-factor-auth-usage/2fa-security-key-"
+"panel.png)"
 
 #. type: Plain text
 #: src/en/documentation/use/guides/two-factor-auth.md:72
@@ -10216,8 +10225,8 @@ msgid ""
 "![Screenshot shows security key authentication configuration](/screenshots/"
 "documentation/use/two-factor-auth-usage/2fa-passkey-auth.png)"
 msgstr ""
-"![Пример снимка екрана (пуна страна)](/screenshots/documentation/use/two-"
-"factor-auth-usage/2fa-passkey-auth.png)"
+"![Снимак екрана приказује подешавање аутентификације безбедносним кључем](/"
+"screenshots/documentation/use/two-factor-auth-usage/2fa-passkey-auth.png)"
 
 #. type: Plain text
 #: src/en/documentation/use/guides/two-factor-auth.md:80
@@ -10333,11 +10342,11 @@ msgid ""
 "authentication. Click on **Or use one of your recovery codes**, enter one of "
 "your unused codes and click on **Sign in**."
 msgstr ""
-"Алтернативно, можете користити и један од својих кодова за повратни приступ, "
-"који су аутоматски генерисани за ваш налог током почетног подешавања "
-"двофакторске аутентификације. Кликните на **Или употребите један од ваших "
-"кодова за повратни приступ**, унесите један од својих неискоришћених кодова "
-"и кликните на **Пријави се**."
+"Алтернативно, можете користити и једну од својих шифри за опоравак, које су "
+"аутоматски генерисане за ваш налог током почетног подешавања двофакторске "
+"аутентификације. Кликните на **Или искористи једну од својих шифри за "
+"опоравак**, унесите једну од својих неискоришћених шифри и кликните на "
+"**Пријави се**."
 
 #. type: Plain text
 #: src/en/documentation/use/guides/two-factor-auth.md:114
@@ -10345,8 +10354,8 @@ msgid ""
 "![Log in screen with recovery codes link](/screenshots/documentation/use/two-"
 "factor-auth-usage/2fa-login-recovery-codes.png)"
 msgstr ""
-"![Пример снимка екрана (пуна страна)](/screenshots/documentation/use/two-"
-"factor-auth-usage/2fa-login-recovery-codes.png)"
+"![Екран за пријаву са линком за шифре за опоравак](/screenshots/"
+"documentation/use/two-factor-auth-usage/2fa-login-recovery-codes.png)"
 
 #. type: Fenced div block (warning)
 #: src/en/documentation/use/guides/two-factor-auth.md:115
@@ -10355,7 +10364,8 @@ msgid ""
 "You can use a single recovery code only once! In case you exhaust the list of your recovery codes, it is recommended\n"
 "you regenerate them for your account.\n"
 msgstr ""
-"Један код за повратни приступ можете искористити само једном! У случају да потрошите листу својих кодова за повратни приступ, препоручује се\n"
+"Једну шифру за опоравак можете искористити само једном! У случају да "
+"потрошите листу својих шифри за опоравак, препоручује се\n"
 "да их регенеришете за свој налог.\n"
 
 #. type: Title ##
@@ -10392,9 +10402,9 @@ msgid ""
 "You will be asked to print out or save the generated recovery codes in a "
 "safe place. Once used, a recovery code cannot be reused."
 msgstr ""
-"Биће вам затражено да одштампате или сачувате генерисане кодове за повратни "
-"приступ на сигурном месту. Једном искоришћени, код за повратни приступ се не "
-"може поново употребити."
+"Биће вам затражено да одштампате или сачувате генерисане шифре за опоравак "
+"на сигурном месту. Једном искоришћена, шифра за опоравак се не може поново "
+"употребити."
 
 #. type: Plain text
 #: src/en/documentation/use/guides/two-factor-auth.md:132
@@ -10402,8 +10412,9 @@ msgid ""
 "![Screenshot shows output of recovery codes during 2FA setup](/screenshots/"
 "documentation/use/two-factor-auth-usage/2fa-app-setup-recovery-codes.png)"
 msgstr ""
-"![Пример снимка екрана (пуна страна)](/screenshots/documentation/use/two-"
-"factor-auth-usage/2fa-app-setup-recovery-codes.png)"
+"![Снимак екрана приказује шифре за опоравак током подешавања 2FA](/"
+"screenshots/documentation/use/two-factor-auth-usage/2fa-app-setup-recovery-"
+"codes.png)"
 
 #. type: Plain text
 #: src/en/documentation/use/guides/two-factor-auth.md:136
@@ -10413,10 +10424,10 @@ msgid ""
 "fresh codes. You can do this by clicking on `Regenerate recovery codes` "
 "button in your Personal settings' 2FA section."
 msgstr ""
-"Такође имате опцију да у било ком тренутку регенеришете своје кодове за "
-"повратни приступ, чиме се поништавају већ постојећи кодови и добијате листу "
-"нових кодова. То можете урадити кликом на дугме `Regeneriši kodove za "
-"povratni pristup` у 2FA подешавањима свог профила."
+"Такође имате опцију да у било ком тренутку регенеришете своје шифре за "
+"опоравак, чиме се поништавају већ постојеће шифре и добијате листу нових "
+"шифри. То можете урадити кликом на дугме `Регенериши шифре за опоравак` у "
+"2FA одељку својих личних подешавања."
 
 #. type: Title ##
 #: src/en/documentation/use/guides/two-factor-auth.md:137
@@ -10478,8 +10489,9 @@ msgid ""
 "screenshots/generated/documentation/use/guide-2fa/2fa-methods-profile-action-"
 "menu.png)"
 msgstr ""
-"![Пример снимка екрана (пуна страна)](/screenshots/generated/documentation/"
-"use/guide-2fa/2fa-methods-profile-action-menu.png)"
+"![Снимак екрана приказује мени радњи за већ подешену 2FA методу](/"
+"screenshots/generated/documentation/use/guide-2fa/2fa-methods-profile-action-"
+"menu.png)"
 
 #. type: Plain text
 #: src/en/documentation/use/guides/two-factor-auth.md:156
@@ -10969,8 +10981,8 @@ msgid ""
 "![Screenshot shows personal settings of a user](/screenshots/generated/"
 "documentation/use/user-profile/user-profile-settings-full.png)"
 msgstr ""
-"![Пример снимка екрана (пуна страна)](/screenshots/generated/documentation/"
-"use/user-profile/user-profile-settings-full.png)"
+"![Снимак екрана приказује лична подешавања корисника](/screenshots/generated/"
+"documentation/use/user-profile/user-profile-settings-full.png)"
 
 #. type: Title ##
 #: src/en/documentation/use/personal-settings.md:14
@@ -11041,9 +11053,9 @@ msgid ""
 "your avatar, password, notification settings and much more. See the sections "
 "below."
 msgstr ""
-"**Подешавања профила**: отвара подешавања вашег профила где можете подесити "
-"свој аватар, лозинку, подешавања обавештења и много тога више, погледајте "
-"следећи одељак."
+"**Лична подешавања**: отвара ваша лична подешавања где можете подесити свој "
+"аватар, лозинку, подешавања обавештења и много тога више, погледајте следећи "
+"одељак."
 
 #. type: Plain text
 #: src/en/documentation/use/personal-settings.md:34
@@ -11239,8 +11251,9 @@ msgid ""
 "![Screenshot shows flyout with created token and copy button](/screenshots/"
 "generated/documentation/use/user-profile/token-dialog.png)"
 msgstr ""
-"![Пример снимка екрана (пуна страна)](/screenshots/generated/documentation/"
-"use/user-profile/token-dialog.png)"
+"![Снимак екрана приказује бочни панел са креираним кључем и дугметом за "
+"копирање](/screenshots/generated/documentation/use/user-profile/token-"
+"dialog.png)"
 
 #. type: Plain text
 #: src/en/documentation/use/personal-settings.md:97
@@ -12815,12 +12828,11 @@ msgstr ""
 
 #. type: Bullet: '- '
 #: src/en/get-started/installation/agentic-installation.md:43
-#, fuzzy
-#| msgid "Host operating system: Ubuntu (22.04 or 24.04) or Debian (12 or 13)."
 msgid ""
 "Host operating system: Ubuntu (22.04, 24.04 or 26.04) or Debian (12 or 13)."
 msgstr ""
-"Оперативни систем хоста: Ubuntu (22.04 или 24.04) или Debian (12 или 13)."
+"Оперативни систем хоста: Ubuntu (22.04, 24.04 или 26.04) или Debian (12 или "
+"13)."
 
 #. type: Bullet: '- '
 #: src/en/get-started/installation/agentic-installation.md:43
@@ -12859,8 +12871,8 @@ msgid ""
 "standalone Docker host. Docker Swarm is not supported."
 msgstr ""
 "Zammad се може покренути помоћу Docker Compose-а, из командне линије или из "
-"било ког графичког Docker интерфејса који може да креира Compose stack-ове "
-"на самосталном Docker хосту. Docker Swarm није подржан."
+"било ког графичког Docker интерфејса који може да креира Compose стекове на "
+"самосталном Docker хосту. Docker Swarm није подржан."
 
 #. type: Fenced div block (info)
 #: src/en/get-started/installation/docker.md:11
@@ -12871,7 +12883,8 @@ msgid ""
 "Zammad via Docker, support is only provided for the Zammad application.\n"
 msgstr ""
 "\n"
-"Документујемо Zammad апликацију и њен Compose stack, а не Docker алате око њих. Уколико одлучите да покренете\n"
+"Документујемо Zammad апликацију и њен Compose стек, а не Docker алате око "
+"њих. Уколико одлучите да покренете\n"
 "Zammad преко Docker-а, подршка је обезбеђена само за Zammad апликацију.\n"
 
 #. type: Bullet: '- '
@@ -12945,15 +12958,15 @@ msgid ""
 "stack) below to find more information."
 msgstr ""
 "Ако наше подразумевано окружење није оно које тражите, можете прилагодити "
-"stack користећи унапред дефинисане сценарије и подесити променљиве окружења. "
-"Погледајте [секцију за прилагођавање](#прилагођавање-zammad-stack-а) испод "
-"за више информација."
+"стек користећи унапред дефинисане сценарије и подесити променљиве окружења. "
+"Погледајте [секцију за прилагођавање](#прилагођавање-zammad-стека) испод за "
+"више информација."
 
 #. type: Title ###
 #: src/en/get-started/installation/docker.md:46
 #, no-wrap
 msgid "Step 3: Start the stack"
-msgstr "Корак 3: Покретање stack-а"
+msgstr "Корак 3: Покретање стека"
 
 #. type: Fenced code block (sh)
 #: src/en/get-started/installation/docker.md:48
@@ -12977,8 +12990,8 @@ msgid ""
 "section."
 msgstr ""
 "Опционо: Користите додатну `.yml` датотеку за коришћење унапред дефинисаног "
-"сценарија. Прочитајте више у секцији [Прилагођавање Zammad stack-а]"
-"(#прилагођавање-zammad-stack-а)."
+"сценарија. Прочитајте више у секцији [Прилагођавање Zammad стека]"
+"(#прилагођавање-zammad-стека)."
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:61
@@ -12986,8 +12999,8 @@ msgid ""
 "After the stack is ready, you can access Zammad via the configured Docker "
 "host and port, e.g. `http://localhost:8080/`."
 msgstr ""
-"Након што је stack спреман, можете приступити Zammad-у преко подешеног "
-"Docker хоста и порта, нпр. `http://localhost:8080/`."
+"Након што је стек спреман, можете приступити Zammad-у преко подешеног Docker "
+"хоста и порта, нпр. `http://localhost:8080/`."
 
 #. type: Title ##
 #: src/en/get-started/installation/docker.md:62
@@ -13001,8 +13014,8 @@ msgid ""
 "Stack-capable Docker front ends (web UIs that create Compose stacks) deploy "
 "Zammad with the same values a repository build uses:"
 msgstr ""
-"Docker интерфејси који подржавају stack-ове (веб интерфејси који креирају "
-"Compose stack-ове) покрећу Zammad са истим вредностима које користи креирање "
+"Docker интерфејси који подржавају стекове (веб интерфејси који креирају "
+"Compose стекове) покрећу Zammad са истим вредностима које користи креирање "
 "из репозиторија:"
 
 #. type: Bullet: '- '
@@ -13041,10 +13054,10 @@ msgid ""
 "you can access Zammad via the configured Docker host and port, e.g. `http://"
 "localhost:8080/`."
 msgstr ""
-"Дајте stack-у назив по свом избору и покрените га. Прво покретање може "
-"потрајати док се не преузму Docker контејнери. Када stack буде спреман, "
-"Zammad-у можете приступити преко подешеног Docker хоста и порта, нпр. "
-"`http://localhost:8080/`."
+"Дајте стеку назив по свом избору и покрените га. Прво покретање може "
+"потрајати док се не преузму Docker имиџи. Када стек буде спреман, Zammad-у "
+"можете приступити преко подешеног Docker хоста и порта, нпр. `http://"
+"localhost:8080/`."
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:79
@@ -13058,7 +13071,7 @@ msgstr ""
 #: src/en/get-started/installation/docker.md:80
 #, no-wrap
 msgid "Exposing the stack via HTTPS"
-msgstr "Излагање stack-а преко HTTPS-а"
+msgstr "Излагање стека преко HTTPS-а"
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:84
@@ -13066,8 +13079,8 @@ msgid ""
 "To publish a Zammad stack on the internet, it needs to be secured via the "
 "HTTPS protocol. To achieve that without modifying the Zammad stack, you can:"
 msgstr ""
-"Да бисте објавили Zammad stack на интернету, мора бити заштићен путем HTTPS "
-"протокола. Да бисте то постигли без измене Zammad stack-а, можете:"
+"Да бисте објавили Zammad стек на интернету, мора бити заштићен путем HTTPS "
+"протокола. Да бисте то постигли без измене Zammad стека, можете:"
 
 #. type: Bullet: '- '
 #: src/en/get-started/installation/docker.md:88
@@ -13107,7 +13120,7 @@ msgstr ""
 #: src/en/get-started/installation/docker.md:94
 #, no-wrap
 msgid "Customizing the Zammad stack"
-msgstr "Прилагођавање Zammad stack-а"
+msgstr "Прилагођавање Zammad стека"
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:98
@@ -13116,19 +13129,13 @@ msgid ""
 "You can adapt it to your environment by loading predefined scenario files, "
 "adjusting environment variables and adding files specific to your instance."
 msgstr ""
-"Zammad Docker Compose stack је спреман за покретање са подразумеваним "
+"Zammad Docker Compose стек је спреман за покретање са подразумеваним "
 "подешавањима. Можете га прилагодити свом окружењу учитавањем унапред "
 "дефинисаних датотека сценарија, подешавањем променљивих окружења и додавањем "
 "датотека специфичних за вашу инстанцу."
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:104
-#, fuzzy
-#| msgid ""
-#| "See the [Docker Compose scenarios page](/en/reference/docker-compose-"
-#| "scenarios) for supported use cases and detailed instructions on loading "
-#| "scenario files. To change individual settings, use [Docker specific "
-#| "environment variables](/en/reference/environment-variables)."
 msgid ""
 "See the [Docker Compose scenarios page](/en/reference/docker-compose-"
 "scenarios) for supported use cases and detailed instructions on loading "
@@ -13141,7 +13148,10 @@ msgstr ""
 "Погледајте [страницу о Docker Compose сценаријима](/sr/reference/docker-"
 "compose-scenarios) за подржане случајеве употребе и детаљна упутства за "
 "учитавање датотека сценарија. За промену појединачних подешавања користите "
-"[Docker специфичне променљиве окружења](/sr/reference/environment-variables)."
+"[Docker специфичне променљиве окружења](/sr/reference/environment-variables)"
+". Ако повећате број процеса веб сервера или додате позадинске раднике, "
+"проверите и одељак [PostgreSQL везе](#postgresql-везе): PostgreSQL мора да "
+"дозвољава довољно веза."
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:108
@@ -13151,16 +13161,16 @@ msgid ""
 "[customize the stack locally](/en/reference/docker-compose-"
 "scenarios#customize-the-stack-locally) section for details."
 msgstr ""
-"Ако сте stack покренули помоћу Docker Compose-а клонирањем репозиторија, "
+"Ако сте стек покренули помоћу Docker Compose-а клонирањем репозиторија, "
 "користите његов директоријум `local/` за датотеке које припадају само вашој "
-"инстанци. За детаље погледајте одељак [локално прилагођавање stack-а](/sr/"
-"reference/docker-compose-scenarios#прилагођавање-zammad-stack-а)."
+"инстанци. За детаље погледајте одељак [локално прилагођавање стека](/sr/"
+"reference/docker-compose-scenarios#локално-прилагођавање-стека)."
 
 #. type: Title ##
 #: src/en/get-started/installation/docker.md:109
 #, no-wrap
 msgid "How to run commands in the stack"
-msgstr "Извршавање команди у stack-у"
+msgstr "Извршавање команди у стеку"
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:113
@@ -13168,7 +13178,7 @@ msgid ""
 "Execute commands in your Docker stack by calling `rails` or `rake` via one "
 "of the following methods by using `bundle exec`."
 msgstr ""
-"Покрените команде у вашем Docker stack-у тако што ћете позвати `rails` или "
+"Покрените команде у вашем Docker стеку тако што ћете позвати `rails` или "
 "`rake` путем једне од следећих метода користећи `bundle exec`."
 
 #. type: Plain text
@@ -13232,10 +13242,9 @@ msgstr ""
 
 #. type: Title ##
 #: src/en/get-started/installation/docker.md:141
-#, fuzzy, no-wrap
-#| msgid "External connections"
+#, no-wrap
 msgid "PostgreSQL connections"
-msgstr "Удаљени сервиси"
+msgstr "PostgreSQL везе"
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:149
@@ -13250,6 +13259,15 @@ msgid ""
 "transient Rails processes such as `zammad-init` or the readiness check in "
 "`zammad-backup`."
 msgstr ""
+"Неизмењени Zammad Docker Compose стек покреће три дуготрајна Rails процеса "
+"(веб сервер, позадински радник и WebSocket сервер), којима је при "
+"подразумеваној величини скупа веза од `50` потребно `150` PostgreSQL веза. "
+"Пошто то већ премашује подразумевану вредност PostgreSQL-а од `100`, `zammad-"
+"postgresql` се покреће са `-c max_connections=${POSTGRES_MAX_CONNECTIONS:-"
+"200}`. Тако изнад `150` веза потребних стеку остаје `47` слободних места "
+"(PostgreSQL резервише `3` од `200` за суперкориснике, па је употребљиво "
+"`197`) за краткотрајне Rails процесе као што су `zammad-init` или провера "
+"спремности у `zammad-backup`."
 
 #. type: Fenced div block (info)
 #: src/en/get-started/installation/docker.md:150
@@ -13260,13 +13278,20 @@ msgid ""
 "value previously tuned inside the data volume stops applying after updating to a compose stack that passes this flag.\n"
 "Set `POSTGRES_MAX_CONNECTIONS` to preserve or raise your limit instead of editing files inside the database volume.\n"
 msgstr ""
+"Пошто се параметар `max_connections` увек прослеђује у командној линији "
+"PostgreSQL-а, он поништава сваку вредност `max_connections`\n"
+"подешену унутар PostgreSQL волумена са подацима (на пример у "
+"`postgresql.conf`). На постојећим инсталацијама вредност која је\n"
+"раније подешена унутар волумена са подацима престаје да важи након ажурирања "
+"на Compose стек који прослеђује овај параметар.\n"
+"Подесите `POSTGRES_MAX_CONNECTIONS` да задржите или повећате своје "
+"ограничење, уместо да мењате датотеке унутар волумена базе података.\n"
 
 #. type: Title ###
 #: src/en/get-started/installation/docker.md:157
-#, fuzzy, no-wrap
-#| msgid "External connections"
+#, no-wrap
 msgid "Calculate required connections"
-msgstr "Удаљени сервиси"
+msgstr "Израчунавање потребних веза"
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:163
@@ -13278,13 +13303,20 @@ msgid ""
 "running Zammad's Rake task in a new `zammad-railsserver` container, which "
 "uses your current `.env` settings:"
 msgstr ""
+"Када промените број процеса веб сервера или додате процесе позадинских "
+"радника (погледајте [Подешавање перформанси](/sr/reference/environment-"
+"variables#подешавање-перформанси)), сваки додатни процес отвара сопствени "
+"скуп веза (подразумевано `50` веза). Израчунајте потребан број за своју "
+"тренутну конфигурацију покретањем Rake задатка Zammad-а у новом контејнеру "
+"`zammad-railsserver`, који користи ваша тренутна подешавања из `.env`:"
 
 #. type: Fenced code block (sh)
 #: src/en/get-started/installation/docker.md:164
-#, fuzzy, no-wrap
-#| msgid "docker compose run --rm zammad-railsserver bundle exec rake zammad:searchindex:rebuild\n"
+#, no-wrap
 msgid "docker compose run --rm zammad-railsserver bundle exec rake zammad:db:max_connections\n"
-msgstr "docker compose run --rm zammad-railsserver bundle exec rake zammad:searchindex:rebuild\n"
+msgstr ""
+"docker compose run --rm zammad-railsserver bundle exec rake "
+"zammad:db:max_connections\n"
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:169
@@ -13292,13 +13324,16 @@ msgid ""
 "Alternatively, recreate `zammad-railsserver` and run the same command in the "
 "running container:"
 msgstr ""
+"Алтернативно, поново креирајте `zammad-railsserver` и покрените исту команду "
+"у покренутом контејнеру:"
 
 #. type: Fenced code block (sh)
 #: src/en/get-started/installation/docker.md:170
-#, fuzzy, no-wrap
-#| msgid "docker compose run --rm zammad-railsserver bundle exec rake zammad:searchindex:rebuild\n"
+#, no-wrap
 msgid "docker compose exec zammad-railsserver bundle exec rake zammad:db:max_connections\n"
-msgstr "docker compose run --rm zammad-railsserver bundle exec rake zammad:searchindex:rebuild\n"
+msgstr ""
+"docker compose exec zammad-railsserver bundle exec rake "
+"zammad:db:max_connections\n"
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:178
@@ -13310,12 +13345,18 @@ msgid ""
 "Answer the prompts for any concurrent cronjobs or manual `rails` commands "
 "you run alongside the stack."
 msgstr ""
+"`docker compose exec` користи окружење постојећег контејнера, па урачунава "
+"подешавања радника промењена у `.env` тек када се контејнер поново креира. "
+"Покрените овај задатак на `zammad-railsserver` да би `WEB_CONCURRENCY=auto` "
+"користио број процесора доступних том контејнеру. Када задатак то затражи, "
+"унесите и cron послове или ручне `rails` команде које покрећете паралелно са "
+"стеком."
 
 #. type: Title ###
 #: src/en/get-started/installation/docker.md:179
 #, no-wrap
 msgid "Change and verify the connection limit"
-msgstr ""
+msgstr "Промена и провера ограничења веза"
 
 #. type: Bullet: '1. '
 #: src/en/get-started/installation/docker.md:184
@@ -13326,12 +13367,17 @@ msgid ""
 "`reserved_connections` (`0` by default) values, and leave additional room "
 "for transient processes, for example:"
 msgstr ""
+"Подесите `POSTGRES_MAX_CONNECTIONS` у датотеци `.env` (или у окружењу стека "
+"у свом графичком Docker интерфејсу) најмање на израчунату доњу границу "
+"увећану за подешене вредности `superuser_reserved_connections` "
+"(подразумевано `3`) и `reserved_connections` (подразумевано `0`) и оставите "
+"додатну резерву за краткотрајне процесе, на пример:"
 
 #. type: Fenced code block (sh)
 #: src/en/get-started/installation/docker.md:185
 #, no-wrap
 msgid "   POSTGRES_MAX_CONNECTIONS=300\n"
-msgstr ""
+msgstr "   POSTGRES_MAX_CONNECTIONS=300\n"
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:192
@@ -13341,6 +13387,11 @@ msgid ""
 "   processes that the prompts do not already cover, such as `zammad-init` and `zammad-backup`, each of which opens its\n"
 "   own connection pool while running.\n"
 msgstr ""
+"   Резултат Rake задатка је само доња граница, јер не додаје резерву за ове "
+"резервисане везе ни за краткотрајне\n"
+"   процесе које питања задатка не обухватају, као што су `zammad-init` и "
+"`zammad-backup`, од којих сваки док ради\n"
+"   отвара сопствени скуп веза.\n"
 
 #. type: Bullet: '2. '
 #: src/en/get-started/installation/docker.md:194
@@ -13348,24 +13399,28 @@ msgid ""
 "Recreate the `zammad-postgresql` container so it picks up the updated "
 "`max_connections` flag on the command line:"
 msgstr ""
+"Поново креирајте контејнер `zammad-postgresql` да би преузео ажурирани "
+"параметар `max_connections` из командне линије:"
 
 #. type: Fenced code block (sh)
 #: src/en/get-started/installation/docker.md:195
-#, fuzzy, no-wrap
-#| msgid "docker compose up -d --build\n"
+#, no-wrap
 msgid "   docker compose up -d zammad-postgresql\n"
-msgstr "docker compose up -d --build\n"
+msgstr "   docker compose up -d zammad-postgresql\n"
 
 #. type: Bullet: '3. '
 #: src/en/get-started/installation/docker.md:200
 msgid "Verify that the running PostgreSQL instance applied the new limit:"
 msgstr ""
+"Проверите да ли је покренута PostgreSQL инстанца применила ново ограничење:"
 
 #. type: Fenced code block (sh)
 #: src/en/get-started/installation/docker.md:201
 #, no-wrap
 msgid "   docker compose exec zammad-postgresql sh -c 'psql -U \"$POSTGRES_USER\" -d \"$ZAMMAD_DB\" -c \"SHOW max_connections;\"'\n"
 msgstr ""
+"   docker compose exec zammad-postgresql sh -c 'psql -U \"$POSTGRES_USER\" -"
+"d \"$ZAMMAD_DB\" -c \"SHOW max_connections;\"'\n"
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:207
@@ -13374,6 +13429,9 @@ msgid ""
 "   If you use a graphical Docker front end, open a shell inside the running `zammad-postgresql` container and run the\n"
 "   same `psql` command to confirm the active `max_connections` value.\n"
 msgstr ""
+"   Ако користите графички Docker интерфејс, отворите конзолу у покренутом "
+"контејнеру `zammad-postgresql` и покрените исту\n"
+"   команду `psql` да проверите активну вредност `max_connections`.\n"
 
 #. type: Title #
 #: src/en/get-started/installation/docker.md:208
@@ -13390,9 +13448,9 @@ msgid ""
 "reference/software-bill-of-materials), which you can read out of the image "
 "without running it."
 msgstr ""
-"Zammad од верзије 7.4 садржи [списак софтверских компоненти](/sr/reference/"
-"software-bill-of-materials), који можете прочитати из контејнера без његовог "
-"покретања."
+"Zammad имиџ од верзије 7.4 садржи [списак софтверских компоненти](/sr/"
+"reference/software-bill-of-materials), који можете прочитати из имиџа без "
+"његовог покретања."
 
 #. type: Title ##
 #: src/en/get-started/installation/index.md:1
@@ -13442,9 +13500,9 @@ msgid ""
 "reference/software-bill-of-materials), which you can read from the running "
 "Rails server container."
 msgstr ""
-"Zammad од верзије 7.4 садржи [списак софтверских компоненти](/sr/reference/"
-"software-bill-of-materials), који можете прочитати из покренутог контејнера "
-"Rails сервера."
+"Zammad имиџ од верзије 7.4 садржи [списак софтверских компоненти](/sr/"
+"reference/software-bill-of-materials), који можете прочитати из покренутог "
+"контејнера Rails сервера."
 
 #. type: Yaml Front Matter Hash Value: title
 #: src/en/get-started/installation/package.md:1
@@ -13764,7 +13822,7 @@ msgstr ""
 #: src/en/tutorials/install-elasticsearch.md:84
 #, no-wrap
 msgid "Install Elasticsearch"
-msgstr "Elasticsearch инсталација"
+msgstr "Инсталација Elasticsearch-а"
 
 #. type: Plain text
 #: src/en/get-started/installation/package.md:165
@@ -14122,7 +14180,7 @@ msgid ""
 msgstr ""
 "За комуникацију у реалном времену преко web сокета потребан је [Redis]"
 "(https://redis.io/). Zammad захтева Redis 7 или новији.  Аутоматски се "
-"инсталира (пакет) или је укључен у stack-у (Docker Compose) са радном "
+"инсталира (пакет) или је укључен у стеку (Docker Compose) са радном "
 "конфигурацијом.  Међутим, инсталација и конфигурација су изван опсега ове "
 "документације. Пратите званичне водиче и осигурајте да га поставите на "
 "сигуран начин."
@@ -14169,10 +14227,8 @@ msgstr ""
 
 #. type: Plain text
 #: src/en/get-started/installation/package.md:405
-#, fuzzy
-#| msgid "Supported Elasticsearch versions are `8.11` - `9.x`."
 msgid "Supported Elasticsearch versions are `8.15` - `9.x`."
-msgstr "Подржане Elasticsearch верзије су `8.11` - `9.x`."
+msgstr "Подржане Elasticsearch верзије су `8.15` - `9.x`."
 
 #. type: Plain text
 #: src/en/get-started/installation/package.md:407
@@ -14244,8 +14300,8 @@ msgstr ""
 "У свим осталим случајевима попут деплоувања Zammad-а путем контејнера "
 "(Docker или Kubernetes) или на одвојеним чворовима кластера, потребан је "
 "[Memcached](https://memcached.org/){target=_blank} сервис за чување кеша и "
-"ислуживање свим Zammad инстанцама.  Docker и Kubernetes stack-ови већ "
-"укључују овај сервис."
+"ислуживање свим Zammad инстанцама.  Docker и Kubernetes стекови већ укључују "
+"овај сервис."
 
 #. type: Plain text
 #: src/en/get-started/installation/package.md:436
@@ -14493,13 +14549,13 @@ msgstr ""
 #: src/en/reference/rest-api/webhook.md:74
 #, no-wrap
 msgid "Update"
-msgstr "Освежавање"
+msgstr "Ажурирање"
 
 #. type: Title #
 #: src/en/get-started/update.md:6
 #, no-wrap
 msgid "Updating Zammad"
-msgstr "Проба Zammad-а"
+msgstr "Ажурирање Zammad-а"
 
 #. type: Plain text
 #: src/en/get-started/update.md:14
@@ -14900,8 +14956,10 @@ msgid ""
 "changes. Always check the [Docker Compose release notes](https://github.com/zammad/zammad-docker-compose/releases){target=_blank}\n"
 "for update instructions first.\n"
 msgstr ""
-"Ажурирања Docker Compose stack-а могу захтевати додатне кораке или довести до промена које нарушавају\n"
-"компатибилност. Увек прво проверите [Docker Compose напомене о верзији](https://github.com/zammad/zammad-docker-compose/releases){target=_blank}\n"
+"Ажурирања Docker Compose стека могу захтевати додатне кораке или довести до "
+"промена које нарушавају\n"
+"компатибилност. Увек прво проверите [Docker Compose напомене о верзији]"
+"(https://github.com/zammad/zammad-docker-compose/releases){target=_blank}\n"
 "за упутства за ажурирање.\n"
 
 #. type: Fenced div block (tip)
@@ -14948,11 +15006,11 @@ msgid ""
 "the images cached on the Docker host, so Zammad would run the old version.  "
 "Which files the redeployment uses depends on how the stack was created:"
 msgstr ""
-"Ако сте stack покренули помоћу графичког Docker интерфејса, преузмите "
-"ажуриране контејнере пре или током поновног покретања. Само поновно "
-"покретање задржава верзије кеширане на Docker хосту, па би Zammad радио на "
-"старој верзији.  Које датотеке поновно покретање користи зависи од тога како "
-"је stack креиран:"
+"Ако сте стек покренули помоћу графичког Docker интерфејса, преузмите "
+"ажуриране имиџе пре или током поновног покретања. Само поновно покретање "
+"задржава имиџе кеширане на Docker хосту, па би Zammad радио на старој "
+"верзији.  Које датотеке поновно покретање користи зависи од тога како је "
+"стек креиран:"
 
 #. type: Bullet: '- '
 #: src/en/get-started/update.md:247
@@ -14960,8 +15018,8 @@ msgid ""
 "**Deployed from a repository**: redeploy the stack from the same repository, "
 "so the front end fetches the updated files."
 msgstr ""
-"**Постављено из репозиторија**: поново покрените stack из истог "
-"репозиторија, тако да интерфејс преузме ажуриране датотеке."
+"**Постављено из репозиторија**: поново покрените стек из истог репозиторија, "
+"тако да интерфејс преузме ажуриране датотеке."
 
 #. type: Bullet: '- '
 #: src/en/get-started/update.md:247
@@ -14986,8 +15044,8 @@ msgstr ""
 "рецепта прате најновије верзије, па фиксирајте променљиве попут "
 "`ELASTICSEARCH_VERSION` у свом окружењу ако останете на старијој `VERSION`. "
 "Најпре пренесите своја прилагођавања и подешавања сценарија у нови рецепт, "
-"редоследом описаним у одељку [Прилагођавање Zammad stack-а](/sr/get-started/"
-"installation/docker#прилагођавање-zammad-stack-а), јер ћете их у супротном "
+"редоследом описаним у одељку [Прилагођавање Zammad стека](/sr/get-started/"
+"installation/docker#прилагођавање-zammad-стека), јер ћете их у супротном "
 "изгубити заједно са замењеним садржајем."
 
 #. type: Plain text
@@ -15452,7 +15510,7 @@ msgstr "sed -i \"/max_stack_depth/c\\max_stack_depth = 5MB\" <postgresql-configu
 #: src/en/reference/docker-compose-scenarios.md:6
 #, no-wrap
 msgid "Docker Compose scenarios"
-msgstr "Радно Docker Compose окружење"
+msgstr "Docker Compose сценарији"
 
 #. type: Title ###
 #: src/en/reference/docker-compose-scenarios.md:8
@@ -15473,35 +15531,35 @@ msgid ""
 "the stack from the repository or clone the repository and update it "
 "regularly, when using Docker Compose."
 msgstr ""
-"Ако \\\"ванила\\\" Zammad stack не покрива ваш случај употребе, можете "
-"користити један од унапред дефинисаних сценарија. Не препоручујемо мењање "
-"Compose датотека локално, јер ће тада бити тешко пратити упстреам промене за "
-"stack. Зато треба да користите методу изградње репозиторија у Portainer-у "
-"или да клонирате репозиториј и редовно га ажурирате, када користите Docker "
-"Compose."
+"Ако „ванила” Zammad стек не покрива ваш случај употребе, можете користити "
+"један од унапред дефинисаних сценарија. Не препоручујемо локално мењање "
+"Compose датотека, јер ће тада бити тешко пратити измене стека у изворном "
+"репозиторију. Зато, када користите Docker Compose, препустите свом Docker "
+"интерфејсу да изгради стек из репозиторија или клонирајте репозиториј и "
+"редовно га ажурирајте."
 
 #. type: Plain text
 #: src/en/reference/docker-compose-scenarios.md:16
 msgid "The following scenarios are supported and explained further below:"
-msgstr "Следеће опције проксија приступа су подржане:"
+msgstr "Подржани су следећи сценарији, који су објашњени у наставку:"
 
 #. type: Bullet: '- '
 #: src/en/reference/docker-compose-scenarios.md:31
 msgid ""
 "[Making the stack available via HTTPS](#making-the-stack-available-via-https)"
 msgstr ""
-"[Омогућавање доступности stack-а путем HTTPS-а](#омогућавање-доступности-"
-"stack-а-путем-https-а)"
+"[Омогућавање доступности стека путем HTTPS-а](#омогућавање-доступности-стека-"
+"путем-https-а)"
 
 #. type: Bullet: '  - '
 #: src/en/reference/docker-compose-scenarios.md:31
 msgid "Add a Cloudflare tunnel service to the stack"
-msgstr "Додајте Cloudflare тунел сервис у stack"
+msgstr "Додајте Cloudflare тунел сервис у стек"
 
 #. type: Bullet: '  - '
 #: src/en/reference/docker-compose-scenarios.md:31
 msgid "Add a Nginx Proxy Manager (NPM) to the stack"
-msgstr "Додајте Nginx Proxy Manager (NPM) у stack"
+msgstr "Додајте Nginx Proxy Manager (NPM) у стек"
 
 #. type: Bullet: '  - '
 #: src/en/reference/docker-compose-scenarios.md:31
@@ -15518,7 +15576,7 @@ msgstr "[Коришћење спољних сервиса](#коришћење-�
 #: src/en/reference/docker-compose-scenarios.md:115
 #, no-wrap
 msgid "Disable Elasticsearch service"
-msgstr "Elasticsearch инсталација"
+msgstr "Онемогућите Elasticsearch сервис"
 
 #. type: Bullet: '- '
 #: src/en/reference/docker-compose-scenarios.md:31
@@ -15531,12 +15589,12 @@ msgstr ""
 #. type: Bullet: '  - '
 #: src/en/reference/docker-compose-scenarios.md:31
 msgid "Add an external Docker network to Elasticsearch"
-msgstr "Elasticsearch инсталација"
+msgstr "Додајте спољну Docker мрежу у Elasticsearch"
 
 #. type: Bullet: '  - '
 #: src/en/reference/docker-compose-scenarios.md:31
 msgid "Add an host port to Elasticsearch"
-msgstr "Elasticsearch инсталација"
+msgstr "Додајте порт хоста у Elasticsearch"
 
 #. type: Bullet: '- '
 #: src/en/reference/docker-compose-scenarios.md:31
@@ -15551,17 +15609,17 @@ msgstr "Онемогућите сервис за резервне копије"
 #. type: Bullet: '  - '
 #: src/en/reference/docker-compose-scenarios.md:31
 msgid "Add an Ollama instance to the stack"
-msgstr "Додајте Ollama инстанцу у stack"
+msgstr "Додајте Ollama инстанцу у стек"
 
 #. type: Bullet: '  - '
 #: src/en/reference/docker-compose-scenarios.md:31
 msgid "Add a LibreTranslate instance to the stack"
-msgstr "Додајте Ollama инстанцу у stack"
+msgstr "Додајте LibreTranslate инстанцу у стек"
 
 #. type: Bullet: '  - '
 #: src/en/reference/docker-compose-scenarios.md:31
 msgid "Limit hardware resources of the stack"
-msgstr "Ограничите хардверске ресурсе stack-а"
+msgstr "Ограничите хардверске ресурсе стека"
 
 #. type: Plain text
 #: src/en/reference/docker-compose-scenarios.md:33
@@ -15569,8 +15627,8 @@ msgid ""
 "You can find the files in the [Zammad Docker Compose repository](https://"
 "github.com/zammad/zammad-docker-compose){{target=_blank}}."
 msgstr ""
-"Изворни код Zammad-а можете пронаћи на GitHub-у у [Zammad репозиторију]"
-"(https://github.com/zammad/zammad-docker-compose){target=_blank}."
+"Датотеке можете пронаћи у [Zammad Docker Compose репозиторију](https://"
+"github.com/zammad/zammad-docker-compose){{target=_blank}}."
 
 #. type: Title ##
 #: src/en/reference/docker-compose-scenarios.md:34
@@ -15596,9 +15654,9 @@ msgid ""
 msgstr ""
 "Да бисте користили сценарио, наведите његову compose датотеку у променљивој "
 "окружења `COMPOSE_FILE`. Направите датотеку `.env` или копирајте и промените "
-"назив `.env.dist` у директоријуму клонираног репозиторијума. Главна compose "
+"назив `.env.dist` у директоријуму клонираног репозиторија. Главна compose "
 "датотека мора бити наведена прва, а за њом један или више сценарија, "
-"раздвојених двотачком (`:`). Датеотеке се примењују наведеним редоследом. "
+"раздвојених двотачком (`:`). Датотеке се примењују наведеним редоследом. "
 "Замените пример у витичастим заградама називом датотеке сценарија који "
 "желите да користите."
 
@@ -15633,7 +15691,7 @@ msgstr ""
 msgid ""
 "After specifying the scenarios, start the stack with `docker compose up -d`."
 msgstr ""
-"Након навођења сценарија покрените stack командом `docker compose up -d`."
+"Након навођења сценарија покрените стек командом `docker compose up -d`."
 
 #. type: Title ###
 #: src/en/reference/docker-compose-scenarios.md:58
@@ -15652,13 +15710,13 @@ msgid ""
 "(#command-line) instead. When switching a stack that already runs, keep two "
 "things in mind:"
 msgstr ""
-"Додајте исте датотеке у дефиницију stack-а: прво главну compose датотеку, "
+"Додајте исте датотеке у дефиницију стека: прво главну compose датотеку, "
 "затим `scenarios/{scenario you want to use}.yml`, при чему `{}` замењујете "
 "називом једне од датотека сценарија. Сценарији се могу комбиновати додавањем "
 "нових датотека. Ваш интерфејс мора да примени више compose датотека тим "
-"редоследом; ако то не може, покрените stack из клонираног репозиторија "
-"[преко командне линије](#командна-линија). Када мењате stack који већ ради, "
-"имајте на уму две ствари:"
+"редоследом; ако то не може, покрените стек из клонираног репозиторија [преко "
+"командне линије](#командна-линија). Када мењате стек који већ ради, имајте "
+"на уму две ствари:"
 
 #. type: Bullet: '- '
 #: src/en/reference/docker-compose-scenarios.md:72
@@ -15668,9 +15726,9 @@ msgid ""
 "the `-p` option with that name. Otherwise, the new project runs beside the "
 "existing one and conflicts with it on published host ports."
 msgstr ""
-"**Назив пројекта**: Compose мора да се обрати постојећем stack-у, а не "
-"новом. Подесите `COMPOSE_PROJECT_NAME` у датотеци `.env` на назив stack-а "
-"или проследите опцију `-p` са тим називом. У супротном нови пројекат ради "
+"**Назив пројекта**: Compose мора да се обрати постојећем стеку, а не новом. "
+"Подесите `COMPOSE_PROJECT_NAME` у датотеци `.env` на назив стека или "
+"проследите опцију `-p` са тим називом. У супротном нови пројекат ради "
 "упоредо са постојећим и сукобљава се са њим на објављеним портовима хоста."
 
 #. type: Bullet: '- '
@@ -15681,9 +15739,9 @@ msgid ""
 "scenario files in `COMPOSE_FILE`. Otherwise, Compose applies the recipe "
 "defaults and may recreate `zammad-nginx` on a different host port."
 msgstr ""
-"**Подешавања stack-а**: копирајте вредности окружења које сте подесили у "
+"**Подешавања стека**: копирајте вредности окружења које сте подесили у "
 "интерфејсу, нпр. `NGINX_EXPOSE_PORT`, у датотеку `.env` и наведите датотеке "
-"сценарија stack-а у `COMPOSE_FILE`. У супротном Compose примењује "
+"сценарија стека у `COMPOSE_FILE`. У супротном Compose примењује "
 "подразумеване вредности рецепта и може поново да креира `zammad-nginx` на "
 "другом порту хоста."
 
@@ -15691,7 +15749,7 @@ msgstr ""
 #: src/en/reference/docker-compose-scenarios.md:73
 #, no-wrap
 msgid "Making the stack available via HTTPS"
-msgstr "Омогућавање доступности stack-а путем HTTPS-а"
+msgstr "Омогућавање доступности стека путем HTTPS-а"
 
 #. type: Plain text
 #: src/en/reference/docker-compose-scenarios.md:77
@@ -15706,7 +15764,7 @@ msgstr ""
 #: src/en/reference/docker-compose-scenarios.md:78
 #, no-wrap
 msgid "Add Cloudflare tunnel"
-msgstr "Додај Cloudflare Туннел"
+msgstr "Додај Cloudflare тунел"
 
 #. type: Plain text
 #: src/en/reference/docker-compose-scenarios.md:82
@@ -15715,7 +15773,7 @@ msgid ""
 "[Cloudflare](https://www.cloudflare.com/){target=_blank} tunnel."
 msgstr ""
 "Ако желите да објавите Zammad на врло практичан начин, можете користити "
-"[Cloudflare](https://www.cloudflare.com/) тунел."
+"[Cloudflare](https://www.cloudflare.com/){target=_blank} тунел."
 
 #. type: Bullet: '- '
 #: src/en/reference/docker-compose-scenarios.md:88
@@ -15729,7 +15787,7 @@ msgstr ""
 #: src/en/reference/docker-compose-scenarios.md:88
 msgid ""
 "Add a sub-domain to an already existing domain in your Cloudflare dashboard"
-msgstr "Додај поддомен већ постојећем домену у свом Cloudflare панелу"
+msgstr "Додајте поддомен већ постојећем домену у свом Cloudflare панелу"
 
 #. type: Bullet: '- '
 #: src/en/reference/docker-compose-scenarios.md:88
@@ -15737,7 +15795,7 @@ msgid ""
 "Create a tunnel for this subdomain and configure it to forward traffic to "
 "your zammad-nginx service with `http://zammad-nginx:8080`"
 msgstr ""
-"Креирај тунел за овај поддомен и конфигурирај га да усмерава саобраћај ка "
+"Креирајте тунел за овај поддомен и подесите га да усмерава саобраћај ка "
 "zammad-nginx сервису са `http://zammad-nginx:8080`"
 
 #. type: Bullet: '- '
@@ -15746,7 +15804,7 @@ msgid ""
 "Provide your Cloudflare tunnel token to the Zammad stack by using the "
 "environment variable `CLOUDFLARE_TUNNEL_TOKEN`"
 msgstr ""
-"Унесите свој Cloudflare тунел токен у Zammad stack користећи променљиву "
+"Унесите свој Cloudflare тунел токен у Zammad стек користећи променљиву "
 "окружења `CLOUDFLARE_TUNNEL_TOKEN`"
 
 #. type: Title ###
@@ -15764,11 +15822,11 @@ msgid ""
 "have a reverse proxy already, this might be a useful scenario for you. If "
 "you already have a running reverse proxy, head over to the next section."
 msgstr ""
-"Веома чест начин постављања web сервиса је коришћење реверсе proxija који се "
-"бави SSL терминацијом. Један од често коришћених алата је Nginx Proxy "
+"Веома чест начин постављања веб сервиса је коришћење реверзног проксија који "
+"се бави SSL терминацијом. Један од често коришћених алата је Nginx Proxy "
 "Manager (NPM), који се може конфигурисати кроз интерфејс прилично "
-"једноставно. Ако још немате реверсе proxy, ово вам може бити користан "
-"сценарио. Ако већ имате покренут реверсе proxy, пређите на следећи одељак."
+"једноставно. Ако још немате реверзни прокси, ово вам може бити користан "
+"сценарио. Ако већ имате покренут реверзни прокси, пређите на следећи одељак."
 
 #. type: Bullet: '- '
 #: src/en/reference/docker-compose-scenarios.md:100
@@ -15800,7 +15858,7 @@ msgid ""
 "Configure a new proxy host in your NPM and follow the steps to get an SSL "
 "certificate"
 msgstr ""
-"Конфигуришите нови proxy хост у свом NPM-у и следите кораке да бисте добили "
+"Конфигуришите нови прокси хост у свом NPM-у и следите кораке да бисте добили "
 "SSL сертификат"
 
 #. type: Plain text
@@ -15809,7 +15867,7 @@ msgid ""
 "Kerberos single sign-on for the Docker stack builds on this scenario, see "
 "[Single sign-on with Kerberos](/en/tutorials/sso-kerberos)."
 msgstr ""
-"Kerberos јединствена пријава за Docker stack заснива се на овом сценарију, "
+"Kerberos јединствена пријава за Docker стек заснива се на овом сценарију, "
 "погледајте [Јединствена пријава са Kerberos-ом](/sr/tutorials/sso-kerberos)."
 
 #. type: Title ###
@@ -15828,8 +15886,8 @@ msgid ""
 msgstr ""
 "Ако већ имате реверзни прокси који се брине о SSL терминацији, овај сценарио "
 "је користан. Он додаје спољну Docker мрежу на Zammad-ов укључени Nginx "
-"сервис како би се могао приступити из реверзног проксија који није део мреже "
-"Zammad stack-а."
+"сервис како би му се могло приступити из реверзног проксија који није део "
+"мреже Zammad стека."
 
 #. type: Bullet: '- '
 #: src/en/reference/docker-compose-scenarios.md:112
@@ -15863,8 +15921,8 @@ msgid ""
 "stack to save resources."
 msgstr ""
 "Да ли већ имате покренуту Elasticsearch инстанцу и желите да је користите и "
-"за Zammad? Тада можете онемогућити Elasticsearch сервис у Zammad stack-у "
-"како бисте уштедели ресурсе."
+"за Zammad? Тада можете онемогућити Elasticsearch сервис у Zammad стеку како "
+"бисте уштедели ресурсе."
 
 #. type: Bullet: '- '
 #: src/en/reference/docker-compose-scenarios.md:129
@@ -15937,8 +15995,10 @@ msgid ""
 "\n"
 msgstr ""
 "\n"
-"Када излажете Elasticsearch ван stack-а, обавезно прво подесите променљиву `ELASTICSEARCH_PASS` на прилагођену вредност!\n"
-"У супротном, ово представља велики безбедносни проблем јер Elasticsearch индекс садржи већину Zammad-ових података.\n"
+"Када излажете Elasticsearch ван стека, обавезно прво подесите променљиву "
+"`ELASTICSEARCH_PASS` на прилагођену вредност!\n"
+"У супротном, ово представља велики безбедносни проблем јер Elasticsearch "
+"индекс садржи већину Zammad-ових података.\n"
 "\n"
 
 #. type: Fenced div block (tip)
@@ -15950,14 +16010,15 @@ msgid ""
 "\n"
 msgstr ""
 "\n"
-"Ако желите да користите TLS, морате се повезати на Elasticsearch путем реверсе proxija.\n"
+"Ако желите да користите TLS, морате се повезати на Elasticsearch путем "
+"реверзног проксија.\n"
 "\n"
 
 #. type: Title ###
 #: src/en/reference/docker-compose-scenarios.md:148
 #, no-wrap
 msgid "Add external Docker network to Elasticsearch"
-msgstr "Elasticsearch инсталација"
+msgstr "Додајте спољну Docker мрежу у Elasticsearch"
 
 #. type: Plain text
 #: src/en/reference/docker-compose-scenarios.md:153
@@ -15967,10 +16028,10 @@ msgid ""
 "access the Elasticsearch index, the network of the other stack has to be "
 "added to Zammad's Elasticsearch container."
 msgstr ""
-"Чест пример употребе је коришћење алата за извештавање/висуализацију као што "
-"је Grafana на истом хосту у другом stack-у. Пошто такви алати морају да "
-"приступе Elasticsearch индексу, мрежа другог stack-а мора бити додата у "
-"Zammad-ов Elasticsearch контејнер."
+"Чест пример употребе је коришћење алата за извештавање/визуелизацију као што "
+"је Grafana на истом хосту у другом стеку. Пошто такви алати морају да "
+"приступе Elasticsearch индексу, мрежа другог стека мора бити додата у Zammad-"
+"ов Elasticsearch контејнер."
 
 #. type: Bullet: '- '
 #: src/en/reference/docker-compose-scenarios.md:156
@@ -15994,7 +16055,7 @@ msgstr ""
 #: src/en/reference/docker-compose-scenarios.md:157
 #, no-wrap
 msgid "Add host port to Elasticsearch"
-msgstr "Elasticsearch инсталација"
+msgstr "Додајте порт хоста у Elasticsearch"
 
 #. type: Plain text
 #: src/en/reference/docker-compose-scenarios.md:161
@@ -16003,9 +16064,9 @@ msgid ""
 "the network, you can assign a host port to the container. This is useful if "
 "you need to access the Elasticsearch container from a different host."
 msgstr ""
-"У случају да желите да изложите Elasticsearch сервис Zammad stack-а у мрежи, "
-"можете доделити хост порт контејнеру. Ово је корисно ако требате да "
-"приступите Elasticsearch контејнеру са другог хоста."
+"У случају да желите да изложите Elasticsearch сервис Zammad стека у мрежи, "
+"можете доделити хост порт контејнеру. Ово је корисно ако треба да приступите "
+"Elasticsearch контејнеру са другог хоста."
 
 #. type: Bullet: '- '
 #: src/en/reference/docker-compose-scenarios.md:165
@@ -16044,7 +16105,7 @@ msgid ""
 "built in backup service in the stack to save resources."
 msgstr ""
 "У случају да желите другачије да управљате backup-овима, можете онемогућити "
-"уграђени backup сервис у stack-у како бисте уштедели ресурсе."
+"уграђени backup сервис у стеку како бисте уштедели ресурсе."
 
 #. type: Plain text
 #: src/en/reference/docker-compose-scenarios.md:174
@@ -16067,14 +16128,16 @@ msgid ""
 "You can spin up an additional [Ollama](https://ollama.com/){target=_blank} "
 "container to use Zammad's AI features on your machine."
 msgstr ""
-"Можете подићи додатни [Ollama](https://ollama.com/) контејнер како бисте "
-"користили AI функционалности Zammad-а на свом рачунару."
+"Можете подићи додатни [Ollama](https://ollama.com/){target=_blank} контејнер "
+"како бисте користили AI функционалности Zammad-а на свом рачунару."
 
 #. type: Fenced div block (info)
 #: src/en/reference/docker-compose-scenarios.md:180
 #, no-wrap
 msgid "This is intended for development or testing purposes as running a productive LLM stack is complex.\n"
-msgstr "Ово је намењено за развој или тестирање, јер је покретање продукционог LLM stack-а комплексно.\n"
+msgstr ""
+"Ово је намењено за развој или тестирање, јер је покретање продукционог LLM "
+"стека комплексно.\n"
 
 #. type: Plain text
 #: src/en/reference/docker-compose-scenarios.md:187
@@ -16084,10 +16147,10 @@ msgid ""
 "automatically pulls and serves `Llama3.2` to be ready to use/test AI "
 "features out of the box."
 msgstr ""
-"Да бисте покренули Ollama контејнер унутар Zammad stack-а, користите "
-"датотеку сценарија `scenarios/add-ollama.yml`. Овај сценарио додаје Ollama "
-"контејнер који аутоматски преузима и сервира `Llama3.2` модел, тако да је "
-"спреман за коришћење и тестирање AI функција без додатне конфигурације."
+"Да бисте покренули Ollama контејнер унутар Zammad стека, користите датотеку "
+"сценарија `scenarios/add-ollama.yml`. Овај сценарио додаје Ollama контејнер "
+"који аутоматски преузима и сервира `Llama3.2` модел, тако да је спреман за "
+"коришћење и тестирање AI функција без додатне конфигурације."
 
 #. type: Plain text
 #: src/en/reference/docker-compose-scenarios.md:189
@@ -16096,7 +16159,7 @@ msgid ""
 "to the provider configuration."
 msgstr ""
 "Да бисте га користили у Zammad-у, додајте име сервиса и порт (`http://"
-"ollama:11434`) у конфигурацију провидера."
+"ollama:11434`) у конфигурацију провајдера."
 
 #. type: Title ###
 #: src/en/reference/docker-compose-scenarios.md:190
@@ -16112,7 +16175,7 @@ msgid ""
 "Zammad stack."
 msgstr ""
 "Можете подићи додатни [LibreTranslate](https://libretranslate.com/)"
-"{target=_blank} контејнер за сопствени сервис превода унутар Zammad stack-а."
+"{target=_blank} контејнер за сопствени сервис превода унутар Zammad стека."
 
 #. type: Plain text
 #: src/en/reference/docker-compose-scenarios.md:198
@@ -16122,7 +16185,7 @@ msgid ""
 "publish any ports to the host; Zammad reaches it inside the stack network as "
 "`http://libretranslate:5000`."
 msgstr ""
-"Да бисте покренули LibreTranslate контејнер унутар Zammad stack-а, користите "
+"Да бисте покренули LibreTranslate контејнер унутар Zammad стека, користите "
 "датотеку сценарија `scenarios/add-libretranslate.yml`. Сервис не објављује "
 "портове на хост серверу; Zammad може да се повеже путем интерне мреже преко "
 "`http://libretranslate:5000`."
@@ -16137,14 +16200,16 @@ msgid ""
 "\n"
 msgstr ""
 "\n"
-"Прво покретање траје неко време, јер контејнер преузима језичке моделе пре него што сервис постане доступан.\n"
-"Модели се чувају у Docker volume-у, тако да остају сачувани након поновног покретања stack-а.\n"
+"Прво покретање траје неко време, јер контејнер преузима језичке моделе пре "
+"него што сервис постане доступан.\n"
+"Модели се чувају у Docker волумену, тако да остају сачувани након поновног "
+"покретања стека.\n"
 "\n"
 
 #. type: Plain text
 #: src/en/reference/docker-compose-scenarios.md:207
 msgid "The scenario supports the following environment variables:"
-msgstr "Прикупљамо податке о уређају коришћењем следећих технологија:"
+msgstr "Сценарио подржава следеће променљиве окружења:"
 
 #. type: Plain text
 #: src/en/reference/docker-compose-scenarios.md:211
@@ -16167,8 +16232,10 @@ msgid ""
 "  version are redownloaded. Without it, the models are downloaded on the first start only.\n"
 msgstr ""
 "LT_UPDATE_MODELS\n"
-": Подесите на `true` да се при сваком покретању stack-а проверава да ли постоје ажурирани језички модели. Поново се преузимају само\n"
-"  модели за које је доступна новија верзија. Без тога, модели се преузимају само при првом покретању.\n"
+": Подесите на `true` да се при сваком покретању стека проверава да ли "
+"постоје ажурирани језички модели. Поново се преузимају само\n"
+"  модели за које је доступна новија верзија. Без тога, модели се преузимају "
+"само при првом покретању.\n"
 
 #. type: Plain text
 #: src/en/reference/docker-compose-scenarios.md:219
@@ -16242,12 +16309,12 @@ msgid ""
 "changed variables you want to use as environment variables and deploy the "
 "stack."
 msgstr ""
-"Ако желите да ограничите хардверске ресурсе које Zammad stack сме да "
-"користи, користите сценариј `scenarios/apply-resource-limits.yml`. Тада се "
-"примењују подразумеване вредности за коришћење CPU-а и меморије за сваки "
-"контејнер у stack-у. Ове подразумеване вредности можете пронаћи у "
-"`.env.dist` датотеци. Унесите промењене променљиве које желите да користите "
-"као променљиве окружења и покрените stack."
+"Ако желите да ограничите хардверске ресурсе које Zammad стек сме да користи, "
+"користите сценарио `scenarios/apply-resource-limits.yml`. Тада се примењују "
+"подразумеване вредности за коришћење CPU-а и меморије за сваки контејнер у "
+"стеку. Ове подразумеване вредности можете пронаћи у `.env.dist` датотеци. "
+"Унесите промењене променљиве које желите да користите као променљиве "
+"окружења и покрените стек."
 
 #. type: Title ###
 #: src/en/reference/docker-compose-scenarios.md:246
@@ -16262,13 +16329,13 @@ msgid ""
 "plan to add more common use cases to the stack in future."
 msgstr ""
 "Ваш сценарио још није покривен? Слободно предложите своју намену. Планирамо "
-"да додамо још уобичајених сценарија коришћења у stack-у убудуће."
+"да додамо још уобичајених сценарија коришћења у стеку убудуће."
 
 #. type: Title ##
 #: src/en/reference/docker-compose-scenarios.md:251
 #, no-wrap
 msgid "Customize the stack locally"
-msgstr "Прилагођавање Zammad stack-а"
+msgstr "Локално прилагођавање стека"
 
 #. type: Plain text
 #: src/en/reference/docker-compose-scenarios.md:256
@@ -16278,11 +16345,11 @@ msgid ""
 "applies, don't change `docker-compose.yml` itself. Keeping your changes in "
 "separate files lets `git pull` update the stack without conflicts."
 msgstr ""
-"Подразумевани stack одговара већини окружења, али понекад морате да га "
+"Подразумевани стек одговара већини окружења, али понекад морате да га "
 "прилагодите: да додате још један сервис, промените подешавања или користите "
 "сопствене датотеке. Шта год да је у питању, не мењајте сам `docker-"
 "compose.yml`. Чување измена у засебним датотекама омогућава да `git pull` "
-"ажурира stack без конфликата."
+"ажурира стек без конфликата."
 
 #. type: Plain text
 #: src/en/reference/docker-compose-scenarios.md:258
@@ -16305,14 +16372,12 @@ msgid ""
 "{target=_blank}.  The stack repository ships an inactive example file you "
 "can copy and adjust:"
 msgstr ""
-"Понекад је неопходно применити локалне измене за Zammad docker stack, нпр. "
-"укључити додатне сервисе. Уколико планирате то да урадите, препоручујемо да "
-"не мењате `docker-compose.yml` датотеку, већ да додате локалну `docker-"
-"compose.override.yml` која укључује све ваше измене. Docker compose ће "
-"[аутоматски учитати ову датотеку и применити измене на ваш stack](https://"
-"docs.docker.com/compose/how-tos/multiple-compose-files/merge/).  Репозиториј "
-"stack-а укључује неактивну датотеку примера коју можете ископирати и "
-"прилагодити:"
+"Override датотека мења подешавања сервиса које главна compose датотека већ "
+"дефинише. Направите датотеку `docker-compose.override.yml`. Docker Compose "
+"[аутоматски учитава ову датотеку и спаја њене измене са вашим стеком]"
+"(https://docs.docker.com/compose/how-tos/multiple-compose-files/merge/)"
+"{target=_blank}.  Репозиториј стека укључује неактивну датотеку примера коју "
+"можете ископирати и прилагодити:"
 
 #. type: Fenced code block (sh)
 #: src/en/reference/docker-compose-scenarios.md:266
@@ -16347,8 +16412,8 @@ msgid ""
 "README.md, so `git pull` neither reports nor changes these files."
 msgstr ""
 "Код Docker Compose инсталације урађене клонирањем репозиторија, датотеке "
-"који припадају само вашој инстанци можете чувати у директоријуму `local/` "
-"stack-а, нпр. делове конфигурације, прилагођене датотеке сценарија, скрипте, "
+"које припадају само вашој инстанци можете чувати у директоријуму `local/` "
+"стека, нпр. делове конфигурације, прилагођене датотеке сценарија, скрипте, "
 "белешке или сертификате. Git занемарује садржај директоријума осим датотеке "
 "README.md, тако да `git pull` ове датотеке нити пријављује нити мења."
 
@@ -16496,10 +16561,13 @@ msgid ""
 "  [example env file](https://github.com/zammad/zammad-docker-compose/blob/master/.env.dist){target=_blank}\n"
 "  for more details on this variable.\n"
 msgstr ""
-"`VERSION` ::d:: <Badge type=\"tip\" text=\"тренутна стабилна верзија Zammad-а\" />\n"
-": Омогућава прилагођавање ознаке контејнера Zammad-а. Пример: `6.3.1-54`. Ова подразумевана верзија се може повећати приликом\n"
-"  ажурирања вашег Zammad Docker stack-а. Погледајте\n"
-"  [пример env датотеке](https://github.com/zammad/zammad-docker-compose/blob/master/.env.dist) за више детаља о овој\n"
+"`VERSION` ::d:: <Badge type=\"tip\" text=\"тренутна стабилна верзија Zammad-"
+"а\" />\n"
+": Омогућава прилагођавање ознаке имиџа Zammad-а. Пример: `6.3.1-54`. Ова "
+"подразумевана верзија се може повећати приликом\n"
+"  ажурирања вашег Zammad Docker стека. Погледајте\n"
+"  [пример env датотеке](https://github.com/zammad/zammad-docker-compose/blob/"
+"master/.env.dist) за више детаља о овој\n"
 "  променљиви.\n"
 
 #. type: Plain text
@@ -16588,19 +16656,17 @@ msgstr ""
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:84
-#, fuzzy, no-wrap
-#| msgid ""
-#| "`ZAMMAD_MANAGE_SESSIONS_JOBS_WORKERS` <Badge type=\"tip\" text=\"0\" />\n"
-#| ": Allows to fork the job that dispatches the session jobs to their workers to a child process. Allowed value to enable\n"
-#| "  it: `1`.\n"
+#, no-wrap
 msgid ""
 "`ZAMMAD_MANAGE_SESSIONS_JOBS_WORKERS` <Badge type=\"tip\" text=\"0\" />\n"
 ": Allows to fork the job that dispatches the session jobs to their workers to a child process. Allowed value to enable\n"
 "  it: `1`. Enabling this adds a database-connected worker process, see [Performance tuning](#performance-tuning).\n"
 msgstr ""
 "`ZAMMAD_MANAGE_SESSIONS_JOBS_WORKERS` <Badge type=\"tip\" text=\"0\" />\n"
-": Омогућава одвајање задатка који дистрибуира сесијске послове на своје раднике у подпроцес. Дозвољена вредност за\n"
-"  укључивање: `1`.\n"
+": Омогућава одвајање задатка који дистрибуира сесијске послове на своје "
+"раднике у подпроцес. Дозвољена вредност за\n"
+"  укључивање: `1`. Укључивање додаје један процес радника повезан са базом "
+"података, погледајте [Подешавање перформанси](#подешавање-перформанси).\n"
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:90
@@ -16620,17 +16686,19 @@ msgstr ""
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:94
-#, fuzzy, no-wrap
-#| msgid ""
-#| "  Self hosted AI users should be careful in increasing it, your AI service might collapse. For AI cloud service users\n"
-#| "  with a big Zammad instance, it could make sense to increase it to have some kind of parallelization.\n"
+#, no-wrap
 msgid ""
 "  Self hosted AI users should be careful in increasing it, your AI service might collapse. For AI cloud service users\n"
 "  with a big Zammad instance, it could make sense to increase it to have some kind of parallelization. Each spawned\n"
 "  worker process requires additional PostgreSQL connections, see [Performance tuning](#performance-tuning).\n"
 msgstr ""
-"  Корисници самостално хостованих AI система треба да буду опрезни са повећавањем ове вредности, ваш AI сервис може се срушити. За кориснике AI цлоуд сервиса\n"
-"  са великом Zammad инстанцом, може бити смислено повећати број радника ради одређеног облика паралелизације.\n"
+"  Корисници самостално хостованих AI система треба да буду опрезни са "
+"повећавањем ове вредности, јер AI сервис може да се сруши. За кориснике AI "
+"сервиса у облаку\n"
+"  са великом Zammad инстанцом, може имати смисла повећати број радника ради "
+"одређеног облика паралелизације. Сваки покренути\n"
+"  процес радника захтева додатне PostgreSQL везе, погледајте [Подешавање "
+"перформанси](#подешавање-перформанси).\n"
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:99
@@ -16648,12 +16716,7 @@ msgstr ""
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:105
-#, fuzzy, no-wrap
-#| msgid ""
-#| "`ZAMMAD_PROCESS_DELAYED_COMMUNICATION_INBOUND_JOBS_WORKERS` <Badge type=\"tip\" text=\"0\" />\n"
-#| ": Allows concurrent fetching of inbound communication channels. Useful if you have many channels and/or mailboxes added.\n"
-#| "  `0` means a thread in the main process is used, `1` means a separate worker gets spawned, etc. The maximum number of\n"
-#| "  workers is `16`.\n"
+#, no-wrap
 msgid ""
 "`ZAMMAD_PROCESS_DELAYED_COMMUNICATION_INBOUND_JOBS_WORKERS` <Badge type=\"tip\" text=\"0\" />\n"
 ": Allows concurrent fetching of inbound communication channels. Useful if you have many channels and/or mailboxes added.\n"
@@ -16661,10 +16724,15 @@ msgid ""
 "  workers is `16`. Each spawned worker process requires additional PostgreSQL connections, see\n"
 "  [Performance tuning](#performance-tuning).\n"
 msgstr ""
-"`ZAMMAD_PROCESS_DELAYED_COMMUNICATION_INBOUND_JOBS_WORKERS` <Badge type=\"tip\" text=\"0\" />\n"
-": Омогућава истовремено дохватање улазних комуникационих канала. Корисно ако сте додали много канала и/или сандучића.\n"
-"  `0` значи да се користи нит у главном процесу, `1` значи да се покреће посебан радник, итд. Максималан број\n"
-"  радника је `16`.\n"
+"`ZAMMAD_PROCESS_DELAYED_COMMUNICATION_INBOUND_JOBS_WORKERS` <Badge "
+"type=\"tip\" text=\"0\" />\n"
+": Омогућава истовремено дохватање улазних комуникационих канала. Корисно ако "
+"је додато много канала и/или сандучића.\n"
+"  `0` значи да се користи нит у главном процесу, `1` значи да се покреће "
+"посебан радник, итд. Максималан број\n"
+"  радника је `16`. Сваки покренути процес радника захтева додатне PostgreSQL "
+"везе, погледајте\n"
+"  [Подешавање перформанси](#подешавање-перформанси).\n"
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:109
@@ -16973,6 +17041,16 @@ msgid ""
 "  `150` the stack needs (PostgreSQL keeps `3` of the `200` for superusers, leaving `197` usable) for transient tasks\n"
 "  such as `zammad-init` and `zammad-backup`.\n"
 msgstr ""
+"`POSTGRES_MAX_CONNECTIONS` ::d:: <Badge type=\"tip\" text=\"200\" />\n"
+": Максималан број истовремених клијентских веза које дозвољава уграђени "
+"PostgreSQL сервис (прослеђује се преко\n"
+"  `-c max_connections`). Неизмењеном Zammad стеку је за његова три "
+"дуготрајна Rails процеса потребно `150` веза,\n"
+"  што премашује подразумевану вредност PostgreSQL-а од `100`. Подразумевана "
+"вредност `200` оставља `47` слободних места изнад\n"
+"  `150` потребних стеку (PostgreSQL задржава `3` од `200` за суперкориснике, "
+"па је употребљиво `197`) за краткотрајне задатке\n"
+"  као што су `zammad-init` и `zammad-backup`.\n"
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:220
@@ -16983,6 +17061,13 @@ msgid ""
 "  [PostgreSQL connections](/en/get-started/installation/docker#postgresql-connections) for how to calculate, change\n"
 "  and verify this limit.\n"
 msgstr ""
+"  Пошто се ова вредност прослеђује у командној линији, она поништава свако "
+"подешавање `max_connections` унутар\n"
+"  PostgreSQL волумена са подацима, па ручне измене у `postgresql.conf` "
+"престају да важе чим се покрене ажурирани стек. Погледајте\n"
+"  [PostgreSQL везе](/sr/get-started/installation/docker#postgresql-везе) за "
+"израчунавање, промену\n"
+"  и проверу овог ограничења.\n"
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:224
@@ -17017,7 +17102,8 @@ msgid ""
 "  an existing service listening on this port.\n"
 msgstr ""
 "`NGINX_EXPOSE_PORT` ::d:: <Badge type=\"tip\" text=\"8080\" />\n"
-": Порт који ће бити отворен за приступ Zammad stack-у споља. Промените на другу вредност ако већ постоји\n"
+": Порт који ће бити отворен за приступ Zammad стеку споља. Промените на "
+"другу вредност ако већ постоји\n"
 "  сервис који користи овај порт.\n"
 
 #. type: Plain text
@@ -17166,6 +17252,10 @@ msgid ""
 "the same time. By default, each physical Zammad Rails process uses a "
 "connection pool of `50` connections (set via `POSTGRESQL_OPTIONS`):"
 msgstr ""
+"Подешавања у наставку покрећу додатне Zammad процесе и могу да потроше све "
+"доступне PostgreSQL везе ако истовремено не повећате ограничење базе "
+"података. Подразумевано сваки физички Zammad Rails процес користи скуп од "
+"`50` веза (подешава се преко `POSTGRESQL_OPTIONS`):"
 
 #. type: Fenced code block (text)
 #: src/en/reference/environment-variables.md:284
@@ -17175,6 +17265,9 @@ msgid ""
 "                  + superuser_reserved_connections\n"
 "                  + reserved_connections\n"
 msgstr ""
+"max_connections = connection_pool_size * total_zammad_processes\n"
+"                  + superuser_reserved_connections\n"
+"                  + reserved_connections\n"
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:294
@@ -17186,11 +17279,17 @@ msgid ""
 "headroom for transient processes such as `zammad-init` and `zammad-backup`, "
 "which open a connection pool of their own while running."
 msgstr ""
+"`superuser_reserved_connections` и `reserved_connections` су истоимена "
+"подешавања PostgreSQL-а (подразумевано `3` и `0`). Улога базе података коју "
+"користи Zammad не може да користи места из `reserved_connections` ако јој "
+"није додељена улога `pg_use_reserved_connections`. Резултат је минимум: "
+"оставите додатну резерву за краткотрајне процесе као што су `zammad-init` и "
+"`zammad-backup`, који док раде отварају сопствени скуп веза."
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:296
 msgid "Count `total_zammad_processes` as:"
-msgstr ""
+msgstr "`total_zammad_processes` рачунајте овако:"
 
 #. type: Bullet: '- '
 #: src/en/reference/environment-variables.md:305
@@ -17199,6 +17298,9 @@ msgid ""
 "multiplied by `ZAMMAD_WEB_CONCURRENCY` (minimum `1`, `auto` starts one "
 "process per available CPU, at least `1`)."
 msgstr ""
+"**Процеси веб сервера:** број инстанци `zammad-railsserver` помножен са "
+"`ZAMMAD_WEB_CONCURRENCY` (најмање `1`; `auto` покреће по један процес за "
+"сваки доступни процесор, најмање `1`)."
 
 #. type: Bullet: '- '
 #: src/en/reference/environment-variables.md:305
@@ -17211,11 +17313,18 @@ msgid ""
 "`ZAMMAD_PROCESS_DELAYED_AI_JOBS_WORKERS` and "
 "`ZAMMAD_PROCESS_DELAYED_COMMUNICATION_INBOUND_JOBS_WORKERS`."
 msgstr ""
+"**Процеси позадинских радника:** `1` главни процес плус збир "
+"`ZAMMAD_MANAGE_SESSIONS_JOBS_WORKERS`, "
+"`ZAMMAD_PROCESS_SESSIONS_JOBS_WORKERS`, "
+"`ZAMMAD_PROCESS_SCHEDULED_JOBS_WORKERS`, "
+"`ZAMMAD_PROCESS_DELAYED_JOBS_WORKERS`, "
+"`ZAMMAD_PROCESS_DELAYED_AI_JOBS_WORKERS` и "
+"`ZAMMAD_PROCESS_DELAYED_COMMUNICATION_INBOUND_JOBS_WORKERS`."
 
 #. type: Bullet: '- '
 #: src/en/reference/environment-variables.md:305
 msgid "**WebSocket server:** `1` process."
-msgstr ""
+msgstr "**WebSocket сервер:** `1` процес."
 
 #. type: Bullet: '- '
 #: src/en/reference/environment-variables.md:305
@@ -17223,6 +17332,8 @@ msgid ""
 "**Other concurrent processes:** any scheduled cronjobs or manual `rails` "
 "commands running at the same time."
 msgstr ""
+"**Остали истовремени процеси:** сви заказани cron послови или ручне `rails` "
+"команде које се извршавају у исто време."
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:310
@@ -17234,6 +17345,12 @@ msgid ""
 "connections) on top of the unmodified baseline. Thread settings such as "
 "`ZAMMAD_PROCESS_DELAYED_JOBS_WORKER_THREADS` do not add extra processes."
 msgstr ""
+"Уз подразумевану величину скупа од `50` веза, сваки додатни процес веб "
+"радника или позадинског радника додаје до `50` могућих PostgreSQL веза. На "
+"пример, подешавања `ZAMMAD_WEB_CONCURRENCY=2` и "
+"`ZAMMAD_PROCESS_DELAYED_JOBS_WORKERS=1` додају `2` процеса (`100` додатних "
+"веза) на неизмењену основну конфигурацију. Подешавања нити као што је "
+"`ZAMMAD_PROCESS_DELAYED_JOBS_WORKER_THREADS` не додају нове процесе."
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:313
@@ -17242,6 +17359,10 @@ msgid ""
 "process requirement with `bundle exec rake zammad:db:max_connections`, add "
 "the reserved slots and headroom, and update PostgreSQL accordingly:"
 msgstr ""
+"Након промене било ког подешавања радника или броја процеса веб сервера, "
+"израчунајте командом `bundle exec rake zammad:db:max_connections` колико је "
+"веза потребно Zammad процесима, додајте резервисана места и резерву, па у "
+"складу с тим ажурирајте PostgreSQL:"
 
 #. type: Bullet: '- '
 #: src/en/reference/environment-variables.md:317
@@ -17250,6 +17371,9 @@ msgid ""
 "in [PostgreSQL connections](/en/get-started/installation/docker#postgresql-"
 "connections)."
 msgstr ""
+"Ако Zammad покрећете преко Docker Compose-а, подесите "
+"`POSTGRES_MAX_CONNECTIONS` као што је објашњено у одељку [PostgreSQL везе](/"
+"sr/get-started/installation/docker#postgresql-везе)."
 
 #. type: Bullet: '- '
 #: src/en/reference/environment-variables.md:317
@@ -17257,6 +17381,8 @@ msgid ""
 "For package or source installations, see [Configure database server](config-"
 "db-server)."
 msgstr ""
+"За инсталације из пакета или изворног кода погледајте [Подешавање сервера "
+"базе података](config-db-server)."
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:327
@@ -17272,25 +17398,38 @@ msgid ""
 "  to a numeric value: for `auto`, choose the CPU limit matching the number of worker processes you want; for an\n"
 "  explicit worker count, match the CPU limit to that count.\n"
 msgstr ""
+"`ZAMMAD_WEB_CONCURRENCY`\n"
+": Омогућава покретање `n` радника за више истовремених веза ка веб "
+"интерфејсу Zammad-а. Вредност `auto` (малим словима)\n"
+"  покреће по један процес радника за сваки доступни процесор, при чему се "
+"разломљена CPU ограничења заокружују наниже. Ако је\n"
+"  број доступних процесора мањи од један, Puma ради у једнопроцесном режиму, "
+"без процеса радника. Подесите експлицитан број\n"
+"  радника ако су вам потребни процеси радника. Вредност `2` или већа, или "
+"`auto` са више од једног доступног процесора, повећава\n"
+"  број потребних PostgreSQL веза, погледајте прорачун изнад. Ако користите\n"
+"  [ограничења хардверских ресурса Docker-а](docker-compose-"
+"scenarios#ограничи-ресурсе), подесите CPU ограничење за zammad-railsserver\n"
+"  на бројчану вредност: за `auto` изаберите CPU ограничење које одговара "
+"жељеном броју процеса радника, а за\n"
+"  експлицитан број радника ускладите CPU ограничење са тим бројем.\n"
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:332
-#, fuzzy, no-wrap
-#| msgid ""
-#| "`ZAMMAD_PROCESS_SESSION_JOBS_WORKERS`\n"
-#| ": How many processes of the session worker to run at a time. Increasing this value can speed up background jobs (like\n"
-#| "  the scheduler) when many users are on Zammad at once. However, it is not useful to adjust this setting if you have\n"
-#| "  less than 40 active users at a time. Increasing the amount of these processes can consume a lot of resources!\n"
+#, no-wrap
 msgid ""
 "`ZAMMAD_PROCESS_SESSIONS_JOBS_WORKERS`\n"
 ": How many processes of the session worker to run at a time. Increasing this value can speed up background jobs (like\n"
 "  the scheduler) when many users are on Zammad at once. However, it is not useful to adjust this setting if you have\n"
 "  less than 40 active users at a time. Increasing the amount of these processes can consume a lot of resources!\n"
 msgstr ""
-"`ZAMMAD_PROCESS_SESSION_JOBS_WORKERS`\n"
-": Колико процеса сессион workers-a се покреће истовремено. Повећање ове вредности може убрзати позадинске задатке (као\n"
-"  што је сцхедулер) када је много корисника истовремено на Zammad-у. Међутим, нема смисла подешавати ову поставку ако имате\n"
-"  мање од 40 активних корисника истовремено. Повећање броја ових процеса може потрошити много ресурса!\n"
+"`ZAMMAD_PROCESS_SESSIONS_JOBS_WORKERS`\n"
+": Колико процеса радника за сесије се покреће истовремено. Повећање ове "
+"вредности може убрзати позадинске задатке (као\n"
+"  што је планер) када је много корисника истовремено на Zammad-у. Међутим, "
+"нема смисла подешавати ову поставку ако имате\n"
+"  мање од 40 активних корисника истовремено. Повећање броја ових процеса "
+"може потрошити много ресурса!\n"
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:335
@@ -20446,7 +20585,7 @@ msgstr "Последње ажурирање уноса."
 #: src/en/reference/es-indexed-attributes.md:1290
 #, no-wrap
 msgid "Chat session"
-msgstr "Rails команде"
+msgstr "Сесија ћаскања"
 
 #. type: Plain text
 #: src/en/reference/es-indexed-attributes.md:1293
@@ -22621,9 +22760,9 @@ msgid ""
 "image). To opt out, override the environment variable with an empty value "
 "(e.g. `LD_PRELOAD=\"\"` in your compose or env file)."
 msgstr ""
-"Docker инсталације подразумевано имају укључен jemalloc (уграђен у "
-"контејнер). Да бисте га искључили, замените променљиву окружења празном "
-"вредношћу (нпр. `LD_PRELOAD=\"\"` у свом compose или env датотеци)."
+"Docker инсталације подразумевано имају укључен jemalloc (уграђен у имиџ). Да "
+"бисте га искључили, замените променљиву окружења празном вредношћу (нпр. "
+"`LD_PRELOAD=\"\"` у свом compose или env датотеци)."
 
 #. type: Title ##
 #: src/en/reference/memory-allocator.md:16
@@ -22879,7 +23018,7 @@ msgstr ""
 #: src/en/reference/privacy.md:66
 #, no-wrap
 msgid "Chat sessions"
-msgstr "Rails команде"
+msgstr "Сесије ћаскања"
 
 #. type: Plain text
 #: src/en/reference/privacy.md:74
@@ -22941,7 +23080,7 @@ msgstr ""
 #: src/en/reference/privacy.md:88
 #, no-wrap
 msgid "Tickets and users"
-msgstr "Rails команде"
+msgstr "Тикети и корисници"
 
 #. type: Plain text
 #: src/en/reference/privacy.md:91
@@ -23399,7 +23538,7 @@ msgstr ""
 #: src/en/reference/proxy-connections.md:67
 #, no-wrap
 msgid "External connections"
-msgstr "Удаљени сервиси"
+msgstr "Спољне везе"
 
 #. type: Plain text
 #: src/en/reference/proxy-connections.md:72
@@ -23410,7 +23549,7 @@ msgid ""
 "helpful for firewall configuration):"
 msgstr ""
 "Током инсталације и рада система Zammad, потребне су одређене конекције ка "
-"онлине сервисима. У зависности од методе инсталације и конфигурације Zammad-"
+"онлајн сервисима. У зависности од методе инсталације и конфигурације Zammad-"
 "а, успоставља се веза са следећим сервисима (што може бити корисно и за "
 "конфигурацију firewall-a):"
 
@@ -23479,7 +23618,7 @@ msgstr "/opt/zammad/contrib/packager.io/test_download_dependencies_connection.sh
 #: src/en/reference/proxy-connections.md:98
 #, no-wrap
 msgid "Web push notifications"
-msgstr "Online обавештење"
+msgstr "Веб пуш обавештења"
 
 #. type: Plain text
 #: src/en/reference/proxy-connections.md:104
@@ -23492,7 +23631,7 @@ msgid ""
 "documentation](/en/documentation/use/guides/mobile-view)."
 msgstr ""
 "Zammad може да обавештава оператере о њиховим тикетима на мобилним "
-"уређајима. Ова обавештења се испоручују као web push поруке претраживача на "
+"уређајима. Ова обавештења се испоручују као веб пуш поруке претраживача на "
 "уређају. На Android-у их могу примати подржани претраживач и инсталирани "
 "мобилни приказ. На iPhone и iPad уређајима, мобилни приказ најпре мора бити "
 "додат на почетни екран. Како да их подесите на уређају описано је у "
@@ -23771,7 +23910,7 @@ msgstr "ZAMMAD_SAFE_MODE=1 zammad run rails c\n"
 #: src/en/reference/rails-commands.md:93
 #, no-wrap
 msgid "Ticket commands"
-msgstr "Rails команде"
+msgstr "Команде за тикете"
 
 #. type: Title ###
 #: src/en/reference/rails-commands.md:95
@@ -23915,7 +24054,7 @@ msgstr "`[[1, \"new\"], [2, \"open\"], ...`.\n"
 #: src/en/reference/rails-commands.md:161
 #, no-wrap
 msgid "User commands"
-msgstr "Rails команде"
+msgstr "Команде за кориснике"
 
 #. type: Title ###
 #: src/en/reference/rails-commands.md:163
@@ -24179,7 +24318,7 @@ msgstr "User.find_by(email: 'you@example.com').update!(password: nil)\n"
 #: src/en/reference/rails-commands.md:300
 #, no-wrap
 msgid "Group commands"
-msgstr "Rails команде"
+msgstr "Команде за групе"
 
 #. type: Title ###
 #: src/en/reference/rails-commands.md:302
@@ -24197,7 +24336,7 @@ msgstr "Group.find_by(name: 'Users').follow_up_possible\n"
 #: src/en/reference/rails-commands.md:308
 #, no-wrap
 msgid "Chat commands"
-msgstr "Rails команде"
+msgstr "Команде за ћаскање"
 
 #. type: Title ###
 #: src/en/reference/rails-commands.md:310
@@ -24846,14 +24985,14 @@ msgid ""
 "![Screenshot shows a note during article creation](/screenshots/generated/"
 "reference/rails-commands/article-creation-note.png)"
 msgstr ""
-"![Снимак екрана приказује радњу чланка за раздељивање у падајућем менију](/"
-"screenshots/generated/reference/rails-commands/article-creation-note.png)"
+"![Снимак екрана приказује напомену током креирања чланка](/screenshots/"
+"generated/reference/rails-commands/article-creation-note.png)"
 
 #. type: Title ####
 #: src/en/reference/rails-commands.md:599
 #, no-wrap
 msgid "Ticket creation"
-msgstr "Радње тикета"
+msgstr "Отварање тикета"
 
 #. type: Fenced code block (ruby)
 #: src/en/reference/rails-commands.md:601
@@ -25750,7 +25889,7 @@ msgstr "Брисање системских записа"
 #. type: Plain text
 #: src/en/reference/rails-commands.md:1000
 msgid "Remove all online notifications:"
-msgstr "Уклоните сва онлине обавештења:"
+msgstr "Уклоните сва онлајн обавештења:"
 
 #. type: Fenced code block (ruby)
 #: src/en/reference/rails-commands.md:1001
@@ -25899,7 +26038,7 @@ msgid ""
 "differs or you want to explicitly make adjustments."
 msgstr ""
 "Zammad захтева Redis за рад. Током инсталације пакета, инсталира се "
-"аутоматски осим ако већ постоји Redis на хост-у. У Docker Compose склопу "
+"аутоматски осим ако већ постоји Redis на хост-у. У Docker Compose стеку "
 "укључен је Redis сервис. Оба сценарија раде без додатних подешавања и не би "
 "требало захтевати промене осим ако ваша конфигурација није другачија или "
 "желите експлицитно да прилагодите."
@@ -25991,7 +26130,7 @@ msgstr ""
 #. type: Plain text
 #: src/en/reference/rest-api/articles.md:20
 msgid "Zammad web UI usually uses `text/html`."
-msgstr "Zammad web интерфејс обично користи `text/html`."
+msgstr "Zammad веб интерфејс обично користи `text/html`."
 
 #. type: Title ###
 #: src/en/reference/rest-api/articles.md:21
@@ -26064,7 +26203,7 @@ msgid ""
 msgstr ""
 "`web`\n"
 ": Обично га користе само клијенти. Овај тип се користи када ваш\n"
-"  клијент користи web интерфејс за креирање чланака.\n"
+"  клијент користи веб интерфејс за креирање чланака.\n"
 
 #. type: Plain text
 #: src/en/reference/rest-api/articles.md:49
@@ -26082,7 +26221,7 @@ msgstr ""
 #: src/en/reference/rest-api/articles.md:51
 #, no-wrap
 msgid "  This is **not a communication article**.\n"
-msgstr "  Ово није **комуникациони чланак**.\n"
+msgstr "  Ово **није комуникациони чланак**.\n"
 
 #. type: Plain text
 #: src/en/reference/rest-api/articles.md:55
@@ -26105,7 +26244,7 @@ msgid ""
 "  via API.\n"
 msgstr ""
 "`chat`\n"
-": Технички, овај тип чланка је плацехолдер и доступан је искључиво\n"
+": Технички, овај тип чланка је чувар места и доступан је искључиво\n"
 "  путем API-ја.\n"
 
 #. type: Plain text
@@ -26117,7 +26256,7 @@ msgid ""
 "  via API.\n"
 msgstr ""
 "`fax`\n"
-": Технички, овај тип чланка је плацехолдер и доступан је искључиво\n"
+": Технички, овај тип чланка је чувар места и доступан је искључиво\n"
 "  путем API-ја.\n"
 
 #. type: Plain text
@@ -26130,9 +26269,9 @@ msgid ""
 "  twitter.\n"
 msgstr ""
 "`twitter status` и `twitter direct-message`\n"
-": Ови типови чланака користи их Twitter канал Zammad-а. Технички,\n"
+": Ове типове чланака користи Twitter канал Zammad-а. Технички,\n"
 "  можете их користити за аутоматско одговарање на постојеће захтеве путем\n"
-"  Twitter-a.\n"
+"  Twitter-а.\n"
 
 #. type: Plain text
 #: src/en/reference/rest-api/articles.md:73
@@ -26144,7 +26283,7 @@ msgid ""
 "  Facebook.\n"
 msgstr ""
 "`facebook feed post` и `facebook feed comment`\n"
-": Ови типови чланака користи Facebook канал Zammad-а. Технички,\n"
+": Ове типове чланака користи Facebook канал Zammad-а. Технички,\n"
 "  можете их користити за аутоматско одговарање на постојеће захтеве путем\n"
 "  Facebook-а.\n"
 
@@ -26307,7 +26446,7 @@ msgstr ""
 #: src/en/reference/rest-api/user.md:55 src/en/reference/rest-api/webhook.md:45
 #, no-wrap
 msgid "Create"
-msgstr "Креирај"
+msgstr "Додај"
 
 #. type: Plain text
 #: src/en/reference/rest-api/articles.md:135
@@ -26323,14 +26462,15 @@ msgid ""
 "permission is mandatory for this.\n"
 msgstr ""
 "Ако желите да креирате чланке у име других корисника (нпр. за белешку\n"
-"телевфонског позива), користите атрибут `origin_by_id`. За ово је обавезна дозвола\n"
+"телефонског позива), користите атрибут `origin_by_id`. За ово је обавезна "
+"дозвола\n"
 "`ticket.agent`.\n"
 
 #. type: Title ###
 #: src/en/reference/rest-api/articles.md:142
 #, no-wrap
 msgid "Plain article"
-msgstr "Чланак"
+msgstr "Обичан чланак"
 
 #. type: Fenced div block (details|tabs key:reqres)
 #: src/en/reference/rest-api/articles.md:144
@@ -26454,7 +26594,7 @@ msgstr ""
 #. type: Plain text
 #: src/en/reference/rest-api/articles.md:206
 msgid "Response: `{image file}`"
-msgstr "Одговор: `{fajl slike}`"
+msgstr "Одговор: `{image file}`"
 
 #. type: Fenced div block (tip)
 #: src/en/reference/rest-api/articles.md:207
@@ -26982,7 +27122,7 @@ msgstr ""
 #: src/en/reference/rest-api/webhook.md:104
 #, no-wrap
 msgid "Delete"
-msgstr "Обриши"
+msgstr "Избриши"
 
 #. type: Plain text
 #: src/en/reference/rest-api/calendar.md:83
@@ -27005,11 +27145,11 @@ msgstr ""
 "\n"
 "**Ово је трајно уклањање**:\n"
 "\n"
-"Имајте на уму да се конфигурације календара не могу поништити.\n"
+"Имајте на уму да се уклањање конфигурација календара не може поништити.\n"
 "\n"
 "Уклањање календара са референцама у SLA конфигурацијама није могуће\n"
 "преко API-ја - то ће бити означено као\n"
-"`\"error\": \"Can't delete, object has references.\"`. Ово _није_ буг.\n"
+"`\"error\": \"Can't delete, object has references.\"`. Ово _није_ грешка.\n"
 
 #. type: Fenced div block (details)
 #: src/en/reference/rest-api/calendar.md:95
@@ -27560,7 +27700,7 @@ msgstr ""
 #. type: Plain text
 #: src/en/reference/rest-api/core-workflow.md:92
 msgid "`PUT`-Request sent: `/api/v1/core_workflows/{id}`"
-msgstr "`PUT` Захтев послат: `/api/v1/core_workflows/{id}`"
+msgstr "`PUT` захтев послат: `/api/v1/core_workflows/{id}`"
 
 #. type: Plain text
 #: src/en/reference/rest-api/core-workflow.md:95
@@ -27680,12 +27820,12 @@ msgstr "Ево кратког и сажетог списка могућност�
 #: src/en/reference/rest-api/cti.md:330 src/en/reference/rest-api/cti.md:452
 #, no-wrap
 msgid "Inbound"
-msgstr "Долазнo"
+msgstr "Долазно"
 
 #. type: Bullet: '- '
 #: src/en/reference/rest-api/cti.md:30 src/en/reference/rest-api/cti.md:35
 msgid "Caller log functions for your agents."
-msgstr "Функције дневника позивача за ваше оператере."
+msgstr "Функције дневника позива за ваше оператере."
 
 #. type: Bullet: '- '
 #: src/en/reference/rest-api/cti.md:30
@@ -27697,7 +27837,7 @@ msgstr "Блокирање бројева позивача током сигна
 #: src/en/reference/rest-api/cti.md:287 src/en/reference/rest-api/cti.md:409
 #, no-wrap
 msgid "Outbound"
-msgstr "Одлазнo"
+msgstr "Одлазно"
 
 #. type: Bullet: '- '
 #: src/en/reference/rest-api/cti.md:35
@@ -27735,11 +27875,13 @@ msgid ""
 "page.\n"
 msgstr ""
 "Конфигурација за општи CTI и исправан ендпоинт могу се пронаћи у вашем\n"
-"Zammad-у у администраторском интерфејсу под _Систем > Интеграције > CTI (опште)_.\n"
+"Zammad-у у администраторском интерфејсу под _Систем > Интеграције > CTI "
+"(генерички)_.\n"
 "\n"
 "Такође, имајте на уму наведене захтеве и ограничења.\n"
 "Све опције које захтевају одговоре (нпр. блокирање, манипулисање одлазним\n"
-"бројевима позивача) ослањају се на конфигурације у оквиру Zammad CTI интеграције\n"
+"бројевима позивача) ослањају се на конфигурације у оквиру Zammad CTI "
+"интеграције\n"
 "странице.\n"
 
 #. type: Fenced div block (tip)
@@ -27751,10 +27893,11 @@ msgid ""
 "- JSON (recommended)\n"
 "- Form-data\n"
 msgstr ""
-"Постоје две опције како послати релевантне податке на Zammad путем `POST` методе:\n"
+"Постоје две опције како послати релевантне податке на Zammad путем `POST` "
+"методе:\n"
 "\n"
 "- JSON (препоручено)\n"
-"- Form-дата\n"
+"- Form-data\n"
 
 #. type: Title ###
 #: src/en/reference/rest-api/cti.md:59
@@ -27768,7 +27911,7 @@ msgid ""
 "There are several events in terms of an ongoing call. These actions always "
 "come from your PBX system and may be:"
 msgstr ""
-"Постоји више догађаја везаних за током позива. Ове акције увек потичу из "
+"Постоји више догађаја везаних за позив у току. Ове акције увек потичу из "
 "вашег PBX система и могу бити:"
 
 #. type: Bullet: '- '
@@ -27779,7 +27922,7 @@ msgstr "\"newCall\" догађај (иницијализација позива)
 #. type: Bullet: '- '
 #: src/en/reference/rest-api/cti.md:67
 msgid "\"hangup\" event (call ending)"
-msgstr "\"хангуп\" догађај (завршетак позива)"
+msgstr "\"hangup\" догађај (завршетак позива)"
 
 #. type: Bullet: '- '
 #: src/en/reference/rest-api/cti.md:67
@@ -27796,7 +27939,7 @@ msgid ""
 msgstr ""
 "У неким ситуацијама Zammad може послати одговор на ваше PBX позиве (нпр. "
 "одбијање) ако сте блокирали одређеног позивача. Zammad никада неће иницирати "
-"специфичне акције са вашим PBX-om. Zammad је пасивни компонент у свим "
+"специфичне акције са вашим PBX-ом. Zammad је пасивна компонента у свим "
 "описаним случајевима."
 
 #. type: Title ###
@@ -27839,7 +27982,7 @@ msgid ""
 "from Berlin\""
 msgstr ""
 "Циљани број позивача `4930*` подешава одлазни број позивача `493023125877` "
-"\"Сви из Berlin-а\""
+"\"Сви из Берлина\""
 
 #. type: Plain text
 #: src/en/reference/rest-api/cti.md:87
@@ -27856,13 +27999,13 @@ msgstr "Подразумевани број позивача за одлазне
 #: src/en/reference/rest-api/cti.md:90
 #, no-wrap
 msgid "New call event"
-msgstr "Догађај Новог Позива"
+msgstr "Догађај новог позива"
 
 #. type: Plain text
 #: src/en/reference/rest-api/cti.md:95 src/en/reference/rest-api/cti.md:251
 #, no-wrap
 msgid "Available `attributes` and <Badge type=\"info\" text=\"sample data\" />:\n"
-msgstr "Доступни `атрибути` и <Badge type=\"info\" text=\"примери\" />:\n"
+msgstr "Доступни `attributes` и <Badge type=\"info\" text=\"примери\" />:\n"
 
 #. type: Plain text
 #: src/en/reference/rest-api/cti.md:99
@@ -27937,10 +28080,11 @@ msgid ""
 "  is the name of the called person(s).\n"
 msgstr ""
 "`user` <Badge type=\"info\" text=\"John Doe\"/>\n"
-": Стварно име учесника. Можда ћете морати да доставите параметре у облику низа (`[]`)\n"
+": Стварно име учесника. Можда ћете морати да доставите параметре у облику "
+"низа (`[]`)\n"
 "  у зависности од методе позива коју одаберете. Ако је смер `out`,\n"
-"  ово је име особе/особа које звони. Ако је смер `in`, ово\n"
-"  је име особе/особа која се зове.\n"
+"  ово је име особе/особа која позива. Ако је смер `in`, ово\n"
+"  је име позване особе/особа.\n"
 
 #. type: Plain text
 #: src/en/reference/rest-api/cti.md:126
@@ -27951,7 +28095,8 @@ msgid ""
 "  This value is optional.\n"
 msgstr ""
 "`queue` <Badge type=\"info\" text=\"support\"/>\n"
-": Опционо име реда чекања, ова опција је релевантна за филтер дневника позивача.\n"
+": Опционо име реда чекања, ова опција је релевантна за филтер дневника "
+"позива.\n"
 "  Ова вредност је опциона.\n"
 
 #. type: Fenced div block (details|tabs key:cti)
@@ -28008,11 +28153,11 @@ msgstr ""
 "\n"
 "<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-res.json\n"
 "\n"
-"Пример цурл команде:\n"
+"Пример curl команде:\n"
 "\n"
 "<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-req.sh\n"
 "\n"
-"=== Form-дата\n"
+"=== Form-data\n"
 "\n"
 "Послат `POST` захтев:\n"
 "`https://{FQDN-Zammad}/api/v1/cti/{instance specific token}`\n"
@@ -28025,9 +28170,10 @@ msgstr ""
 "\n"
 "<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-res.json\n"
 "\n"
-"Пример цурл команде:\n"
+"Пример curl команде:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-form-req.sh\n"
+"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-form-"
+"req.sh\n"
 "\n"
 
 #. type: Fenced div block (details|tabs key:cti)
@@ -28075,11 +28221,11 @@ msgstr ""
 "\n"
 "<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-res.json\n"
 "\n"
-"Пример цурл команде:\n"
+"Пример curl команде:\n"
 "\n"
 "<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-req.sh\n"
 "\n"
-"=== Form-дата\n"
+"=== Form-data\n"
 "\n"
 "Payload:\n"
 "\n"
@@ -28089,16 +28235,17 @@ msgstr ""
 "\n"
 "<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-res.json\n"
 "\n"
-"Пример цурл команде:\n"
+"Пример curl команде:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-form-req.sh\n"
+"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-form-"
+"req.sh\n"
 "\n"
 
 #. type: Title ###
 #: src/en/reference/rest-api/cti.md:207
 #, no-wrap
 msgid "Situation specific responses"
-msgstr "Одговори Специфични за Ситуацију"
+msgstr "Одговори специфични за ситуацију"
 
 #. type: Plain text
 #: src/en/reference/rest-api/cti.md:212
@@ -28115,7 +28262,8 @@ msgstr ""
 #: src/en/reference/rest-api/cti.md:213
 #, no-wrap
 msgid "This has to be supported by your PBX to work.\n"
-msgstr "Ово мора да буде подржано од стране вашег PBX-a како би функционисало.\n"
+msgstr ""
+"Ово мора да буде подржано од стране вашег PBX-а како би функционисало.\n"
 
 #. type: Title ####
 #: src/en/reference/rest-api/cti.md:217
@@ -28158,8 +28306,9 @@ msgid ""
 "call will not just appear within Zammad's caller log but also appear as\n"
 "ringing call.\n"
 msgstr ""
-"Ваш PBX и даље мора да заврши позив (догађај хангуп). У супротном\n"
-"позив неће само се појавити у Zammad дневнику позивача, већ ће се појавити као\n"
+"Ваш PBX и даље мора да заврши позив (догађај hangup). У супротном\n"
+"позив се неће само појавити у Zammad дневнику позива, већ ће се појавити "
+"као\n"
 "позив у звону.\n"
 
 #. type: Title ####
@@ -28202,7 +28351,7 @@ msgstr "<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-empty-
 #: src/en/reference/rest-api/cti.md:246
 #, no-wrap
 msgid "Call answer event"
-msgstr "Догађај Одговарања на Позив"
+msgstr "Догађај одговарања на позив"
 
 #. type: Plain text
 #: src/en/reference/rest-api/cti.md:255
@@ -28353,32 +28502,38 @@ msgstr ""
 "\n"
 "Подаци:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-answer-req.json\n"
+"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-answer-"
+"req.json\n"
 "\n"
 "Одговор:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-empty-res.json\n"
+"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-empty-"
+"res.json\n"
 "\n"
-"Пример цУРЛ команде:\n"
+"Пример curl команде:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-answer-req.sh\n"
+"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-answer-"
+"req.sh\n"
 "\n"
-"=== Form-дата\n"
+"=== Form-data\n"
 "\n"
 "Послат `POST` захтев:\n"
 "`https://{FQDN-Zammad}/api/v1/cti/{instance specific token}`\n"
 "\n"
 "Подаци:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-answer-form-req\n"
+"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-answer-"
+"form-req\n"
 "\n"
 "Враћа се:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-empty-res.json\n"
+"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-empty-"
+"res.json\n"
 "\n"
-"Пример цУРЛ команде:\n"
+"Пример curl команде:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-answer-form-req.sh\n"
+"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-answer-"
+"form-req.sh\n"
 "\n"
 
 #. type: Fenced div block (details|tabs key:cti)
@@ -28420,29 +28575,35 @@ msgstr ""
 "\n"
 "Подаци:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-answer-req.json\n"
+"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-answer-"
+"req.json\n"
 "\n"
 "Одговор:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-empty-res.json\n"
+"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-empty-"
+"res.json\n"
 "\n"
-"Пример цУРЛ команде:\n"
+"Пример curl команде:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-answer-req.sh\n"
+"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-answer-"
+"req.sh\n"
 "\n"
-"=== Form-дата\n"
+"=== Form-data\n"
 "\n"
 "Подаци:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-answer-form-req\n"
+"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-answer-form-"
+"req\n"
 "\n"
 "Враћа се:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-empty-res.json\n"
+"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-empty-"
+"res.json\n"
 "\n"
-"Пример цУРЛ команде:\n"
+"Пример curl команде:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-answer-form-req.sh\n"
+"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-answer-form-"
+"req.sh\n"
 "\n"
 
 #. type: Title ##
@@ -28480,13 +28641,15 @@ msgid ""
 msgstr ""
 "`cause`\n"
 ":   Ово дефинише разлог прекида позива. Zammad процењује узрок и приказује\n"
-"    нпр. пропуштене позиве у дневнику позиваца. Могуће вредности су:\n"
-"    - `normalClearing` (једна од страна је прекинула везу након успостављања позива)\n"
-"    - `busy` (бирена страна је била заузета)\n"
-"    - `cancel` (позивач је прекинуо везу пре него што је бирена страна одговорила)\n"
-"    - `noAnswer` (бирена страна је одбила позив, нпр. путем DND подешавања)\n"
-"    - `congestion` (бирена страна није могла бити достигнута)\n"
-"    - `notFound` (бирени број не постоји или бирена страна је ван мреже)\n"
+"    нпр. пропуштене позиве у дневнику позива. Могуће вредности су:\n"
+"    - `normalClearing` (једна од страна је прекинула везу након успостављања "
+"позива)\n"
+"    - `busy` (бирана страна је била заузета)\n"
+"    - `cancel` (позивач је прекинуо везу пре него што је бирана страна "
+"одговорила)\n"
+"    - `noAnswer` (бирана страна је одбила позив, нпр. путем DND подешавања)\n"
+"    - `congestion` (бирана страна није била доступна)\n"
+"    - `notFound` (бирани број не постоји или бирана страна је ван мреже)\n"
 "    - `forwarded` (позив је преусмерен на другу страну)\n"
 
 #. type: Plain text
@@ -28555,32 +28718,38 @@ msgstr ""
 "\n"
 "Подаци:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-hangup-req.json\n"
+"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-hangup-"
+"req.json\n"
 "\n"
 "Одговор:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-empty-res.json\n"
+"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-empty-"
+"res.json\n"
 "\n"
-"Пример цУРЛ команде:\n"
+"Пример curl команде:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-hangup-req.sh\n"
+"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-hangup-"
+"req.sh\n"
 "\n"
-"=== Form-дата\n"
+"=== Form-data\n"
 "\n"
 "Послат `POST` захтев:\n"
 "`https://{FQDN-Zammad}/api/v1/cti/{instance specific token}`\n"
 "\n"
 "Подаци:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-hangup-form-req\n"
+"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-hangup-"
+"form-req\n"
 "\n"
 "Враћа се:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-empty-res.json\n"
+"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-empty-"
+"res.json\n"
 "\n"
-"Пример цУРЛ команде:\n"
+"Пример curl команде:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-hangup-form-req.sh\n"
+"<<< @/fixtures/rest-api/cti/post-outbound-instance-specific-token-hangup-"
+"form-req.sh\n"
 "\n"
 
 #. type: Fenced div block (details|tabs key:cti)
@@ -28622,29 +28791,35 @@ msgstr ""
 "\n"
 "Подаци:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-hangup-req.json\n"
+"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-hangup-"
+"req.json\n"
 "\n"
 "Одговор:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-empty-res.json\n"
+"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-empty-"
+"res.json\n"
 "\n"
-"Пример цУРЛ команде:\n"
+"Пример curl команде:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-hangup-req.sh\n"
+"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-hangup-"
+"req.sh\n"
 "\n"
-"=== Form-дата\n"
+"=== Form-data\n"
 "\n"
 "Подаци:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-hangup-form-req\n"
+"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-hangup-form-"
+"req\n"
 "\n"
 "Одговор:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-empty-res.json\n"
+"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-empty-"
+"res.json\n"
 "\n"
-"Пример цУРЛ команде:\n"
+"Пример curl команде:\n"
 "\n"
-"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-hangup-form-req.sh\n"
+"<<< @/fixtures/rest-api/cti/post-inbound-instance-specific-token-hangup-form-"
+"req.sh\n"
 "\n"
 
 #. type: Title #
@@ -28652,7 +28827,7 @@ msgstr ""
 #: src/en/reference/rest-api/email-notification.md:6
 #, no-wrap
 msgid "Email notification"
-msgstr "Online обавештење"
+msgstr "Имејл обавештење"
 
 #. type: Fenced div block (info)
 #: src/en/reference/rest-api/email-notification.md:8
@@ -28720,8 +28895,9 @@ msgid ""
 "(id `2`) is now `active: false` because `smtp` (id `1`) was configured\n"
 "afterward.\n"
 msgstr ""
-"По подешавању обавештења само један канал истовремено може бити `active: true`.\n"
-"Подешавање новог (погледајте _Configure_ испод) аутоматски деактивира\n"
+"По подешавању обавештења само један канал истовремено може бити `active: "
+"true`.\n"
+"Подешавање новог (погледајте _Подеси_ испод) аутоматски деактивира\n"
 "онај који је претходно био активан. У одговору изнад, `sendmail`\n"
 "(id `2`) је сада `active: false` јер је `smtp` (id `1`) подешен\n"
 "након њега.\n"
@@ -28743,7 +28919,7 @@ msgstr ""
 #: src/en/reference/rest-api/email-notification.md:47
 #, no-wrap
 msgid "Configure"
-msgstr "Подешавања"
+msgstr "Подеси"
 
 #. type: Plain text
 #: src/en/reference/rest-api/email-notification.md:52
@@ -28995,7 +29171,7 @@ msgstr ""
 #: src/en/reference/rest-api/email-notification.md:174
 #, no-wrap
 msgid "Sender address"
-msgstr "Имена и имејл адресе"
+msgstr "Адреса пошиљаоца"
 
 #. type: Plain text
 #: src/en/reference/rest-api/email-notification.md:178
@@ -29156,7 +29332,7 @@ msgstr ""
 "Имајте на уму да се уклањање имејл адреса не може поништити.\n"
 "\n"
 "Групе које користе обрисане адресе као адресе пошиљаоца\n"
-"(`email_address_id`) ће бити снимљене без адресе пошиљаоца.\n"
+"(`email_address_id`) остају без адресе пошиљаоца.\n"
 
 #. type: Plain text
 #: src/en/reference/rest-api/email-notification.md:276
@@ -29323,7 +29499,8 @@ msgstr ""
 "тикетима) није могуће путем API-ја - то ће бити означено као\n"
 "`\"error\": \"Can't delete, object has references.\"`. Ово _није_ грешка.\n"
 "\n"
-"Размислите о постављању задужених група у статус неактивно или обезбедите премештање\n"
+"Размислите о постављању дотичних група у статус неактивно или обезбедите "
+"премештање\n"
 "свих постојећих тикета на нове групе.\n"
 "\n"
 
@@ -29467,7 +29644,8 @@ msgid ""
 "We strongly suggest against using basic authentication. Use access\n"
 "tokens when ever possible!\n"
 msgstr ""
-"Одстојимо од коришћења основне аутентификације. Користите токене за приступ\n"
+"Изричито вам саветујемо да не користите основну аутентификацију. Користите "
+"токене за приступ\n"
 "где год је то могуће!\n"
 
 #. type: Title ###
@@ -29544,7 +29722,7 @@ msgid ""
 "instance. Please keep in mind that you may see more fields or general "
 "information in case you added objects or other information."
 msgstr ""
-"Формат одговора биће комплетна JSON порука од подразумеваног инстанцу Zammad-"
+"Формат одговора биће комплетна JSON порука од подразумеване инстанце Zammad-"
 "а. Имајте на уму да можете видети више поља или опште информације уколико "
 "сте додали објекте или друге податке."
 
@@ -29561,7 +29739,7 @@ msgid ""
 "provide data, no matter of the general request type, don't forget to provide "
 "the content type `application/json` as well."
 msgstr ""
-"Zammad враћа JSON payload-e сваки пут када преузимате податке. Ако ћете "
+"Zammad враћа JSON payload-е сваки пут када преузимате податке. Ако ћете "
 "прослеђивати податке, без обзира на врсту захтева, не заборавите да наведете "
 "и тип садржаја `application/json`."
 
@@ -29569,7 +29747,7 @@ msgstr ""
 #: src/en/reference/rest-api/intro.md:89
 #, no-wrap
 msgid "Response payloads (expand)"
-msgstr "Одговори payload-a (Прошири)"
+msgstr "Payload-и одговора (expand)"
 
 #. type: Plain text
 #: src/en/reference/rest-api/intro.md:94
@@ -29660,14 +29838,14 @@ msgid ""
 "Please note that Core Workflows may restrict access to attributes or\n"
 "values.\n"
 msgstr ""
-"Имајте на уму да Core Workflows могу ограничити приступ атрибутима или\n"
+"Имајте на уму да радни токови могу ограничити приступ атрибутима или\n"
 "вредностима.\n"
 
 #. type: Title ##
 #: src/en/reference/rest-api/intro.md:136
 #, no-wrap
 msgid "Pagination"
-msgstr "Превод"
+msgstr "Пагинација"
 
 #. type: Plain text
 #: src/en/reference/rest-api/intro.md:140
@@ -29675,8 +29853,8 @@ msgid ""
 "As Zammad limits the number of returned objects for performance reasons, you "
 "may have to use pagination at some points."
 msgstr ""
-"Пошто Zammad ограничава број враћених објеката из перформанси, можда ћете "
-"морати да користите пагинацију у одређеним тренутцима."
+"Пошто Zammad ограничава број враћених објеката из разлога перформанси, можда "
+"ћете морати да користите пагинацију у одређеним тренутцима."
 
 #. type: Fenced div block (info)
 #: src/en/reference/rest-api/intro.md:141
@@ -29713,18 +29891,18 @@ msgstr ""
 #: src/en/reference/rest-api/intro.md:155
 #, no-wrap
 msgid "Search via API"
-msgstr "Претрага"
+msgstr "Претрага путем API-ја"
 
 #. type: Title ###
 #: src/en/reference/rest-api/intro.md:157
 #, no-wrap
 msgid "Endpoint search"
-msgstr "Претрага ендпоинта"
+msgstr "Претрага преко крајњих тачака"
 
 #. type: Plain text
 #: src/en/reference/rest-api/intro.md:160
 msgid "Some endpoints support a search query. These are:"
-msgstr "Неки ендпоинти подржавају упит за претрагу. То су:"
+msgstr "Неке крајње тачке подржавају упит за претрагу. То су:"
 
 #. type: Bullet: '- '
 #: src/en/reference/rest-api/intro.md:167
@@ -29762,13 +29940,13 @@ msgid ""
 "The following endpoints support a search query as well, but they are not "
 "explicitly covered in this documentation:"
 msgstr ""
-"Следећи ендпоинти такође подржавају упит за претрагу, али нису експлицитно "
-"покривени у овој документацији:"
+"Следеће крајње тачке такође подржавају упит за претрагу, али нису "
+"експлицитно покривене у овој документацији:"
 
 #. type: Bullet: '- '
 #: src/en/reference/rest-api/intro.md:177
 msgid "Chat Sessions"
-msgstr "Rails команде"
+msgstr "Сесије ћаскања"
 
 #. type: Bullet: '- '
 #: src/en/reference/rest-api/intro.md:177
@@ -29810,8 +29988,8 @@ msgid ""
 "parameter. Using it resolves the IDs and outputs values/names in addition."
 msgstr ""
 "Ако желите да имате додатне повезане информације, можете користити параметар "
-"`expand`. Његовом употребом се разрешавају ID-јеви и излазе вредности/имена "
-"додатно."
+"`expand`. Његовом употребом се разрешавају ID-јеви и додатно приказују "
+"вредности/имена."
 
 #. type: Plain text
 #: src/en/reference/rest-api/intro.md:193
@@ -29829,7 +30007,7 @@ msgstr "<<< @/fixtures/rest-api/intro/get-expand-search-res.json\n"
 #: src/en/reference/rest-api/intro.md:198
 #, no-wrap
 msgid "Full parameter"
-msgstr "Параметар фулл"
+msgstr "Параметар full"
 
 #. type: Plain text
 #: src/en/reference/rest-api/intro.md:203
@@ -29917,7 +30095,7 @@ msgstr "<<< @/fixtures/rest-api/intro/get-total-count-res.json\n"
 #: src/en/reference/rest-api/intro.md:233
 #, no-wrap
 msgid "Global search"
-msgstr "Затвори претрагу"
+msgstr "Глобална претрага"
 
 #. type: Plain text
 #: src/en/reference/rest-api/intro.md:241
@@ -29929,12 +30107,12 @@ msgid ""
 "like the search in Zammad's UI in the left task bar. The available "
 "parameters are different to the ones for the endpoint search."
 msgstr ""
-"Ако требате да претражујете не само у одређеној врсти објекта, то можете "
+"Ако треба да претражујете не само у одређеној врсти објекта, то можете "
 "урадити коришћењем глобалне претраге без навођења објекта. Одговор може "
 "укључивати кориснике, тикете, организације, чланке базе знања, одговоре и "
 "разговоре, зависно од вашег система и садржаја. Ова глобална претрага понаша "
 "се као претрага у Zammad-овом интерфејсу у левој траци задатка. Доступни "
-"параметри су различити од оних за ендпоинт претрагу."
+"параметри су различити од оних за претрагу преко крајњих тачака."
 
 #. type: Plain text
 #: src/en/reference/rest-api/intro.md:243
@@ -29961,10 +30139,10 @@ msgid ""
 "hint below how to quickly build a condition structure via UI and fetch it "
 "for your API request."
 msgstr ""
-"Можете чак користити услове као за окидаче и распоређиваче да претражујете "
-"преко API-ја. Ако не желите да градите такве услове ручно, испод можете наћи "
-"савет како брзо изградити структуру услова путем интерфејса и преузети је за "
-"ваш API захтев."
+"Можете чак користити услове као за окидаче и планере да претражујете преко "
+"API-ја. Ако не желите да градите такве услове ручно, испод можете наћи савет "
+"како брзо изградити структуру услова путем интерфејса и преузети је за ваш "
+"API захтев."
 
 #. type: Plain text
 #: src/en/reference/rest-api/intro.md:256
@@ -30030,8 +30208,9 @@ msgid ""
 "Use this as payload in your `POST`-Request in an endpoint search. The "
 "response includes the same objects as the trigger or overview you created."
 msgstr ""
-"Користите ово као payload у вашем `POST` захтеву за ендпоинт претрагу. "
-"Одговор укључује исте објекте као и окидач или преглед који сте креирали."
+"Користите ово као payload у вашем `POST` захтеву за претрагу преко крајње "
+"тачке. Одговор укључује исте објекте као и окидач или преглед који сте "
+"креирали."
 
 #. type: Title ##
 #: src/en/reference/rest-api/intro.md:285
@@ -30078,7 +30257,7 @@ msgstr ""
 #. type: Plain text
 #: src/en/reference/rest-api/intro.md:300
 msgid "Directions are: `asc` and `desc`."
-msgstr "Смјерови су: `asc` и `desc`."
+msgstr "Смерови су: `asc` и `desc`."
 
 #. type: Fenced div block (tip)
 #: src/en/reference/rest-api/intro.md:301
@@ -30087,7 +30266,7 @@ msgid ""
 "Usually you'll want to combine both parameters in your searches -\n"
 "e.g.: `?query={search string}&sort_by={row name}&order_by={direction}`\n"
 msgstr ""
-"Обично ћете жељети да комбинујете оба параметра у претрази -\n"
+"Обично ћете желети да комбинујете оба параметра у претрази -\n"
 "нпр.: `?query={search string}&sort_by={row name}&order_by={direction}`\n"
 
 #. type: Title ##
@@ -30137,7 +30316,7 @@ msgstr "корисничко име"
 #. type: Bullet: '- '
 #: src/en/reference/rest-api/intro.md:320
 msgid "user email"
-msgstr "емаил корисника"
+msgstr "имејл корисника"
 
 #. type: Plain text
 #: src/en/reference/rest-api/intro.md:322
@@ -30168,14 +30347,16 @@ msgid ""
 "(https://en.wikipedia.org/wiki/Percent-encoding){target=_blank} may be of "
 "help"
 msgstr ""
-"Ако желите сазнати више о URL кодирању, [чланак на Wikipediji](https://"
-"en.wikipedia.org/wiki/Percent-encoding) вам може помоћи"
+"Ако желите сазнати више о URL кодирању, [овај Wikipedia чланак](https://"
+"en.wikipedia.org/wiki/Percent-encoding){target=_blank} вам може помоћи"
 
 #. type: Link reference
 #: src/en/reference/rest-api/intro.md:332
 #, no-wrap
 msgid "[^1]: **Re**presentational **S**tate **T**ransfer - **A**pplication **P**rogramming **I**nterface)"
-msgstr "[^1]: **Re**презентацијски **С**тање **Т**рансфер - **А**пликационо **П**рограмско **И**нтерфејс)"
+msgstr ""
+"[^1]: **Re**presentational **S**tate **T**ransfer - **A**pplication "
+"**P**rogramming **I**nterface)"
 
 #. type: Plain text
 #: src/en/reference/rest-api/knowledgebase.md:11
@@ -30272,7 +30453,7 @@ msgstr ""
 #: src/en/reference/rest-api/knowledgebase.md:43
 #, no-wrap
 msgid "Change settings"
-msgstr "Zammad тим"
+msgstr "Промена подешавања"
 
 #. type: Plain text
 #: src/en/reference/rest-api/knowledgebase.md:48
@@ -30309,7 +30490,7 @@ msgstr ""
 #: src/en/reference/rest-api/knowledgebase.md:212
 #, no-wrap
 msgid "Show permissions"
-msgstr "Rails команде"
+msgstr "Приказ дозвола"
 
 #. type: Plain text
 #: src/en/reference/rest-api/knowledgebase.md:69
@@ -30335,7 +30516,7 @@ msgstr ""
 #: src/en/reference/rest-api/knowledgebase.md:224
 #, no-wrap
 msgid "Change permissions"
-msgstr "Rails команде"
+msgstr "Промена дозвола"
 
 #. type: Plain text
 #: src/en/reference/rest-api/knowledgebase.md:81
@@ -30372,7 +30553,7 @@ msgstr ""
 #: src/en/reference/rest-api/knowledgebase.md:99
 #, no-wrap
 msgid "Reorder sub-categories"
-msgstr "Промена редоследа прегледа"
+msgstr "Промена редоследа поткатегорија"
 
 #. type: Plain text
 #: src/en/reference/rest-api/knowledgebase.md:104
@@ -30411,7 +30592,7 @@ msgstr ""
 #: src/en/reference/rest-api/knowledgebase.md:120
 #, no-wrap
 msgid "Reorder root categories"
-msgstr "Промена редоследа прегледа"
+msgstr "Промена редоследа категорија првог нивоа"
 
 #. type: Fenced div block (info)
 #: src/en/reference/rest-api/knowledgebase.md:122
@@ -30421,7 +30602,7 @@ msgid ""
 "categories with no category as parent (parent: `>> Homepage <<`).\n"
 msgstr ""
 "Морате навести редослед свих категорија првог нивоа, тј.\n"
-"категорија без родитељске категорије (родитељ: `>> Početna stranica <<`).\n"
+"категорија без родитељске категорије (родитељ: `>> Homepage <<`).\n"
 
 #. type: Plain text
 #: src/en/reference/rest-api/knowledgebase.md:130
@@ -30513,7 +30694,7 @@ msgstr ""
 #: src/en/reference/rest-api/knowledgebase.md:306
 #, no-wrap
 msgid "Change"
-msgstr "Измене"
+msgstr "Измена"
 
 #. type: Plain text
 #: src/en/reference/rest-api/knowledgebase.md:184
@@ -30627,7 +30808,7 @@ msgstr ""
 #: src/en/reference/rest-api/knowledgebase.md:247
 #, no-wrap
 msgid "Reorder answers"
-msgstr "Промена редоследа прегледа"
+msgstr "Промена редоследа одговора"
 
 #. type: Plain text
 #: src/en/reference/rest-api/knowledgebase.md:252
@@ -30845,12 +31026,12 @@ msgstr ""
 #: src/en/reference/rest-api/knowledgebase.md:375
 #, no-wrap
 msgid "Manage attachments"
-msgstr "Управљање каналима"
+msgstr "Управљање прилозима"
 
 #. type: Plain text
 #: src/en/reference/rest-api/knowledgebase.md:380
 msgid "Add attachment:"
-msgstr "Додај привитак:"
+msgstr "Додај прилог:"
 
 #. type: Plain text
 #: src/en/reference/rest-api/knowledgebase.md:382
@@ -30858,7 +31039,7 @@ msgid ""
 "`POST`-Request with payload sent: `/api/v1/knowledge_bases/{ID of your KB}/"
 "answers/{ID of answer}/attachments`"
 msgstr ""
-"`POST` захтев са payloadom послат: `/api/v1/knowledge_bases/{ID of your KB}/"
+"`POST` захтев са садржајем послат: `/api/v1/knowledge_bases/{ID of your KB}/"
 "answers/{ID of answer}/attachments`"
 
 #. type: Fenced div block (details)
@@ -30876,7 +31057,7 @@ msgstr ""
 #. type: Plain text
 #: src/en/reference/rest-api/knowledgebase.md:390
 msgid "Delete attachment:"
-msgstr "Обриши привитак:"
+msgstr "Избриши прилог:"
 
 #. type: Plain text
 #: src/en/reference/rest-api/knowledgebase.md:392
@@ -30903,7 +31084,7 @@ msgstr ""
 #: src/en/reference/rest-api/link.md:1 src/en/reference/rest-api/link.md:6
 #, no-wrap
 msgid "Linking tickets"
-msgstr "Рад на тикетима"
+msgstr "Повезивање тикета"
 
 #. type: Title ##
 #: src/en/reference/rest-api/link.md:8
@@ -31118,7 +31299,8 @@ msgid ""
 "an additional `From`-header in your request. You can either\n"
 "provide the user ID or the user email address as value.\n"
 msgstr ""
-"Ако желите да поменете/прикључите друге кориснике, можете то учинити слањем\n"
+"Ако желите да поменете/претплатите друге кориснике, можете то учинити "
+"слањем\n"
 "додатног `From`-заглавља у захтеву. Можете\n"
 "навести ID корисника или адресу имејла корисника као вредност.\n"
 
@@ -31144,7 +31326,7 @@ msgstr ""
 #: src/en/reference/rest-api/notification.md:6
 #, no-wrap
 msgid "Online notification"
-msgstr "Online обавештење"
+msgstr "Онлајн обавештење"
 
 #. type: Fenced div block (info)
 #: src/en/reference/rest-api/notification.md:8
@@ -31264,7 +31446,7 @@ msgstr ""
 #: src/en/reference/rest-api/notification.md:77
 #, no-wrap
 msgid "Mark all as read"
-msgstr "Означи све као прочитано"
+msgstr "Обележи све као прочитано"
 
 #. type: Plain text
 #: src/en/reference/rest-api/notification.md:82
@@ -31287,7 +31469,7 @@ msgstr ""
 #: src/en/reference/rest-api/notification.md:89
 #, no-wrap
 msgid "Clear all"
-msgstr "Обриши све"
+msgstr "Уклони све"
 
 #. type: Plain text
 #: src/en/reference/rest-api/notification.md:94
@@ -31322,11 +31504,14 @@ msgid ""
 "\n"
 "If you want to hide fields, consider Zammad's core workflows instead!\n"
 msgstr ""
-"Подешавање објеката путем API-ја може изазвати озбиљне проблеме на вашој инстанци.\n"
-"Поступајте изузетно опрезно и проверите да не модификујете ниједно од Zammad-ових\n"
+"Подешавање објеката путем API-ја може изазвати озбиљне проблеме на вашој "
+"инстанци.\n"
+"Поступајте изузетно опрезно и проверите да не модификујете ниједно од Zammad-"
+"ових\n"
 "подразумеваних поља.\n"
 "\n"
-"Ако желите да сакријете поља, уместо тога искористите основне токове рада у Zammad-у!\n"
+"Ако желите да сакријете поља, уместо тога искористите радне токове у Zammad-"
+"у!\n"
 
 #. type: Plain text
 #: src/en/reference/rest-api/object.md:19
@@ -31507,7 +31692,7 @@ msgstr ""
 #: src/en/reference/rest-api/object.md:114
 #, no-wrap
 msgid "Select"
-msgstr "за одабир"
+msgstr "Поље за избор"
 
 #. type: Fenced div block (details|tabs key:regres)
 #: src/en/reference/rest-api/object.md:116
@@ -31570,10 +31755,10 @@ msgstr ""
 "- `email`\n"
 "- `tel`\n"
 "- `text`\n"
-"- `url` (не подржава линк предлошке)\n"
+"- `url` (не подржава шаблоне веза)\n"
 "\n"
 "Зависно од изабраног типа уноса, Zammad очекује различите формате\n"
-"података. На пример: емаил захтева да буде наведена адреса имејла.\n"
+"података. На пример: имејл захтева да буде наведена адреса имејла.\n"
 
 #. type: Fenced div block (details|tabs key:regres)
 #: src/en/reference/rest-api/object.md:133
@@ -31672,21 +31857,25 @@ msgid ""
 "\n"
 msgstr ""
 "\n"
-"=== Тикета\n"
+"=== Тикет\n"
 "\n"
-"<<< @/fixtures/rest-api/object_manager_attributes/post-screens-ticket-req.json\n"
+"<<< @/fixtures/rest-api/object_manager_attributes/post-screens-ticket-"
+"req.json\n"
 "\n"
 "=== Корисник\n"
 "\n"
-"<<< @/fixtures/rest-api/object_manager_attributes/post-screens-user-req.json\n"
+"<<< @/fixtures/rest-api/object_manager_attributes/post-screens-user-"
+"req.json\n"
 "\n"
 "=== Организација\n"
 "\n"
-"<<< @/fixtures/rest-api/object_manager_attributes/post-screens-organization-req.json\n"
+"<<< @/fixtures/rest-api/object_manager_attributes/post-screens-organization-"
+"req.json\n"
 "\n"
 "=== Група\n"
 "\n"
-"<<< @/fixtures/rest-api/object_manager_attributes/post-screens-group-req.json\n"
+"<<< @/fixtures/rest-api/object_manager_attributes/post-screens-group-"
+"req.json\n"
 "\n"
 
 #. type: Plain text
@@ -31695,8 +31884,8 @@ msgid ""
 "Except on the request method, payloads or updating and creating objects are "
 "identical. For full payload samples thus scroll up to `create_object`."
 msgstr ""
-"Осим у методама захтева, payloadi за ажурирање и креирање објеката су "
-"идентични. За потпуне примере payloada пређите на `create_object`."
+"Осим у методама захтева, payload-и за ажурирање и креирање објеката су "
+"идентични. За потпуне примере payload-а пређите на `create_object`."
 
 #. type: Plain text
 #: src/en/reference/rest-api/object.md:223
@@ -31962,11 +32151,13 @@ msgstr ""
 "\n"
 "Имајте на уму да уклањање организација не може бити поништено.\n"
 "\n"
-"Уклањање организација са референцама нпр. у токовима активности или корисницима\n"
+"Уклањање организација са референцама нпр. у токовима активности или "
+"корисницима\n"
 "није могуће путем API-ја - то ће бити означено са\n"
-"`\"error\": \"Nije moguće obrisati, objekat ima reference.\"`. Ово _није_ грешка.\n"
+"`\"error\": \"Can't delete, object has references.\"`. Ово _није_ грешка.\n"
 "\n"
-"Уместо тога размислите о коришћењу Zammad-ове функције за заштиту података путем UI-а за\n"
+"Уместо тога размислите о коришћењу Zammad-ове функције за заштиту података "
+"путем UI-а за\n"
 "више контроле.\n"
 
 #. type: Fenced div block (details)
@@ -32120,12 +32311,13 @@ msgstr ""
 "\n"
 "Имајте на уму да уклањање приоритета не може бити поништено.\n"
 "\n"
-"Уклањање приоритета карата са референцама у тикетима није могуће\n"
+"Уклањање приоритета тикета са референцама у тикетима није могуће\n"
 "путем API-ја - то ће бити означено са\n"
-"`\"error\": \"Nije moguće obrisati, objekat ima reference.\"`. Ово _није_ грешка.\n"
+"`\"error\": \"Can't delete, object has references.\"`. Ово _није_ грешка.\n"
 "\n"
-"Размислите о подешавању тог приоритета на `active: false` или о промени свих\n"
-"карата са приоритетом који се уклања на други приоритет.\n"
+"Размислите о подешавању тог приоритета на `active: false` или о промени "
+"свих\n"
+"тикета са приоритетом који се уклања на други приоритет.\n"
 
 #. type: Fenced div block (details)
 #: src/en/reference/rest-api/priorities.md:95
@@ -32148,7 +32340,7 @@ msgstr ""
 #: src/en/reference/rest-api/report-profile.md:6
 #, no-wrap
 msgid "Report profile"
-msgstr "Кориснички профил"
+msgstr "Профил извештаја"
 
 #. type: Fenced div block (info)
 #: src/en/reference/rest-api/report-profile.md:8
@@ -32574,7 +32766,7 @@ msgstr ""
 #: src/en/reference/rest-api/time-accounting.md:76
 #, no-wrap
 msgid "Remove"
-msgstr "Обриши"
+msgstr "Уклони"
 
 #. type: Plain text
 #: src/en/reference/rest-api/shared-draft.md:67
@@ -32751,7 +32943,7 @@ msgstr ""
 #: src/en/reference/rest-api/states.md:1 src/en/reference/rest-api/states.md:6
 #, no-wrap
 msgid "States"
-msgstr "Статуси"
+msgstr "Стања"
 
 #. type: Fenced div block (warning)
 #: src/en/reference/rest-api/states.md:8
@@ -32761,9 +32953,10 @@ msgid ""
 "recommended! You can do this in Zammad's UI. To do so, go to the\n"
 "admin interface to _System > Objects > Ticket_.\n"
 msgstr ""
-"Креирање, мењање или брисање статуса путем доњих ендпоинта није\n"
-"препоручено! Ово можете урадити у Zammad UI-ју. Да бисте то учинили, идите на\n"
-"админ интерфејс и одаберите _System > Objects > Ticket_.\n"
+"Креирање, мењање или брисање стања путем доњих ендпоинта није\n"
+"препоручено! Ово можете урадити у Zammad UI-ју. Да бисте то учинили, идите "
+"на\n"
+"админ интерфејс и одаберите _Систем > Објекти > Тикет_.\n"
 
 #. type: Plain text
 #: src/en/reference/rest-api/states.md:20
@@ -32815,7 +33008,7 @@ msgid ""
 "[Rails console](/en/reference/rails-commands).\n"
 msgstr ""
 "Доњи payload користи `state_type_id` који је специфичан инстанци\n"
-"скуп ID-јева. Типови статуса указују на начин рада статуса.\n"
+"скуп ID-јева. Типови стања указују на начин рада стања.\n"
 "\n"
 "С обзиром да не постоји путања за њихово преузимање, користите\n"
 "[Rails конзолу](/sr/reference/rails-commands).\n"
@@ -32924,7 +33117,7 @@ msgstr ""
 #: src/en/reference/rest-api/tags.md:8
 #, no-wrap
 msgid "Ticket scope"
-msgstr "Стање тикета"
+msgstr "Опсег тикета"
 
 #. type: Plain text
 #: src/en/reference/rest-api/tags.md:13 src/en/reference/rest-api/tags.md:25
@@ -33198,7 +33391,7 @@ msgid ""
 "after at least 30 seconds."
 msgstr ""
 "Коришћење `GET` би било неисправно јер позив такође може креирати податке. "
-"Ако желите да сажетак постоји, позовите ендпоинт; ако још није спреман, "
+"Ако желите да сажетак постоји, позовите крајњу тачку; ако још није спреман, "
 "покушајте поново након најмање 30 секунди."
 
 #. type: Plain text
@@ -33227,7 +33420,7 @@ msgid ""
 "Sample response for an existing summary (e.g. for the same ticket like above "
 "after waiting until creation has finished):"
 msgstr ""
-"Пример одговора за постојећи сажетак (нпр. за исту тикет као изнад након "
+"Пример одговора за постојећи сажетак (нпр. за исти тикет као изнад након "
 "чекања да се креирање заврши):"
 
 #. type: Fenced div block (details)
@@ -33250,9 +33443,9 @@ msgid ""
 "using is an **agent**. Because of this tickets may or may not be\n"
 "available.\n"
 msgstr ""
-"Ендпоинти за тикета зависе од дозвола групе и тога да ли је корисник који\n"
-"е користите **оператер**. Због тога тикета могу или не морати бити\n"
-"доступне.\n"
+"Ендпоинти за тикете зависе од дозвола групе и тога да ли је корисник кога\n"
+"користите **оператер**. Због тога тикети могу, али не морају бити\n"
+"доступни.\n"
 
 #. type: Fenced div block (tip)
 #: src/en/reference/rest-api/ticket.md:14
@@ -33446,7 +33639,7 @@ msgid ""
 "does not affect any existing ones.\n"
 msgstr ""
 "Горњи пример даје чланак. Овај чланак је _нови чланак_ и\n"
-"дне не утиче на постојеће.\n"
+"не утиче на постојеће.\n"
 
 #. type: Fenced div block (details|tabs key:reqres)
 #: src/en/reference/rest-api/ticket.md:115
@@ -33473,9 +33666,9 @@ msgid ""
 "Attachment payloads are identical to the `POST` method, just use `PUT`\n"
 "instead.\n"
 msgstr ""
-"**Додавање привитака**\n"
+"**Додавање прилога**\n"
 "\n"
-"Оквири података за привитке су идентични `POST` методи, само користите `PUT`\n"
+"Оквири података за прилоге су идентични `POST` методи, само користите `PUT`\n"
 "уместо ње.\n"
 
 #. type: Plain text
@@ -33501,8 +33694,8 @@ msgstr ""
 "\n"
 "**Ово је трајно уклањање**:\n"
 "\n"
-"Имајте на уму да се укидање карата не може поништити. Сви подаци (нпр.\n"
-"чланци и привици) биће изгубљени.\n"
+"Имајте на уму да се брисање тикета не може поништити. Сви подаци (нпр.\n"
+"чланци и прилози) биће изгубљени.\n"
 
 #. type: Fenced div block (details)
 #: src/en/reference/rest-api/ticket.md:156
@@ -33841,11 +34034,11 @@ msgstr ""
 "\n"
 "=== Захтев\n"
 "\n"
-"<<< @/fixtures/rest-api/users/put-id-req.json\n"
+"<<< @/fixtures/rest-api/triggers/put-id-req.json\n"
 "\n"
 "=== Одговор\n"
 "\n"
-"<<< @/fixtures/rest-api/users/put-id-res.json\n"
+"<<< @/fixtures/rest-api/triggers/put-id-res.json\n"
 "\n"
 
 #. type: Fenced div block (danger)
@@ -33874,7 +34067,7 @@ msgid ""
 "\n"
 msgstr ""
 "\n"
-"<<< @/fixtures/rest-api/users/delete-id-res.json\n"
+"<<< @/fixtures/rest-api/triggers/delete-id-res.json\n"
 "\n"
 
 #. type: Title #
@@ -33984,7 +34177,7 @@ msgstr ""
 #: src/en/reference/rest-api/user.md:14
 #, no-wrap
 msgid "Me - current user"
-msgstr "Актуелно издање"
+msgstr "Ја - тренутни корисник"
 
 #. type: Plain text
 #: src/en/reference/rest-api/user.md:17
@@ -34090,14 +34283,18 @@ msgid ""
 msgstr ""
 "**Ово зависи од дозвола**\n"
 "\n"
-"Оператери не могу да постављају корисничке лозинке, улоге или групне дозволе. Уместо тога\n"
-"Zammad ће применити подразумевану улогу при регистрацији. Проверите Zammad-ов администраторски интерфејс\n"
-"под _Управљање > Улоге_ и погледајте која је одабрана као **Подразумевана при регистрацији**.\n"
+"Оператери не могу да постављају корисничке лозинке, улоге или групне "
+"дозволе. Уместо тога\n"
+"Zammad ће применити подразумевану улогу при регистрацији. Проверите Zammad-"
+"ов администраторски интерфејс\n"
+"под _Управљање > Улоге_ и погледајте која је одабрана као **Подразумевано "
+"приликом регистрације**.\n"
 "\n"
 "Технички, креирање корисника без аутентификације је могуће ако успете\n"
-"да обезбедите неопходан CSRF токен (изван опсега ове\n"
+"да обезбедите неопходан CSRF кључ (изван опсега ове\n"
 "документације). Ако то не желите, размотрите\n"
-"искључивање регистрације корисника под _Подешавања > Безбедност > Основно_ постављањем\n"
+"искључивање регистрације корисника под _Подешавања > Безбедност > Основно_ "
+"постављањем\n"
 "**Нови кориснички налози** на не.\n"
 
 #. type: Fenced div block (tip)
@@ -34158,16 +34355,21 @@ msgid ""
 msgstr ""
 "**Ово зависи од дозвола**\n"
 "\n"
-"Оператери не могу да постављају корисничке лозинке, улоге или групне дозволе. Уместо тога\n"
-"Zammad ће применити подразумевану улогу при регистрацији. Проверите Zammad-ов администраторски интерфејс\n"
-"под _Управљање > Улоге_ и погледајте која је одабрана као **Подразумевана при регистрацији**.\n"
+"Оператери не могу да постављају корисничке лозинке, улоге или групне "
+"дозволе. Уместо тога\n"
+"Zammad ће применити подразумевану улогу при регистрацији. Проверите Zammad-"
+"ов администраторски интерфејс\n"
+"под _Управљање > Улоге_ и погледајте која је одабрана као **Подразумевано "
+"приликом регистрације**.\n"
 "\n"
-"Zammad укања `group_ids` и `roles` из захтева оператера пре него што\n"
-"било шта сними, а затим одговара са `200 OK` баш као и кад је освежавање успешно.\n"
+"Zammad уклања `group_ids` и `roles` из захтева оператера пре него што\n"
+"било шта сними, а затим одговара са `200 Ok` баш као и кад је освежавање "
+"успешно.\n"
 "Освежите унос да бисте проверили да ли је промена заиста снимљена.\n"
 "\n"
 "Оператери могу мењати само уносе са улогом клијента. Слање захтева за\n"
-"унос са улогом оператора ће бити одбијен са `403 Not authorized` и неће ништа изменити.\n"
+"унос са улогом оператера ће бити одбијено са `403 Not authorized` и неће "
+"ништа изменити.\n"
 
 #. type: Fenced div block (details|tabs key:reqres)
 #: src/en/reference/rest-api/user.md:116
@@ -34265,7 +34467,9 @@ msgstr ""
 #: src/en/reference/rest-api/user.md:166
 #, no-wrap
 msgid "Via user endpoint <Badge type=\"danger\" text=\"not recommended\" />"
-msgstr "Одељак са значком <Badge type=\"warning\" text=\"прилагођен текст\" />"
+msgstr ""
+"Преко корисничке крајње тачке <Badge type=\"danger\" text=\"не препоручује "
+"се\" />"
 
 #. type: Plain text
 #: src/en/reference/rest-api/user.md:169
@@ -34333,7 +34537,7 @@ msgid ""
 "\n"
 msgstr ""
 "\n"
-"<<< @/fixtures/rest-api/roles/get-res.json\n"
+"<<< @/fixtures/rest-api/webhooks/get-res.json\n"
 "\n"
 
 #. type: Fenced div block (info)
@@ -34362,7 +34566,7 @@ msgid ""
 "\n"
 msgstr ""
 "\n"
-"<<< @/fixtures/rest-api/roles/get-id-res.json\n"
+"<<< @/fixtures/rest-api/webhooks/get-id-res.json\n"
 "\n"
 
 #. type: Plain text
@@ -34528,10 +34732,10 @@ msgid ""
 "during the build of the package or image with [syft](https://github.com/"
 "anchore/syft){target=_blank}."
 msgstr ""
-"Од верзије Zammad 7.4, сваки DEB/RPM пакет и сваки Docker контејнер садржи "
-"SBOM у формату CycloneDX на путањи `/opt/zammad/sbom.cdx.json`. Генерише се "
-"током изградње пакета или контејнера помоћу алата [syft](https://github.com/"
-"anchore/syft){target=_blank}."
+"Од верзије Zammad 7.4, сваки DEB/RPM пакет и сваки Docker имиџ садржи SBOM у "
+"формату CycloneDX на путањи `/opt/zammad/sbom.cdx.json`. Генерише се током "
+"изградње пакета или имиџа помоћу алата [syft](https://github.com/anchore/"
+"syft){target=_blank}."
 
 #. type: Title ##
 #: src/en/reference/software-bill-of-materials.md:18
@@ -34546,7 +34750,7 @@ msgid ""
 "image itself."
 msgstr ""
 "Zammad-ов SBOM обухвата софтвер који се испоручује унутар самог пакета или "
-"контејнера."
+"имиџа."
 
 #. type: Plain text
 #: src/en/reference/software-bill-of-materials.md:25
@@ -34568,9 +34772,9 @@ msgid ""
 "packages of the image, e.g. the bundled nginx.  Node.js, npm and pnpm are "
 "not listed there, because the image does not contain them."
 msgstr ""
-"SBOM Docker контејнера обухвата исте компоненте и додатно Debian пакете "
-"контејнера, нпр. уграђени nginx.  Node.js, npm и pnpm ту нису наведени јер "
-"их контејнер не садржи."
+"SBOM Docker имиџа обухвата исте компоненте и додатно Debian пакете имиџа, "
+"нпр. уграђени nginx.  Node.js, npm и pnpm ту нису наведени јер их имиџ не "
+"садржи."
 
 #. type: Plain text
 #: src/en/reference/software-bill-of-materials.md:30
@@ -34583,8 +34787,8 @@ msgid ""
 "Source installations. No package or image build takes place, so no SBOM is "
 "provided for them."
 msgstr ""
-"Инсталације из изворног кода. Не врши се компилација пакета нити контејнера, "
-"па се за њих SBOM не обезбеђује."
+"Инсталације из изворног кода. Не врши се изградња пакета нити имиџа, па се "
+"за њих SBOM не обезбеђује."
 
 #. type: Bullet: '- '
 #: src/en/reference/software-bill-of-materials.md:36
@@ -34594,8 +34798,8 @@ msgid ""
 "Docker Compose stack and the Helm chart."
 msgstr ""
 "Сервиси који раде уз Zammad: PostgreSQL, Redis, Elasticsearch, Memcached, "
-"веб сервер инсталације пакета, као и контејнери трећих лица из Docker "
-"Compose stack-а и Helm chart-а."
+"веб сервер инсталације пакета, као и имиџи трећих лица из Docker Compose "
+"стека и Helm chart-а."
 
 #. type: Bullet: '- '
 #: src/en/reference/software-bill-of-materials.md:36
@@ -34605,8 +34809,8 @@ msgid ""
 "gems."
 msgstr ""
 "Додатни пакети које накнадно инсталирате преко интерфејса администратора. "
-"Docker контејнери са додатним уграђеним пакетима у `packages/install` ипак "
-"садрже њихове gem-ове."
+"Docker имиџи са додатним уграђеним пакетима у `packages/install` ипак садрже "
+"њихове gem-ове."
 
 #. type: Title ##
 #: src/en/reference/software-bill-of-materials.md:37
@@ -34631,8 +34835,9 @@ msgid ""
 ": Create a container from the image without starting it, copy the file out and\n"
 "  remove the container again:\n"
 msgstr ""
-"Docker контејнер\n"
-": Креирајте контејнер без његовог покретања, ископирајте датотеку и\n"
+"Docker имиџ\n"
+": Креирајте контејнер од имиџа без његовог покретања, ископирајте датотеку "
+"и\n"
 "  затим поново уклоните контејнер:\n"
 
 #. type: Fenced code block (sh)
@@ -34708,10 +34913,10 @@ msgid ""
 msgstr ""
 "За SBOM не постоји засебан потпис нити контролни збир. Његово порекло је "
 "покривено каналом испоруке: DEB и RPM пакети стижу из потписаног "
-"репозиторија пакета, а Docker контејнери се могу фиксирати помоћу свог "
-"digest-а. Digest идентификује тачан садржај контејнера, али не потврђује ко "
-"га је објавио. Користите digest добијен из поузданог извора, јер само "
-"фиксирање није доказ порекла."
+"репозиторија пакета, а Docker имиџи се могу фиксирати помоћу свог digest-а. "
+"Digest идентификује тачан садржај имиџа, али не потврђује ко га је објавио. "
+"Користите digest добијен из поузданог извора, јер само фиксирање није доказ "
+"порекла."
 
 #. type: Title #
 #: src/en/tutorials/backup-restore-docker.md:1
@@ -34742,11 +34947,11 @@ msgid ""
 "Zammad is not activated."
 msgstr ""
 "Ако сте упознати са процедурама израде и враћања резервних копија заснованих "
-"на volume-има у Docker-у, и можда већ користите другачији метод или алат, "
+"на волуменима у Docker-у, и можда већ користите другачији метод или алат, "
 "можете да га и даље користите. Резервна копија обично значи заустављање "
-"stack-а да би се обезбедило да се све датотеке из радне меморије запишу на "
-"диск, затим израду резервне копије садржаја volume-а и потом поновно "
-"покретање stack-а. Када користите такав метод, можете размотрити употребу "
+"стека да би се обезбедило да се све датотеке из радне меморије запишу на "
+"диск, затим израду резервне копије садржаја волумена и потом поновно "
+"покретање стека. Када користите такав метод, можете размотрити употребу "
 "[сценарија disable-backup-service](/sr/reference/docker-compose-scenarios) "
 "како се уграђени механизам Zammad-а за резервне копије и враћање не би "
 "активирао."
@@ -34758,7 +34963,7 @@ msgid ""
 "Zammad's Docker Compose stack."
 msgstr ""
 "Остатак ове стране описује уграђени механизам за резервне копије и враћање у "
-"Zammad-овом Docker Compose stack-у."
+"Zammad-овом Docker Compose стеку."
 
 #. type: Plain text
 #: src/en/tutorials/backup-restore-docker.md:21
@@ -34771,7 +34976,7 @@ msgstr ""
 "Ако сте упознати са Docker-ом, одељци испод садрже информације које ће вам "
 "бити потребне. Страна [Рад са Docker датотекама](/sr/tutorials/docker-file-"
 "handling) покрива неке примере о томе како да рукујете датотекама резервних "
-"копија и да их копирате у Docker volume ради враћања."
+"копија и да их копирате у Docker волумен ради враћања."
 
 #. type: Title ##
 #: src/en/tutorials/backup-restore-docker.md:22
@@ -34788,7 +34993,7 @@ msgid ""
 "below, depending on your deployment method."
 msgstr ""
 "Подразумевано, резервна копија се прави у 3 часа сваке ноћи. Резервна копија "
-"се чува у volume-у контејнера **zammad-backup** под `/var/tmp/zammad`. Да "
+"се чува у волумену контејнера **zammad-backup** под `/var/tmp/zammad`. Да "
 "бисте једнократно ручно покренули израду резервне копије, употребите једну "
 "од команди испод, у зависности од вашег метода постављања."
 
@@ -34828,12 +35033,12 @@ msgstr "Враћање резервне копије"
 #: src/en/tutorials/backup-restore-docker.md:59
 msgid "Start the new stack at least once so a Zammad database is available."
 msgstr ""
-"Покрените нови stack најмање једном да би Zammad база података била доступна."
+"Покрените нови стек најмање једном да би Zammad база података била доступна."
 
 #. type: Bullet: '2. '
 #: src/en/tutorials/backup-restore-docker.md:59
 msgid "Stop the stack."
-msgstr "Зауставите stack."
+msgstr "Зауставите стек."
 
 #. type: Bullet: '3. '
 #: src/en/tutorials/backup-restore-docker.md:59
@@ -34843,9 +35048,9 @@ msgid ""
 "` inside the volume. The restore process only adds/overwrites files there, "
 "no cleanup will take place."
 msgstr ""
-"У случају да враћате резервну копију у производни stack са укљученим "
+"У случају да враћате резервну копију у производни стек са укљученим "
 "складиштењем на систему датотека, требало би да очистите садржај "
-"директоријума `/opt/zammad/storage/` унутар volume-а. Процес враћања само "
+"директоријума `/opt/zammad/storage/` унутар волумена. Процес враћања само "
 "додаје/пребрисује датотеке тамо, чишћење се не врши."
 
 #. type: Bullet: '4. '
@@ -34859,7 +35064,7 @@ msgid ""
 "they link to an unknown location for the restore process."
 msgstr ""
 "Копирајте или преместите датотеке резервне копије у `/var/tmp/zammad/restore/"
-"` унутар volume-а контејнера **zammad-backup**. Имајте на уму да процес "
+"` унутар волумена контејнера **zammad-backup**. Имајте на уму да процес "
 "враћања увек користи најновију резервну копију према временској ознаци у "
 "називу датотеке. Овај уграђени метод резервних копија подржава само резервне "
 "копије из инсталација путем пакета и Docker-а. Не прилажите "
@@ -34875,7 +35080,7 @@ msgid ""
 "other containers wait for the restore to finish before they resume their "
 "normal operations."
 msgstr ""
-"Покрените stack. Процес враћања се покреће у сервису `zammad-backup` ако се "
+"Покрените стек. Процес враћања се покреће у сервису `zammad-backup` ако се "
 "открије директоријум `restore` и ако су датотеке резервне копије на месту. "
 "Као део овог процеса, Rails кеш ће бити очишћен. Сви остали контејнери "
 "чекају да се враћање заврши пре него што наставе са својим уобичајеним радом."
@@ -35322,7 +35527,7 @@ msgid ""
 msgstr ""
 "Ако враћате податке у продукционо окружење са активираним складиштењем у "
 "систему датотека, требало би да испразните садржај директоријума `/opt/"
-"zammad/storage/` унутар volume-а. Процес враћања тамо само додаје/преписује "
+"zammad/storage/` унутар волумена. Процес враћања тамо само додаје/преписује "
 "датотеке, чишћење се неће обавити."
 
 #. type: Title ###
@@ -35926,7 +36131,7 @@ msgstr "Миграција на Zammad"
 #: src/en/tutorials/connect-config-elasticsearch.md:37
 #, no-wrap
 msgid "Add it via Rails console"
-msgstr "Rails команде"
+msgstr "Додавање преко Rails конзоле"
 
 #. type: Plain text
 #: src/en/tutorials/connect-config-elasticsearch.md:41
@@ -36476,7 +36681,7 @@ msgid ""
 "Compose stack)"
 msgstr ""
 "**Forward Port**: порт вашег Zammad-а (подразумевано `8080` у Docker Compose "
-"stack-у)"
+"стеку)"
 
 #. type: Plain text
 #: src/en/tutorials/custom-kb-url.md:31
@@ -36596,13 +36801,13 @@ msgid ""
 "`restore` directory in the Docker volume, you can find some examples below."
 msgstr ""
 "Ако нисте сигурни како да обрадите датотеке за backup и како да креирате "
-"`restore` директоријум у Docker volume-у, испод можете наћи неколико примера."
+"`restore` директоријум у Docker волумену, испод можете наћи неколико примера."
 
 #. type: Title ##
 #: src/en/tutorials/docker-file-handling.md:11
 #, no-wrap
 msgid "Restore inside the same stack"
-msgstr "Враћање унутар истог stack-а"
+msgstr "Враћање унутар истог стека"
 
 #. type: Plain text
 #: src/en/tutorials/docker-file-handling.md:14
@@ -36618,7 +36823,7 @@ msgid ""
 "the **zammad-backup** container and copies _all_ .gz files from the backup "
 "directory into the restore directory:"
 msgstr ""
-"Ако желите да вратите backup из истог stack-а, потребно је само да креирате "
+"Ако желите да вратите backup из истог стека, потребно је само да креирате "
 "директоријум и копирате/померите датотеке у њега. Следећи пример покреће "
 "**zammad-backup** контејнер и копира _све_ .gz датотеке из backup "
 "директоријума у restore директоријум:"
@@ -36633,7 +36838,7 @@ msgstr "docker compose run --rm zammad-backup bash -c \"mkdir /var/tmp/zammad/re
 #: src/en/tutorials/docker-file-handling.md:24
 #: src/en/tutorials/docker-file-handling.md:47
 msgid "Now start the stack to execute the restore process."
-msgstr "Сада покрените stack да изврши процес враћања."
+msgstr "Сада покрените стек да изврши процес враћања."
 
 #. type: Title ##
 #: src/en/tutorials/docker-file-handling.md:25
@@ -36723,7 +36928,7 @@ msgid ""
 msgstr ""
 "Наш пример користи алат [filebrowser](https://filebrowser.org/), али би "
 "требао да ради и било који сличан алат. Ако желите трајно да користите такав "
-"алат, обезбедите додатне volume-е за перзистентност (нпр. за њихову базу "
+"алат, обезбедите додатне волумене за перзистентност (нпр. за њихову базу "
 "података)."
 
 #. type: Fenced div block (info)
@@ -36737,9 +36942,12 @@ msgid ""
 "\n"
 msgstr ""
 "\n"
-"Кораци испод покривају процес враћања путем отпремања датотека. Да бисте на исти начин добили своје backup датотеке из другог\n"
-"stack-а, можете пратити кораке 1-4 испод и само мапирати **zammad-backup** volume вашег _старог_ stack-а. Затим можете\n"
-"преузети датотеке, зауставити и уклонити filebrowser контејнер и поново га покренути, пратећи кораке испод.\n"
+"Кораци испод покривају процес враћања путем отпремања датотека. Да бисте на "
+"исти начин добили своје backup датотеке из другог\n"
+"стека, можете пратити кораке 1-4 испод и само мапирати **zammad-backup** "
+"волумен вашег _старог_ стека. Затим можете\n"
+"преузети датотеке, зауставити и уклонити filebrowser контејнер и поново га "
+"покренути, пратећи кораке испод.\n"
 "\n"
 
 #. type: Bullet: '1. '
@@ -36767,9 +36975,11 @@ msgid ""
 "   `zammad-docker-compose_zammad-backup` for a stack deployed from the cloned repository. `--pull always` gets you\n"
 "   a current image, see step 3.\n"
 msgstr ""
-"   Volume је назван по Compose пројекту вашег stack-а, након чега следи `_zammad-backup`, нпр.\n"
-"   `zammad-docker-compose_zammad-backup` за stack покренут из клонираног репозиторија. `--pull always` вам обезбеђује\n"
-"   актуелну верзију, погледајте корак 3.\n"
+"   Волумен је назван по Compose пројекту вашег стека, након чега следи "
+"`_zammad-backup`, нпр.\n"
+"   `zammad-docker-compose_zammad-backup` за стек покренут из клонираног "
+"репозиторија. `--pull always` вам обезбеђује\n"
+"   актуелни имиџ, погледајте корак 3.\n"
 
 #. type: Plain text
 #: src/en/tutorials/docker-file-handling.md:79
@@ -36783,8 +36993,8 @@ msgid ""
 "Image: `filebrowser/filebrowser`. Pull the image before deploying it, so an "
 "older cached image isn't reused."
 msgstr ""
-"Контејнер: `filebrowser/filebrowser`. Преузмите контејнер пре покретања, "
-"како се не би поново користила старија кеширана верзија."
+"Имиџ: `filebrowser/filebrowser`. Преузмите имиџ пре покретања, како се не би "
+"поново користио старији кеширани имиџ."
 
 #. type: Bullet: '   - '
 #: src/en/tutorials/docker-file-handling.md:86
@@ -36799,9 +37009,9 @@ msgid ""
 "`zammad-backup` container, not just any volume whose name contains `zammad-"
 "backup`."
 msgstr ""
-"Volume: мапирајте `zammad-backup` volume циљног stack-а на `/srv` у "
-"контејнеру. То је volume монтиран на `/var/tmp/zammad` у `zammad-backup` "
-"контејнеру тог stack-а, а не било који volume чији назив садржи `zammad-"
+"Волумен: мапирајте `zammad-backup` волумен циљног стека на `/srv` у "
+"контејнеру. То је волумен монтиран на `/var/tmp/zammad` у `zammad-backup` "
+"контејнеру тог стека, а не било који волумен чији назив садржи `zammad-"
 "backup`."
 
 #. type: Bullet: '   - '
@@ -36847,13 +37057,18 @@ msgid ""
 "   Run the command in a one-off container instead. From the Docker Compose CLI, in the stack's repository folder,\n"
 "   with the project name from the volume in step 1:\n"
 msgstr ""
-"   У графичком Docker интерфејсу уместо тога тамо отворите дневник filebrowser контејнера.\n"
+"   У графичком Docker интерфејсу уместо тога тамо отворите дневник "
+"filebrowser контејнера.\n"
 "4. Сада би требало да видите бар 2 .gz датотеке са временском ознаком.\n"
-"5. Backup датотеке записује root корисник сервиса `zammad-backup`, тако да filebrowser још не може да креира\n"
-"   фолдере у volume-у. Доделите право уписа у корен volume-а кориснику под којим ради filebrowser (ID корисника\n"
-"   `1000`). Док припремате враћање, stack је заустављен, па се у његове контејнере не може ући из конзоле.\n"
-"   Уместо тога покрените команду у једнократном контејнеру. Из Docker Compose CLI-ја, у фолдеру репозиторијума\n"
-"   stack-а, са називом пројекта из volume-а у кораку 1:\n"
+"5. Backup датотеке записује root корисник сервиса `zammad-backup`, тако да "
+"filebrowser још не може да креира\n"
+"   фолдере у волумену. Доделите право уписа у корен волумена кориснику под "
+"којим ради filebrowser (ID корисника\n"
+"   `1000`). Док припремате враћање, стек је заустављен, па се у његове "
+"контејнере не може ући из конзоле.\n"
+"   Уместо тога покрените команду у једнократном контејнеру. Из Docker "
+"Compose CLI-ја, у фолдеру репозиторијума\n"
+"   стека, са називом пројекта из волумена у кораку 1:\n"
 
 #. type: Fenced code block (sh)
 #: src/en/tutorials/docker-file-handling.md:103
@@ -36870,9 +37085,12 @@ msgid ""
 "   and map the target stack's `zammad-backup` volume to `/var/tmp/zammad` as the volume bullet in step 1\n"
 "   describes. Remove the container afterwards.\n"
 msgstr ""
-"   `--no-deps` држи зависне сервисе заустављеним. У графичком Docker интерфејсу покрените привремени\n"
-"   контејнер који ради као root, нпр. `alpine` са командом `chown 1000:1000 /var/tmp/zammad`,\n"
-"   и мапирајте `zammad-backup` volume циљног stack-а на `/var/tmp/zammad`, као што описује ставка о volume-у\n"
+"   `--no-deps` држи зависне сервисе заустављеним. У графичком Docker "
+"интерфејсу покрените привремени\n"
+"   контејнер од имиџа који ради као root, нпр. `alpine` са командом `chown "
+"1000:1000 /var/tmp/zammad`,\n"
+"   и мапирајте `zammad-backup` волумен циљног стека на `/var/tmp/zammad`, "
+"као што описује ставка о волумену\n"
 "   у кораку 1. Након тога уклоните контејнер.\n"
 
 #. type: Plain text
@@ -36883,9 +37101,12 @@ msgid ""
 "   the `chown`, from a throwaway container whose image provides `setfacl`. Don't make the backup files themselves\n"
 "   world-writable. Only their folder needs write access.\n"
 msgstr ""
-"   Ако желите да задржите тренутног власника директоријума, уместо `chown` користите\n"
-"   `setfacl -m u:1000:rwx /var/tmp/zammad`, из привременог контејнера који садржи `setfacl`. Немојте саме\n"
-"   backup датотеке учинити уписивим за све. Право уписа потребно је само њиховом директоријуму.\n"
+"   Ако желите да задржите тренутног власника директоријума, уместо `chown` "
+"користите\n"
+"   `setfacl -m u:1000:rwx /var/tmp/zammad`, из привременог контејнера чији "
+"имиџ садржи `setfacl`. Немојте саме\n"
+"   backup датотеке учинити уписивим за све. Право уписа потребно је само "
+"њиховом директоријуму.\n"
 
 #. type: Bullet: '6. '
 #: src/en/tutorials/docker-file-handling.md:119
@@ -36913,7 +37134,7 @@ msgid ""
 "Now start the stack to execute the restore process. After that, you can "
 "safely delete the renamed folder and stop the filebrowser."
 msgstr ""
-"Сада покрените stack да изврши процес враћања. Након тога, можете безбедно "
+"Сада покрените стек да изврши процес враћања. Након тога, можете безбедно "
 "обрисати преименовани директоријум и зауставити filebrowser."
 
 #. type: Title #
@@ -37429,7 +37650,7 @@ msgstr "Водичи"
 #: src/en/tutorials/install-elasticsearch.md:6
 #, no-wrap
 msgid "Install Elasticsearch 9"
-msgstr "Elasticsearch инсталација"
+msgstr "Инсталација Elasticsearch-а 9"
 
 #. type: Plain text
 #: src/en/tutorials/install-elasticsearch.md:14
@@ -37453,7 +37674,7 @@ msgstr ""
 #: src/en/tutorials/install-elasticsearch.md:17
 #, no-wrap
 msgid "Add repository key"
-msgstr "Додајте Zammad репозиториј"
+msgstr "Додајте кључ репозиторија"
 
 #. type: Fenced div block (tabs key:distros)
 #: src/en/tutorials/install-elasticsearch.md:19
@@ -37507,7 +37728,7 @@ msgstr ""
 #: src/en/tutorials/install-elasticsearch.md:43
 #, no-wrap
 msgid "Add repository"
-msgstr "Додајте Zammad репозиториј"
+msgstr "Додајте репозиториј"
 
 #. type: Fenced div block (tabs key:distros)
 #: src/en/tutorials/install-elasticsearch.md:45
@@ -37589,35 +37810,7 @@ msgstr ""
 
 #. type: Fenced div block (tabs key:distros)
 #: src/en/tutorials/install-elasticsearch.md:86
-#, fuzzy, no-wrap
-#| msgid ""
-#| "\n"
-#| "=== Ubuntu/Debian\n"
-#| "\n"
-#| "``` sh\n"
-#| "sudo apt update && sudo apt install elasticsearch\n"
-#| "```\n"
-#| "\n"
-#| "=== OpenSUSE/SLES\n"
-#| "\n"
-#| "```sh\n"
-#| "sudo zypper modifyrepo --enable elasticsearch && sudo zypper install elasticsearch\n"
-#| "```\n"
-#| "\n"
-#| "=== CentOS/RHEL\n"
-#| "\n"
-#| "RHEL 7 or earlier:\n"
-#| "\n"
-#| "```sh\n"
-#| "sudo yum install --enablerepo=elasticsearch elasticsearch\n"
-#| "```\n"
-#| "\n"
-#| "CentOS and RHEL 8 and later:\n"
-#| "\n"
-#| "```sh\n"
-#| "sudo dnf install --enablerepo=elasticsearch elasticsearch\n"
-#| "```\n"
-#| "\n"
+#, no-wrap
 msgid ""
 "\n"
 "=== Ubuntu/Debian\n"
@@ -37649,18 +37842,11 @@ msgstr ""
 "=== OpenSUSE/SLES\n"
 "\n"
 "```sh\n"
-"sudo zypper modifyrepo --enable elasticsearch && sudo zypper install elasticsearch\n"
+"sudo zypper modifyrepo --enable elasticsearch && sudo zypper install "
+"elasticsearch\n"
 "```\n"
 "\n"
 "=== CentOS/RHEL\n"
-"\n"
-"RHEL 7 или раније:\n"
-"\n"
-"```sh\n"
-"sudo yum install --enablerepo=elasticsearch elasticsearch\n"
-"```\n"
-"\n"
-"CentOS и RHEL 8 и новији:\n"
 "\n"
 "```sh\n"
 "sudo dnf install --enablerepo=elasticsearch elasticsearch\n"
@@ -37716,15 +37902,15 @@ msgid ""
 "configuration-reference){target=_blank}."
 msgstr ""
 "Додатна конфигурација је ван опсега ове документације. У случају да ваш "
-"сценарио захтева додатну конфигурацију, погледајте [Еластичну референцу "
-"конфигурације](https://www.elastic.co/docs/reference/elasticsearch/"
-"configuration-reference)."
+"сценарио захтева додатну конфигурацију, погледајте [референцу конфигурације "
+"Elastic-а](https://www.elastic.co/docs/reference/elasticsearch/configuration-"
+"reference){target=_blank}."
 
 #. type: Title ##
 #: src/en/tutorials/install-elasticsearch.md:128
 #, no-wrap
 msgid "Start and enable Elasticsearch"
-msgstr "Elasticsearch инсталација"
+msgstr "Покрените и укључите Elasticsearch"
 
 #. type: Fenced code block (sh)
 #: src/en/tutorials/install-elasticsearch.md:130
@@ -37969,7 +38155,7 @@ msgstr "Думп података"
 #: src/en/tutorials/migrate-host.md:89
 #, no-wrap
 msgid "Step 9.1: Clear the cache"
-msgstr "Корак 3: Покретање stack-а"
+msgstr "Корак 9.1: Обришите кеш"
 
 #. type: Fenced code block (sh)
 #: src/en/tutorials/migrate-host.md:91 src/en/tutorials/migrate-host.md:157
@@ -38105,7 +38291,7 @@ msgstr ""
 #: src/en/tutorials/migrate-host.md:155
 #, no-wrap
 msgid "Step 9.2: Clear the cache"
-msgstr "Корак 3: Покретање stack-а"
+msgstr "Корак 9.2: Обришите кеш"
 
 #. type: Title ####
 #: src/en/tutorials/migrate-host.md:161
@@ -39826,7 +40012,7 @@ msgstr "Одељак са значком <Badge type=\"warning\" text=\"прил
 msgid ""
 "![Grafana Ticket Dashboard](/screenshots/tutorials/reporting/tickets.png)"
 msgstr ""
-"![Пример снимка екрана (пуна страна)](/screenshots/tutorials/reporting/"
+"![Grafana контролна табла тикета](/screenshots/tutorials/reporting/"
 "tickets.png)"
 
 #. type: Title ####
@@ -39971,7 +40157,7 @@ msgstr "Креирање сесија ћаскања."
 #: src/en/tutorials/reporting-grafana.md:220
 #, no-wrap
 msgid "Chat session meta information"
-msgstr "Дељење ваших личних података"
+msgstr "Метаподаци сесије ћаскања"
 
 #. type: Bullet: '  - '
 #: src/en/tutorials/reporting-grafana.md:207
@@ -40261,9 +40447,11 @@ msgid ""
 ": The stack's own Nginx stays in place. An additional container in front of `/auth/sso` authenticates, sets\n"
 "  `X-Forwarded-User` and forwards the request to Zammad's application server directly.\n"
 msgstr ""
-"Docker stack\n"
-": Сопствени Nginx stack-а остаје на месту. Додатни контејнер испред `/auth/sso` врши аутентификацију, поставља\n"
-"  `X-Forwarded-User` и прослеђује захтев директно апликативном серверу Zammad-а.\n"
+"Docker стек\n"
+": Сопствени Nginx стека остаје на месту. Додатни контејнер испред `/auth/"
+"sso` врши аутентификацију, поставља\n"
+"  `X-Forwarded-User` и прослеђује захтев директно апликативном серверу "
+"Zammad-а.\n"
 
 #. type: Fenced div block (info)
 #: src/en/tutorials/sso-kerberos.md:56
@@ -40367,7 +40555,7 @@ msgid ""
 "path, such as the [Nginx Proxy Manager scenario](/en/reference/docker-"
 "compose-scenarios#add-nginx-proxy-manager)"
 msgstr ""
-"Docker stack иза реверзног проксија који терминира TLS и рутира захтеве по "
+"Docker стек иза реверзног проксија који терминира TLS и рутира захтеве по "
 "путањи, као што је [сценарио са Nginx Proxy Manager-ом](/sr/reference/docker-"
 "compose-scenarios#додај-nginx-proxy-manager)"
 
@@ -40559,7 +40747,7 @@ msgid ""
 "This step is for the package installation only. The Docker stack uses the "
 "`zammad.keytab` file written by the command above as it is."
 msgstr ""
-"Овај корак важи само за инсталацију пакета. Docker stack користи датотеку "
+"Овај корак важи само за инсталацију пакета. Docker стек користи датотеку "
 "`zammad.keytab` коју је горња команда записала, без измена."
 
 #. type: Plain text
@@ -41366,13 +41554,12 @@ msgid ""
 "they are. The SSO container is part of your infrastructure, like the reverse "
 "proxy that terminates TLS."
 msgstr ""
-"Docker stack покреће свој веб сервер унутар `zammad-nginx` контејнера, па га "
-"не можете заменити Apache-ом као код инсталације пакета. Уместо тога, "
-"Kerberos део обавља мали додатни контејнер: реверзни прокси испред stack-а "
-"кроз њега шаље само `/auth/sso`, а све остало иде директно ка `zammad-nginx` "
-"као и до сада. Zammad и compose датотеке stack-а остају непромењени. SSO "
-"контејнер је део ваше инфраструктуре, као и реверзни прокси који терминира "
-"TLS."
+"Docker стек покреће свој веб сервер унутар `zammad-nginx` имиџа, па га не "
+"можете заменити Apache-ом као код инсталације пакета. Уместо тога, Kerberos "
+"део обавља мали додатни контејнер: реверзни прокси испред стека кроз њега "
+"шаље само `/auth/sso`, а све остало иде директно ка `zammad-nginx` као и до "
+"сада. Zammad и compose датотеке стека остају непромењени. SSO контејнер је "
+"део ваше инфраструктуре, као и реверзни прокси који терминира TLS."
 
 #. type: Fenced code block (text)
 #: src/en/tutorials/sso-kerberos.md:549
@@ -41428,7 +41615,7 @@ msgid ""
 "to-nginx) and add that network to the `zammad-sso` service in the override "
 "file as well, so that the proxy can reach it."
 msgstr ""
-"stack иза реверзног проксија који рутира захтеве по путањи. Овај водич "
+"стек иза реверзног проксија који рутира захтеве по путањи. Овај водич "
 "користи [сценарио са Nginx Proxy Manager-ом](/sr/reference/docker-compose-"
 "scenarios#додај-nginx-proxy-manager). Сваки прокси са рутирањем по путањи "
 "ради на исти начин. Ако ваш прокси ради у засебном compose пројекту, "
@@ -41461,7 +41648,7 @@ msgid ""
 "`docker-compose.yml`:"
 msgstr ""
 "SSO контејнер чине следећи датотеке поред датотеке `docker-compose.yml` "
-"stack-а:"
+"стека:"
 
 #. type: Fenced code block (text)
 #: src/en/tutorials/sso-kerberos.md:582
@@ -41476,8 +41663,8 @@ msgid ""
 "  krb5.conf\n"
 "  zammad.keytab\n"
 msgstr ""
-"docker-compose.override.yml   додаје SSO контејнер у stack\n"
-"zammad-sso/                   контекст изградње SSO контејнера\n"
+"docker-compose.override.yml   додаје SSO контејнер у стек\n"
+"zammad-sso/                   контекст изградње SSO имиџа\n"
 "  Dockerfile\n"
 "  apache2-foreground\n"
 "  zammad-sso.conf\n"
@@ -41495,12 +41682,12 @@ msgid ""
 "this from a throwaway container, which works with a rootful and a rootless "
 "Docker daemon. Run it from the stack's directory:"
 msgstr ""
-"Држите keytab ван контекста изградње: Docker при изградњи контејнера чита "
-"сваку датотеку у `zammad-sso/`, а keytab који сме да чита само корисник "
-"контејнера доводи до неуспеха изградње. Контејнер ради као корисник `www-"
-"data` са ID 33, па keytab доделите том кориснику и учините га нечитљивим за "
-"све остале. Урадите то из привременог контејнера, што функционише и са "
-"rootfull и са rootless Docker демоном. Покрените га из директоријума stack-а:"
+"Држите keytab ван контекста изградње: Docker при изградњи имиџа чита сваку "
+"датотеку у `zammad-sso/`, а keytab који сме да чита само корисник контејнера "
+"доводи до неуспеха изградње. Контејнер ради као корисник `www-data` са ID "
+"33, па keytab доделите том кориснику и учините га нечитљивим за све остале. "
+"Урадите то из привременог контејнера, што функционише и са rootfull и са "
+"rootless Docker демоном. Покрените га из директоријума стека:"
 
 #. type: Fenced code block (sh)
 #: src/en/tutorials/sso-kerberos.md:598
@@ -41682,7 +41869,7 @@ msgid ""
 "the stack:"
 msgstr ""
 "`zammad-sso/zammad-sso.conf` аутентификује `/auth/sso` и прослеђује захтев "
-"stack-у:"
+"стеку:"
 
 #. type: Fenced code block (apache)
 #: src/en/tutorials/sso-kerberos.md:679
@@ -41748,10 +41935,10 @@ msgid ""
 "[Customize the stack locally](/en/reference/docker-compose-"
 "scenarios#customize-the-stack-locally):"
 msgstr ""
-"Додајте сервис `zammad-sso` у свој `docker-compose.override.yml`. Ако stack "
+"Додајте сервис `zammad-sso` у свој `docker-compose.override.yml`. Ако стек "
 "још нема override датотеку, направите је из приложеног шаблона, погледајте "
-"[локално прилагођавање stack-а](/sr/reference/docker-compose-"
-"scenarios#прилагођавање-zammad-stack-а):"
+"[локално прилагођавање стека](/sr/reference/docker-compose-scenarios#локално-"
+"прилагођавање-стека):"
 
 #. type: Fenced code block (yaml)
 #: src/en/tutorials/sso-kerberos.md:711
@@ -41848,7 +42035,7 @@ msgstr ""
 #. type: Plain text
 #: src/en/tutorials/sso-kerberos.md:753
 msgid "Then build and start the stack:"
-msgstr "Затим изградите и покрените stack:"
+msgstr "Затим изградите и покрените стек:"
 
 #. type: Fenced code block (sh)
 #: src/en/tutorials/sso-kerberos.md:754
@@ -41921,7 +42108,7 @@ msgid ""
 "rule:"
 msgstr ""
 "Са Traefik-ом, еквивалент је рутер који упућује на SSO контејнер, са већим "
-"приоритетом од рутера за остатак stack-а и правилом:"
+"приоритетом од рутера за остатак стека и правилом:"
 
 #. type: Fenced code block (text)
 #: src/en/tutorials/sso-kerberos.md:777
@@ -41969,7 +42156,7 @@ msgstr ""
 "пријаве путем SSO, обично ваш интранет. Промењена вредност важи након "
 "највише 15 секунди. Ако реверзни прокси није у `RAILS_TRUSTED_PROXIES`, "
 "Zammad као клијента узима адресу контејнера, па би подешавање морало да "
-"садржи мрежни опсег stack-а, чиме се пропушта сваки контејнер."
+"садржи мрежни опсег стека, чиме се пропушта сваки контејнер."
 
 #. type: Fenced div block (warning)
 #: src/en/tutorials/sso-kerberos.md:794
@@ -41980,10 +42167,14 @@ msgid ""
 "check relies on along with it. Keep `zammad-railsserver` reachable only from the stack's own containers and the SSO\n"
 "container, and set the allowed IP addresses before you enable SSO.\n"
 msgstr ""
-"Подешавање штити само улаз кроз реверзни прокси. Унутар мреже stack-а, `zammad-railsserver`\n"
-"прихвата заглавље `X-Forwarded-User` од било ког контејнера, а контејнер уз њега може послати и заглавље\n"
-"`X-Forwarded-For` на које се провера ослања. Омогућите приступ `zammad-railsserver` само сопственим\n"
-"контејнерима stack-а и SSO контејнеру, и подесите поуздане IP адресе пре него што укључите SSO.\n"
+"Подешавање штити само улаз кроз реверзни прокси. Унутар мреже стека, `zammad-"
+"railsserver`\n"
+"прихвата заглавље `X-Forwarded-User` од било ког контејнера, а контејнер уз "
+"њега може послати и заглавље\n"
+"`X-Forwarded-For` на које се провера ослања. Омогућите приступ `zammad-"
+"railsserver` само сопственим\n"
+"контејнерима стека и SSO контејнеру, и подесите поуздане IP адресе пре него "
+"што укључите SSO.\n"
 
 #. type: Title ####
 #: src/en/tutorials/sso-kerberos.md:801
@@ -41999,8 +42190,8 @@ msgid ""
 "service become an image, a volume and a small stack of its own:"
 msgstr ""
 "Ако не можете да приступите конзоли Docker хоста, исте кораке покрива Docker "
-"интерфејс који подржава stack-ове. Контекст изградње, тајне датотеке и "
-"сервис постају контејнер, volume и мали засебан stack:"
+"интерфејс који подржава стекове. Контекст изградње, тајне датотеке и сервис "
+"постају имиџ, волумен и мали засебан стек:"
 
 #. type: Bullet: '1. '
 #: src/en/tutorials/sso-kerberos.md:820
@@ -42009,14 +42200,14 @@ msgid ""
 "at its top level (not the directory itself) and tag the image, e.g. `zammad-"
 "sso:local`. The image contains no keytab, so it holds no secret."
 msgstr ""
-"Креирајте контејнер од tarball архиве која садржи три `zammad-sso/` на првом "
-"нивоу (не сам директоријум) и доделите контејнеру ознаку, нпр. `zammad-"
-"sso:local`. Контејнер не садржи keytab, тако да нема ни тајне податке."
+"Креирајте имиџ од tarball архиве која садржи три датотеке из `zammad-sso/` "
+"на првом нивоу (не сам директоријум) и доделите имиџу ознаку, нпр. `zammad-"
+"sso:local`. Имиџ не садржи keytab, тако да нема ни тајне податке."
 
 #. type: Bullet: '2. '
 #: src/en/tutorials/sso-kerberos.md:820
 msgid "Create a named volume, e.g. `zammad-sso-secrets`."
-msgstr "Креирајте именовани volume, нпр. `zammad-sso-secrets`."
+msgstr "Креирајте именовани волумен, нпр. `zammad-sso-secrets`."
 
 #. type: Bullet: '3. '
 #: src/en/tutorials/sso-kerberos.md:820
@@ -42034,15 +42225,15 @@ msgid ""
 "krb5.conf`, `chmod u+r /secrets/krb5.conf` and `chmod 0400 /secrets/"
 "zammad.keytab` in that console and remove the container again."
 msgstr ""
-"Ставите `zammad.keytab` и `krb5.conf` у volume. Неки интерфејси нуде "
-"отпремање датотека за volume-е. Отпремљене и налепљене датотеке добијају "
+"Ставите `zammad.keytab` и `krb5.conf` у волумен. Неки интерфејси нуде "
+"отпремање датотека за волумене. Отпремљене и налепљене датотеке добијају "
 "власништво и дозволе које им додели интерфејс, тако да обе датотеке након "
 "тога треба исправити, без обзира на начин који сте користили. SSO контејнер "
 "их чита као корисник `33`: keytab на крају мора бити у власништву корисника "
 "`33` са режимом `0400`, а `krb5.conf` мора бити читљив кориснику `33`. Ако "
 "ваш интерфејс дозвољава да подесите власништво и дозволе при отпремању, "
 "искористите то. У супротном покрените привремени контејнер (`alpine` са "
-"командом `sleep infinity`) који мапира volume на `/secrets`, налепите "
+"командом `sleep infinity`) који мапира волумен на `/secrets`, налепите "
 "датотеке кроз његову конзолу (на пример помоћу `base64 -d`) ако не можете да "
 "их отпремите, у тој конзоли покрените `chown 33 /secrets/zammad.keytab /"
 "secrets/krb5.conf`, `chmod u+r /secrets/krb5.conf` и `chmod 0400 /secrets/"
@@ -42054,8 +42245,8 @@ msgid ""
 "Deploy the SSO container as a stack of its own that joins the Zammad stack's "
 "network. Replace `<zammad-stack>` with the name of your Zammad stack."
 msgstr ""
-"Покрените SSO контејнер као засебан stack који се прикључује мрежи Zammad "
-"stack-а. Замените `<zammad-stack>` називом свог Zammad stack-а."
+"Покрените SSO контејнер као засебан стек који се прикључује мрежи Zammad "
+"стека. Замените `<zammad-stack>` називом свог Zammad стека."
 
 #. type: Fenced code block (yaml)
 #: src/en/tutorials/sso-kerberos.md:821
@@ -42126,7 +42317,7 @@ msgid ""
 "the Zammad stack, see [Trusted proxies](#trusted-proxies)."
 msgstr ""
 "Реверзни прокси се подешава као изнад и мора бити поуздани прокси Zammad "
-"stack-а, погледајте [Поуздани проксији](#поуздани-проксији)."
+"стека, погледајте [Поуздани проксији](#поуздани-проксији)."
 
 #. type: Title ##
 #: src/en/tutorials/sso-kerberos.md:855
@@ -42158,11 +42349,16 @@ msgid ""
 "  [Trusted proxies](#trusted-proxies) explains which proxy has to be trusted and which addresses belong in the list.\n"
 msgstr ""
 "Дозвољене SSO IP адресе\n"
-": IP адресе или CIDR опсези са којих је дозвољена пријава путем SSO, обично ваш интранет. Zammad их упоређује са\n"
-"  адресом клијента коју утврди за захтев: адресом корисниковог претраживача, под условом да је сваки прокси испред\n"
-"  веб сервера који врши аутентификацију поуздан прокси, а у супротном адресом непоузданог проксија најближег Zammad-у.\n"
-"  Код инсталације пакета претраживачи се повезују директно на Apache. За Docker stack,\n"
-"  [Поуздани проксији](#поуздани-проксији) објашњава ком проксију се мора веровати и које адресе спадају у листу.\n"
+": IP адресе или CIDR опсези са којих је дозвољена пријава путем SSO, обично "
+"ваш интранет. Zammad их упоређује са\n"
+"  адресом клијента коју утврди за захтев: адресом корисниковог претраживача, "
+"под условом да је сваки прокси испред\n"
+"  веб сервера који врши аутентификацију поуздан прокси, а у супротном "
+"адресом непоузданог проксија најближег Zammad-у.\n"
+"  Код инсталације пакета претраживачи се повезују директно на Apache. За "
+"Docker стек,\n"
+"  [Поуздани проксији](#поуздани-проксији) објашњава ком проксију се мора "
+"веровати и које адресе спадају у листу.\n"
 
 #. type: Plain text
 #: src/en/tutorials/sso-kerberos.md:871

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-11 08:05+0000\n"
+"PO-Revision-Date: 2026-12-16 06:11+0000\n"
 "Last-Translator: Ralf Schmid <rsc@zammad.com>\n"
 "Language-Team: German <https://translations.zammad.org/projects/"
 "documentations/zammad-org/de/>\n"
@@ -4925,6 +4925,14 @@ msgid ""
 "  `Create new customer`. Fill in the form and click `Create`. The new customer is then selected in the **Customer**\n"
 "  field; click `Update` to apply it to the ticket.\n"
 msgstr ""
+"Kunden ändern\n"
+":\n"
+"  Weisen Sie das Ticket einem anderen Kunden zu. Sie können auch direkt aus "
+"diesem Flyout einen neuen Kunden erstellen, indem Sie\n"
+"  `Neuen Kunden erstellen` anklicken. Füllen Sie das Formular aus und "
+"klicken Sie auf `Erstellen`. Der neue Kunde ist dann im Feld **Kunde**\n"
+"  ausgewählt; klicken Sie auf `Aktualisieren`, um ihn auf das Ticket "
+"anzuwenden.\n"
 
 #. type: Title ##
 #: src/en/documentation/use/basics/work-with-tickets.md:161
@@ -13259,12 +13267,11 @@ msgstr ""
 
 #. type: Bullet: '- '
 #: src/en/get-started/installation/agentic-installation.md:43
-#, fuzzy
-#| msgid "Host operating system: Ubuntu (22.04 or 24.04) or Debian (12 or 13)."
 msgid ""
 "Host operating system: Ubuntu (22.04, 24.04 or 26.04) or Debian (12 or 13)."
 msgstr ""
-"Host-Betriebssystem: Ubuntu (22.04 oder 24.04) oder Debian (12 oder 13)."
+"Host-Betriebssystem: Ubuntu (22.04, 24.04 oder 26.04) oder Debian (12 oder "
+"13)."
 
 #. type: Bullet: '- '
 #: src/en/get-started/installation/agentic-installation.md:43
@@ -13578,12 +13585,6 @@ msgstr ""
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:104
-#, fuzzy
-#| msgid ""
-#| "See the [Docker Compose scenarios page](/en/reference/docker-compose-"
-#| "scenarios) for supported use cases and detailed instructions on loading "
-#| "scenario files. To change individual settings, use [Docker specific "
-#| "environment variables](/en/reference/environment-variables)."
 msgid ""
 "See the [Docker Compose scenarios page](/en/reference/docker-compose-"
 "scenarios) for supported use cases and detailed instructions on loading "
@@ -13597,7 +13598,10 @@ msgstr ""
 "compose-scenarios) für unterstützte Anwendungsfälle und detaillierte "
 "Anweisungen zum Laden von Szenarios an. Ändern Sie einzelne Einstellungen "
 "über [Docker-spezifische Umgebungsvariablen](/de/reference/environment-"
-"variables)."
+"variables). Wenn Sie die Web-Parallelität erhöhen oder Hintergrund-Worker "
+"hinzufügen, prüfen Sie auch [PostgreSQL-Verbindungen](#postgresql-"
+"verbindungen), um sicherzustellen, dass PostgreSQL genügend Verbindungen "
+"zulässt."
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:108
@@ -13689,10 +13693,9 @@ msgstr ""
 
 #. type: Title ##
 #: src/en/get-started/installation/docker.md:141
-#, fuzzy, no-wrap
-#| msgid "External connections"
+#, no-wrap
 msgid "PostgreSQL connections"
-msgstr "Externe Verbindungen"
+msgstr "PostgreSQL-Verbindungen"
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:149
@@ -13707,6 +13710,15 @@ msgid ""
 "transient Rails processes such as `zammad-init` or the readiness check in "
 "`zammad-backup`."
 msgstr ""
+"Ein unveränderter Zammad Docker Compose-Stack betreibt drei langlebige Rails-"
+"Prozesse (Webserver, Hintergrund-Worker und WebSocket-Server), die bei der "
+"Standard-Poolgröße von `50` `150` PostgreSQL-Verbindungen benötigen. Da dies "
+"bereits den Standardwert von `100` von PostgreSQL überschreitet, startet "
+"`zammad-postgresql` mit `-c max_connections=${POSTGRES_MAX_CONNECTIONS:-200}"
+"`. Das lässt `47` nutzbare Plätze über den `150`, die der Stack benötigt "
+"(PostgreSQL reserviert `3` der `200` für Superuser, sodass `197` nutzbar "
+"sind), für kurzlebige Rails-Prozesse wie `zammad-init` oder die "
+"Bereitschaftsprüfung in `zammad-backup`."
 
 #. type: Fenced div block (info)
 #: src/en/get-started/installation/docker.md:150
@@ -13717,13 +13729,20 @@ msgid ""
 "value previously tuned inside the data volume stops applying after updating to a compose stack that passes this flag.\n"
 "Set `POSTGRES_MAX_CONNECTIONS` to preserve or raise your limit instead of editing files inside the database volume.\n"
 msgstr ""
+"Da `max_connections` bedingungslos auf der PostgreSQL-Kommandozeile "
+"übergeben wird, überschreibt es jeden `max_connections`\n"
+"Wert, der im PostgreSQL-Datenvolume konfiguriert ist (zum Beispiel in "
+"`postgresql.conf`). Bei bestehenden Installationen gilt ein\n"
+"zuvor im Datenvolume angepasster Wert nach dem Update auf einen Compose-"
+"Stack, der dieses Flag übergibt, nicht mehr.\n"
+"Setzen Sie `POSTGRES_MAX_CONNECTIONS`, um Ihr Limit beizubehalten oder zu "
+"erhöhen, statt Dateien im Datenbankvolume zu bearbeiten.\n"
 
 #. type: Title ###
 #: src/en/get-started/installation/docker.md:157
-#, fuzzy, no-wrap
-#| msgid "External connections"
+#, no-wrap
 msgid "Calculate required connections"
-msgstr "Externe Verbindungen"
+msgstr "Benötigte Verbindungen berechnen"
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:163
@@ -13735,13 +13754,21 @@ msgid ""
 "running Zammad's Rake task in a new `zammad-railsserver` container, which "
 "uses your current `.env` settings:"
 msgstr ""
+"Wenn Sie die Web-Parallelität ändern oder Hintergrund-Worker-Prozesse "
+"hinzufügen (siehe [Leistungsoptimierung](/de/reference/environment-"
+"variables#leistungsoptimierung)), öffnet jeder zusätzliche Prozess seinen "
+"eigenen Verbindungspool (standardmäßig `50` Verbindungen). Berechnen Sie den "
+"Bedarf für Ihre aktuelle Konfiguration, indem Sie Zammads Rake-Aufgabe in "
+"einem neuen `zammad-railsserver`-Container ausführen, der Ihre aktuellen "
+"`.env`-Einstellungen verwendet:"
 
 #. type: Fenced code block (sh)
 #: src/en/get-started/installation/docker.md:164
-#, fuzzy, no-wrap
-#| msgid "docker compose run --rm zammad-railsserver bundle exec rake zammad:searchindex:rebuild\n"
+#, no-wrap
 msgid "docker compose run --rm zammad-railsserver bundle exec rake zammad:db:max_connections\n"
-msgstr "docker compose run --rm zammad-railsserver bundle exec rake zammad:searchindex:rebuild\n"
+msgstr ""
+"docker compose run --rm zammad-railsserver bundle exec rake "
+"zammad:db:max_connections\n"
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:169
@@ -13749,13 +13776,16 @@ msgid ""
 "Alternatively, recreate `zammad-railsserver` and run the same command in the "
 "running container:"
 msgstr ""
+"Alternativ können Sie `zammad-railsserver` neu erstellen und denselben "
+"Befehl im laufenden Container ausführen:"
 
 #. type: Fenced code block (sh)
 #: src/en/get-started/installation/docker.md:170
-#, fuzzy, no-wrap
-#| msgid "docker compose run --rm zammad-railsserver bundle exec rake zammad:searchindex:rebuild\n"
+#, no-wrap
 msgid "docker compose exec zammad-railsserver bundle exec rake zammad:db:max_connections\n"
-msgstr "docker compose run --rm zammad-railsserver bundle exec rake zammad:searchindex:rebuild\n"
+msgstr ""
+"docker compose exec zammad-railsserver bundle exec rake "
+"zammad:db:max_connections\n"
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:178
@@ -13767,12 +13797,19 @@ msgid ""
 "Answer the prompts for any concurrent cronjobs or manual `rails` commands "
 "you run alongside the stack."
 msgstr ""
+"`docker compose exec` verwendet die Umgebung des bestehenden Containers, "
+"daher zählt es nur Worker-Einstellungen, die in `.env` nach dem Neuerstellen "
+"des Containers geändert wurden. Führen Sie diese Aufgabe auf `zammad-"
+"railsserver` aus, damit `WEB_CONCURRENCY=auto` die für diesen Container "
+"verfügbare CPU-Anzahl verwendet. Beantworten Sie die Eingabeaufforderungen "
+"für alle parallelen Cronjobs oder manuellen `rails`-Befehle, die Sie neben "
+"dem Stack ausführen."
 
 #. type: Title ###
 #: src/en/get-started/installation/docker.md:179
 #, no-wrap
 msgid "Change and verify the connection limit"
-msgstr ""
+msgstr "Verbindungslimit ändern und überprüfen"
 
 #. type: Bullet: '1. '
 #: src/en/get-started/installation/docker.md:184
@@ -13783,12 +13820,18 @@ msgid ""
 "`reserved_connections` (`0` by default) values, and leave additional room "
 "for transient processes, for example:"
 msgstr ""
+"Setzen Sie `POSTGRES_MAX_CONNECTIONS` in Ihrer `.env`-Datei (oder in der "
+"Stack-Umgebung Ihrer grafischen Docker-Oberfläche) auf mindestens den "
+"berechneten Mindestwert plus die konfigurierten Werte für "
+"`superuser_reserved_connections` (standardmäßig `3`) und "
+"`reserved_connections` (standardmäßig `0`) und lassen Sie zusätzlichen "
+"Spielraum für kurzlebige Prozesse, zum Beispiel:"
 
 #. type: Fenced code block (sh)
 #: src/en/get-started/installation/docker.md:185
 #, no-wrap
 msgid "   POSTGRES_MAX_CONNECTIONS=300\n"
-msgstr ""
+msgstr "   POSTGRES_MAX_CONNECTIONS=300\n"
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:192
@@ -13798,6 +13841,11 @@ msgid ""
 "   processes that the prompts do not already cover, such as `zammad-init` and `zammad-backup`, each of which opens its\n"
 "   own connection pool while running.\n"
 msgstr ""
+"   Die Ausgabe der Rake-Aufgabe ist nur ein Mindestwert, weil sie keinen "
+"Spielraum für diese reservierten Verbindungen oder kurzlebige\n"
+"   Prozesse lässt, die von den Eingabeaufforderungen noch nicht abgedeckt "
+"sind, etwa `zammad-init` und `zammad-backup`, die jeweils\n"
+"   während der Ausführung einen eigenen Verbindungspool öffnen.\n"
 
 #. type: Bullet: '2. '
 #: src/en/get-started/installation/docker.md:194
@@ -13805,24 +13853,28 @@ msgid ""
 "Recreate the `zammad-postgresql` container so it picks up the updated "
 "`max_connections` flag on the command line:"
 msgstr ""
+"Erstellen Sie den `zammad-postgresql`-Container neu, damit er das "
+"aktualisierte `max_connections`-Flag auf der Kommandozeile übernimmt:"
 
 #. type: Fenced code block (sh)
 #: src/en/get-started/installation/docker.md:195
-#, fuzzy, no-wrap
-#| msgid "docker compose up -d --build\n"
+#, no-wrap
 msgid "   docker compose up -d zammad-postgresql\n"
-msgstr "docker compose up -d --build\n"
+msgstr "   docker compose up -d zammad-postgresql\n"
 
 #. type: Bullet: '3. '
 #: src/en/get-started/installation/docker.md:200
 msgid "Verify that the running PostgreSQL instance applied the new limit:"
 msgstr ""
+"Prüfen Sie, ob die laufende PostgreSQL-Instanz das neue Limit übernommen hat:"
 
 #. type: Fenced code block (sh)
 #: src/en/get-started/installation/docker.md:201
 #, no-wrap
 msgid "   docker compose exec zammad-postgresql sh -c 'psql -U \"$POSTGRES_USER\" -d \"$ZAMMAD_DB\" -c \"SHOW max_connections;\"'\n"
 msgstr ""
+"   docker compose exec zammad-postgresql sh -c 'psql -U \"$POSTGRES_USER\" -"
+"d \"$ZAMMAD_DB\" -c \"SHOW max_connections;\"'\n"
 
 #. type: Plain text
 #: src/en/get-started/installation/docker.md:207
@@ -13831,6 +13883,10 @@ msgid ""
 "   If you use a graphical Docker front end, open a shell inside the running `zammad-postgresql` container and run the\n"
 "   same `psql` command to confirm the active `max_connections` value.\n"
 msgstr ""
+"   Wenn Sie eine grafische Docker-Oberfläche verwenden, öffnen Sie eine "
+"Shell im laufenden `zammad-postgresql`-Container und führen Sie\n"
+"   denselben `psql`-Befehl aus, um den aktiven `max_connections`-Wert zu "
+"bestätigen.\n"
 
 #. type: Title #
 #: src/en/get-started/installation/docker.md:208
@@ -14641,10 +14697,8 @@ msgstr ""
 
 #. type: Plain text
 #: src/en/get-started/installation/package.md:405
-#, fuzzy
-#| msgid "Supported Elasticsearch versions are `8.11` - `9.x`."
 msgid "Supported Elasticsearch versions are `8.15` - `9.x`."
-msgstr "Unterstützte Elasticsearch-Versionen sind `8.11` – `9.x`."
+msgstr "Unterstützte Elasticsearch-Versionen sind `8.15` - `9.x`."
 
 #. type: Plain text
 #: src/en/get-started/installation/package.md:407
@@ -17100,19 +17154,17 @@ msgstr ""
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:84
-#, fuzzy, no-wrap
-#| msgid ""
-#| "`ZAMMAD_MANAGE_SESSIONS_JOBS_WORKERS` <Badge type=\"tip\" text=\"0\" />\n"
-#| ": Allows to fork the job that dispatches the session jobs to their workers to a child process. Allowed value to enable\n"
-#| "  it: `1`.\n"
+#, no-wrap
 msgid ""
 "`ZAMMAD_MANAGE_SESSIONS_JOBS_WORKERS` <Badge type=\"tip\" text=\"0\" />\n"
 ": Allows to fork the job that dispatches the session jobs to their workers to a child process. Allowed value to enable\n"
 "  it: `1`. Enabling this adds a database-connected worker process, see [Performance tuning](#performance-tuning).\n"
 msgstr ""
 "`ZAMMAD_MANAGE_SESSIONS_JOBS_WORKERS` <Badge type=\"tip\" text=\"0\" />\n"
-": Ermöglicht das Abspalten des Jobs, der die Session-Jobs an die Worker verteilt, in einen Kindprozess. Erlaubter Wert\n"
-"  zur Aktivierung: `1`.\n"
+": Ermöglicht das Abspalten des Jobs, der die Session-Jobs an die Worker "
+"verteilt, in einen Kindprozess. Erlaubter Wert\n"
+"  zur Aktivierung: `1`. Die Aktivierung fügt einen datenbankverbundenen "
+"Worker-Prozess hinzu, siehe [Leistungsoptimierung](#leistungsoptimierung).\n"
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:90
@@ -17132,17 +17184,18 @@ msgstr ""
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:94
-#, fuzzy, no-wrap
-#| msgid ""
-#| "  Self hosted AI users should be careful in increasing it, your AI service might collapse. For AI cloud service users\n"
-#| "  with a big Zammad instance, it could make sense to increase it to have some kind of parallelization.\n"
+#, no-wrap
 msgid ""
 "  Self hosted AI users should be careful in increasing it, your AI service might collapse. For AI cloud service users\n"
 "  with a big Zammad instance, it could make sense to increase it to have some kind of parallelization. Each spawned\n"
 "  worker process requires additional PostgreSQL connections, see [Performance tuning](#performance-tuning).\n"
 msgstr ""
-"  Selbst hostende KI-Nutzer sollten bei der Erhöhung vorsichtig sein, da ihr KI-Dienst zusammenbrechen könnte.\n"
-"  Für KI-Cloud-Dienst-Nutzer mit einer großen Zammad-Instanz kann eine Erhöhung sinnvoll sein, um eine Art Parallelisierung zu erreichen.\n"
+"  Selbst hostende KI-Nutzer sollten bei der Erhöhung vorsichtig sein, da ihr "
+"KI-Dienst zusammenbrechen könnte.\n"
+"  Für KI-Cloud-Dienst-Nutzer mit einer großen Zammad-Instanz kann eine "
+"Erhöhung sinnvoll sein, um eine Art Parallelisierung zu erreichen.\n"
+"  Jeder gestartete Worker-Prozess benötigt zusätzliche PostgreSQL-"
+"Verbindungen, siehe [Leistungsoptimierung](#leistungsoptimierung).\n"
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:99
@@ -17160,12 +17213,7 @@ msgstr ""
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:105
-#, fuzzy, no-wrap
-#| msgid ""
-#| "`ZAMMAD_PROCESS_DELAYED_COMMUNICATION_INBOUND_JOBS_WORKERS` <Badge type=\"tip\" text=\"0\" />\n"
-#| ": Allows concurrent fetching of inbound communication channels. Useful if you have many channels and/or mailboxes added.\n"
-#| "  `0` means a thread in the main process is used, `1` means a separate worker gets spawned, etc. The maximum number of\n"
-#| "  workers is `16`.\n"
+#, no-wrap
 msgid ""
 "`ZAMMAD_PROCESS_DELAYED_COMMUNICATION_INBOUND_JOBS_WORKERS` <Badge type=\"tip\" text=\"0\" />\n"
 ": Allows concurrent fetching of inbound communication channels. Useful if you have many channels and/or mailboxes added.\n"
@@ -17173,10 +17221,16 @@ msgid ""
 "  workers is `16`. Each spawned worker process requires additional PostgreSQL connections, see\n"
 "  [Performance tuning](#performance-tuning).\n"
 msgstr ""
-"`ZAMMAD_PROCESS_DELAYED_COMMUNICATION_INBOUND_JOBS_WORKER` <Badge type=\"tip\" text=\"0\" />\n"
-": Ermöglicht das gleichzeitige Abrufen eingehender Kommunikationskanäle. Nützlich, wenn Sie viele Kanäle und/oder Postfächer hinzugefügt haben.\n"
-"  `0` bedeutet, dass ein Thread im Hauptprozess verwendet wird, `1` bedeutet, dass ein separater Worker gestartet wird usw. Die maximale Anzahl an\n"
-"  Workern beträgt `16`.\n"
+"`ZAMMAD_PROCESS_DELAYED_COMMUNICATION_INBOUND_JOBS_WORKERS` <Badge "
+"type=\"tip\" text=\"0\" />\n"
+": Ermöglicht das gleichzeitige Abrufen eingehender Kommunikationskanäle. "
+"Nützlich, wenn Sie viele Kanäle und/oder Postfächer hinzugefügt haben.\n"
+"  `0` bedeutet, dass ein Thread im Hauptprozess verwendet wird, `1` "
+"bedeutet, dass ein separater Worker gestartet wird usw. Die maximale Anzahl "
+"an\n"
+"  Workern beträgt `16`. Jeder gestartete Worker-Prozess benötigt zusätzliche "
+"PostgreSQL-Verbindungen, siehe\n"
+"  [Leistungsoptimierung](#leistungsoptimierung).\n"
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:109
@@ -17486,6 +17540,16 @@ msgid ""
 "  `150` the stack needs (PostgreSQL keeps `3` of the `200` for superusers, leaving `197` usable) for transient tasks\n"
 "  such as `zammad-init` and `zammad-backup`.\n"
 msgstr ""
+"`POSTGRES_MAX_CONNECTIONS` ::d:: <Badge type=\"tip\" text=\"200\" />\n"
+": Maximale Anzahl gleichzeitiger Client-Verbindungen, die der mitgelieferte "
+"PostgreSQL-Dienst zulässt (übergeben über\n"
+"  `-c max_connections`). Ein unveränderter Zammad-Stack benötigt `150` "
+"Verbindungen für seine drei langlebigen Rails-Prozesse,\n"
+"  was den Standardwert `100` von PostgreSQL überschreitet. Der Standardwert "
+"`200` lässt `47` nutzbare Plätze über den\n"
+"  `150`, die der Stack benötigt (PostgreSQL behält `3` der `200` für "
+"Superuser, sodass `197` nutzbar sind), für kurzlebige Aufgaben\n"
+"  wie `zammad-init` und `zammad-backup`.\n"
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:220
@@ -17496,6 +17560,14 @@ msgid ""
 "  [PostgreSQL connections](/en/get-started/installation/docker#postgresql-connections) for how to calculate, change\n"
 "  and verify this limit.\n"
 msgstr ""
+"  Da dieser Wert auf der Kommandozeile übergeben wird, überschreibt er jede "
+"`max_connections`-Einstellung, die im\n"
+"  PostgreSQL-Datenvolume angepasst wurde, sodass manuelle Änderungen in "
+"`postgresql.conf` nicht mehr gelten, sobald der aktualisierte Stack startet. "
+"Siehe\n"
+"  [PostgreSQL-Verbindungen](/de/get-started/installation/docker#postgresql-"
+"verbindungen) für Informationen zum Berechnen, Ändern\n"
+"  und Überprüfen dieses Limits.\n"
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:224
@@ -17679,6 +17751,11 @@ msgid ""
 "the same time. By default, each physical Zammad Rails process uses a "
 "connection pool of `50` connections (set via `POSTGRESQL_OPTIONS`):"
 msgstr ""
+"Die folgenden Einstellungen starten zusätzliche Zammad-Prozesse und können "
+"alle verfügbaren PostgreSQL-Verbindungen verbrauchen, wenn Sie das "
+"Datenbanklimit nicht gleichzeitig erhöhen. Standardmäßig verwendet jeder "
+"tatsächliche Zammad-Rails-Prozess einen Verbindungspool von `50` "
+"Verbindungen (festgelegt über `POSTGRESQL_OPTIONS`):"
 
 #. type: Fenced code block (text)
 #: src/en/reference/environment-variables.md:284
@@ -17688,6 +17765,9 @@ msgid ""
 "                  + superuser_reserved_connections\n"
 "                  + reserved_connections\n"
 msgstr ""
+"max_connections = connection_pool_size * total_zammad_processes\n"
+"                  + superuser_reserved_connections\n"
+"                  + reserved_connections\n"
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:294
@@ -17699,11 +17779,18 @@ msgid ""
 "headroom for transient processes such as `zammad-init` and `zammad-backup`, "
 "which open a connection pool of their own while running."
 msgstr ""
+"`superuser_reserved_connections` und `reserved_connections` sind PostgreSQL-"
+"Einstellungen mit demselben Namen (Standard `3` und `0`). Die Zammad-Rolle "
+"kann `reserved_connections`-Plätze nicht nutzen, sofern ihr nicht "
+"`pg_use_reserved_connections` gewährt wird. Das Ergebnis ist ein "
+"Mindestwert: Lassen Sie zusätzlichen Spielraum für kurzlebige Prozesse wie "
+"`zammad-init` und `zammad-backup`, die während der Ausführung einen eigenen "
+"Verbindungspool öffnen."
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:296
 msgid "Count `total_zammad_processes` as:"
-msgstr ""
+msgstr "Zählen Sie `total_zammad_processes` wie folgt:"
 
 #. type: Bullet: '- '
 #: src/en/reference/environment-variables.md:305
@@ -17712,6 +17799,9 @@ msgid ""
 "multiplied by `ZAMMAD_WEB_CONCURRENCY` (minimum `1`, `auto` starts one "
 "process per available CPU, at least `1`)."
 msgstr ""
+"**Webserver-Prozesse:** Anzahl der `zammad-railsserver`-Instanzen "
+"multipliziert mit `ZAMMAD_WEB_CONCURRENCY` (Minimum `1`, `auto` startet "
+"einen Prozess pro verfügbarer CPU, mindestens `1`)."
 
 #. type: Bullet: '- '
 #: src/en/reference/environment-variables.md:305
@@ -17724,11 +17814,18 @@ msgid ""
 "`ZAMMAD_PROCESS_DELAYED_AI_JOBS_WORKERS` and "
 "`ZAMMAD_PROCESS_DELAYED_COMMUNICATION_INBOUND_JOBS_WORKERS`."
 msgstr ""
+"**Hintergrund-Worker-Prozesse:** `1` Hauptprozess plus die Summe von "
+"`ZAMMAD_MANAGE_SESSIONS_JOBS_WORKERS`, "
+"`ZAMMAD_PROCESS_SESSIONS_JOBS_WORKERS`, "
+"`ZAMMAD_PROCESS_SCHEDULED_JOBS_WORKERS`, "
+"`ZAMMAD_PROCESS_DELAYED_JOBS_WORKERS`, "
+"`ZAMMAD_PROCESS_DELAYED_AI_JOBS_WORKERS` und "
+"`ZAMMAD_PROCESS_DELAYED_COMMUNICATION_INBOUND_JOBS_WORKERS`."
 
 #. type: Bullet: '- '
 #: src/en/reference/environment-variables.md:305
 msgid "**WebSocket server:** `1` process."
-msgstr ""
+msgstr "**WebSocket-Server:** `1` Prozess."
 
 #. type: Bullet: '- '
 #: src/en/reference/environment-variables.md:305
@@ -17736,6 +17833,8 @@ msgid ""
 "**Other concurrent processes:** any scheduled cronjobs or manual `rails` "
 "commands running at the same time."
 msgstr ""
+"**Andere gleichzeitige Prozesse:** alle geplanten Cronjobs oder manuellen "
+"`rails`-Befehle, die gleichzeitig ausgeführt werden."
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:310
@@ -17747,6 +17846,13 @@ msgid ""
 "connections) on top of the unmodified baseline. Thread settings such as "
 "`ZAMMAD_PROCESS_DELAYED_JOBS_WORKER_THREADS` do not add extra processes."
 msgstr ""
+"Bei der Standard-Poolgröße von `50` fügt jeder zusätzliche Web-Worker- oder "
+"Hintergrund-Worker-Prozess bis zu `50` potenzielle PostgreSQL-Verbindungen "
+"hinzu. Wenn Sie beispielsweise `ZAMMAD_WEB_CONCURRENCY=2` und "
+"`ZAMMAD_PROCESS_DELAYED_JOBS_WORKERS=1` setzen, kommen `2` Prozesse (`100` "
+"zusätzliche Verbindungen) auf der unveränderten Basis hinzu. Thread-"
+"Einstellungen wie `ZAMMAD_PROCESS_DELAYED_JOBS_WORKER_THREADS` fügen keine "
+"zusätzlichen Prozesse hinzu."
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:313
@@ -17755,6 +17861,10 @@ msgid ""
 "process requirement with `bundle exec rake zammad:db:max_connections`, add "
 "the reserved slots and headroom, and update PostgreSQL accordingly:"
 msgstr ""
+"Nachdem Sie eine Worker- oder Web-Parallelitäts-Einstellung geändert haben, "
+"berechnen Sie den Zammad-Prozessbedarf mit `bundle exec rake "
+"zammad:db:max_connections`, addieren die reservierten Plätze und den "
+"Spielraum und aktualisieren PostgreSQL entsprechend:"
 
 #. type: Bullet: '- '
 #: src/en/reference/environment-variables.md:317
@@ -17763,6 +17873,9 @@ msgid ""
 "in [PostgreSQL connections](/en/get-started/installation/docker#postgresql-"
 "connections)."
 msgstr ""
+"Für Docker Compose-Bereitstellungen setzen Sie `POSTGRES_MAX_CONNECTIONS` "
+"wie unter [PostgreSQL-Verbindungen](/de/get-started/installation/"
+"docker#postgresql-verbindungen) erläutert."
 
 #. type: Bullet: '- '
 #: src/en/reference/environment-variables.md:317
@@ -17770,6 +17883,8 @@ msgid ""
 "For package or source installations, see [Configure database server](config-"
 "db-server)."
 msgstr ""
+"Für Paket- oder Quellinstallationen siehe [Datenbankserver konfigurieren]"
+"(config-db-server)."
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:327
@@ -17785,25 +17900,40 @@ msgid ""
 "  to a numeric value: for `auto`, choose the CPU limit matching the number of worker processes you want; for an\n"
 "  explicit worker count, match the CPU limit to that count.\n"
 msgstr ""
+"`ZAMMAD_WEB_CONCURRENCY`\n"
+": Ermöglicht das Starten von `n` Workern für mehr gleichzeitige Verbindungen "
+"zur Web-Oberfläche von Zammad. Der Wert `auto` (kleingeschrieben)\n"
+"  startet einen Worker-Prozess pro verfügbarem Prozessor, wobei Bruchteile "
+"von CPU-Limits abgerundet werden. Liegt die verfügbare\n"
+"  Prozessoranzahl unter eins, läuft Puma im Single-Modus ohne Worker-"
+"Prozess. Legen Sie eine explizite Worker-Anzahl fest, wenn Sie\n"
+"  Worker-Prozesse benötigen. Wenn Sie diesen Wert auf `2` oder höher setzen "
+"oder auf `auto` bei mehr als einem verfügbaren Prozessor, erhöht sich die\n"
+"  Anzahl der benötigten PostgreSQL-Verbindungen, siehe die Berechnung oben. "
+"Falls Sie [Ressourcenbegrenzung für Docker](docker-compose-"
+"scenarios#ressourcen-begrenzen)\n"
+"  angewendet haben, setzen Sie das CPU-Limit von zammad-railsserver\n"
+"  auf einen numerischen Wert: Wählen Sie für `auto` das CPU-Limit, das der "
+"gewünschten Anzahl an Worker-Prozessen entspricht; bei einer\n"
+"  expliziten Worker-Anzahl passen Sie das CPU-Limit an diese Anzahl an.\n"
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:332
-#, fuzzy, no-wrap
-#| msgid ""
-#| "`ZAMMAD_PROCESS_SESSION_JOBS_WORKERS`\n"
-#| ": How many processes of the session worker to run at a time. Increasing this value can speed up background jobs (like\n"
-#| "  the scheduler) when many users are on Zammad at once. However, it is not useful to adjust this setting if you have\n"
-#| "  less than 40 active users at a time. Increasing the amount of these processes can consume a lot of resources!\n"
+#, no-wrap
 msgid ""
 "`ZAMMAD_PROCESS_SESSIONS_JOBS_WORKERS`\n"
 ": How many processes of the session worker to run at a time. Increasing this value can speed up background jobs (like\n"
 "  the scheduler) when many users are on Zammad at once. However, it is not useful to adjust this setting if you have\n"
 "  less than 40 active users at a time. Increasing the amount of these processes can consume a lot of resources!\n"
 msgstr ""
-"`ZAMMAD_PROCESS_SESSION_JOBS_WORKERS`\n"
-": Wie viele Prozesse des Session-Workers gleichzeitig ausgeführt werden sollen. Das Erhöhen dieses Wertes kann\n"
-"  Hintergrundaufgaben (wie die Automatisierung) beschleunigen, wenn viele Benutzer gleichzeitig Zammad nutzen. Es ist jedoch nicht sinnvoll,\n"
-"  diese Einstellung anzupassen, wenn Sie weniger als 40 aktive Benutzer gleichzeitig haben. Das Erhöhen der Anzahl dieser Prozesse kann viele Ressourcen verbrauchen!\n"
+"`ZAMMAD_PROCESS_SESSIONS_JOBS_WORKERS`\n"
+": Wie viele Prozesse des Session-Workers gleichzeitig ausgeführt werden "
+"sollen. Das Erhöhen dieses Wertes kann\n"
+"  Hintergrundaufgaben (wie die Automatisierung) beschleunigen, wenn viele "
+"Benutzer gleichzeitig Zammad nutzen. Es ist jedoch nicht sinnvoll,\n"
+"  diese Einstellung anzupassen, wenn Sie weniger als 40 aktive Benutzer "
+"gleichzeitig haben. Das Erhöhen der Anzahl dieser Prozesse kann viele "
+"Ressourcen verbrauchen!\n"
 
 #. type: Plain text
 #: src/en/reference/environment-variables.md:335
@@ -38314,35 +38444,7 @@ msgstr ""
 
 #. type: Fenced div block (tabs key:distros)
 #: src/en/tutorials/install-elasticsearch.md:86
-#, fuzzy, no-wrap
-#| msgid ""
-#| "\n"
-#| "=== Ubuntu/Debian\n"
-#| "\n"
-#| "``` sh\n"
-#| "sudo apt update && sudo apt install elasticsearch\n"
-#| "```\n"
-#| "\n"
-#| "=== OpenSUSE/SLES\n"
-#| "\n"
-#| "```sh\n"
-#| "sudo zypper modifyrepo --enable elasticsearch && sudo zypper install elasticsearch\n"
-#| "```\n"
-#| "\n"
-#| "=== CentOS/RHEL\n"
-#| "\n"
-#| "RHEL 7 or earlier:\n"
-#| "\n"
-#| "```sh\n"
-#| "sudo yum install --enablerepo=elasticsearch elasticsearch\n"
-#| "```\n"
-#| "\n"
-#| "CentOS and RHEL 8 and later:\n"
-#| "\n"
-#| "```sh\n"
-#| "sudo dnf install --enablerepo=elasticsearch elasticsearch\n"
-#| "```\n"
-#| "\n"
+#, no-wrap
 msgid ""
 "\n"
 "=== Ubuntu/Debian\n"
@@ -38374,18 +38476,11 @@ msgstr ""
 "=== OpenSUSE/SLES\n"
 "\n"
 "```sh\n"
-"sudo zypper modifyrepo --enable elasticsearch && sudo zypper install elasticsearch\n"
+"sudo zypper modifyrepo --enable elasticsearch && sudo zypper install "
+"elasticsearch\n"
 "```\n"
 "\n"
 "=== CentOS/RHEL\n"
-"\n"
-"RHEL 7 oder älter:\n"
-"\n"
-"```sh\n"
-"sudo yum install --enablerepo=elasticsearch elasticsearch\n"
-"```\n"
-"\n"
-"CentOS und RHEL 8 und neuer:\n"
 "\n"
 "```sh\n"
 "sudo dnf install --enablerepo=elasticsearch elasticsearch\n"
